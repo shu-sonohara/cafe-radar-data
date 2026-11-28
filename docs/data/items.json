@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28",
+ "updated_at": "2026-11-29",
  "items": [
   {
    "type": "new_cafe",
@@ -960,7 +960,7 @@
    "collected_at": "2026-08-22",
    "id": "ac85fd16401c",
    "is_new": false,
-   "freshness": 180,
+   "freshness": 365,
    "hours": {
     "text": "平日 7:00–21:00 / 土日祝 8:00–18:00",
     "closed": null,
@@ -4698,7 +4698,7 @@
     "https://www.walkerplus.com/article/1451409/"
    ],
    "summary": "ミッフィーをテーマにした期間限定コラボカフェ。冬向けの温かいメニューが中心で、グラタンパイやスープを提供。事前予約制(1名660円、先着順)。",
-   "collected_at": "2026-11-26",
+   "collected_at": "2026-11-29",
    "id": "1713d5515ea5",
    "is_new": false,
    "freshness": null,
@@ -4886,7 +4886,7 @@
     "https://www.timeout.jp/tokyo/ja/レストラン/wr-yoyogi-park"
    ],
    "summary": "人気ビストロ監修のオールデイダイニング&カフェ。朝はコーヒー・パンケーキ、昼はサンドイッチ、夜はビストロ料理とナチュラルワインを提供。",
-   "collected_at": "2026-11-28",
+   "collected_at": "2026-11-29",
    "id": "35d5621b47b9",
    "is_new": true,
    "freshness": 30,
@@ -5721,10 +5721,11 @@
    },
    "confidence": "official",
    "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000340.000086964.html"
+    "https://prtimes.jp/main/html/rd/p/000000340.000086964.html",
+    "https://www.scketto.com/news/202611263"
    ],
    "summary": "TVアニメ『葬送のフリーレン』のテーマカフェ「Winter Journey」が東京・大阪で開催。東京会場はBOX cafe&space ルミネエスト新宿1号店。フリーレン・ヒンメル・フェルン・シュタルクをイメージしたスープや魔導書サンド、再販売のミミックサンドなどを提供。",
-   "collected_at": "2026-11-27",
+   "collected_at": "2026-11-29",
    "id": "a914aeefc7cc",
    "is_new": false,
    "freshness": null,
@@ -5881,7 +5882,12 @@
    "id": "6300d981b492",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": "平日 8:00–22:00 / 土曜 10:00–22:00（L.O. 料理21:00・ドリンク21:30）",
+    "closed": "日曜",
+    "checked_at": "2026-11-29",
+    "source": "https://prtimes.jp/main/html/rd/p/000000280.000097330.html"
+   }
   },
   {
    "type": "new_cafe",
@@ -5900,14 +5906,20 @@
    },
    "confidence": "official",
    "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000341.000086964.html"
+    "https://prtimes.jp/main/html/rd/p/000000341.000086964.html",
+    "https://chiikawabakery.jp/"
    ],
    "summary": "東京駅直結の大丸東京店地下1階に「ちいかわベーカリー mini」が初出店。ちいかわ・ハチワレ・うさぎの顔パン3種セットやオリジナルグッズを展開する。",
-   "collected_at": "2026-11-28",
+   "collected_at": "2026-11-29",
    "id": "d6ed05bf1968",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": "10:00–20:00",
+    "closed": "元旦・1月2日を除き無休",
+    "checked_at": "2026-11-29",
+    "source": "https://chiikawabakery.jp/"
+   }
   },
   {
    "type": "popup",
@@ -5933,7 +5945,12 @@
    "id": "90a1d325d7f1",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": "11:00–21:00",
+    "closed": null,
+    "checked_at": "2026-11-29",
+    "source": "https://prtimes.jp/main/html/rd/p/000000039.000064119.html"
+   }
   },
   {
    "type": "new_cafe",
@@ -5957,6 +5974,63 @@
    "summary": "ファッションブランド「サカイ」が新業態のカフェ「s」を中目黒にオープン。内装は関祐介、食器はユージーン・ワンが担当し、山梨・甲府「アキトコーヒー」が焙煎したコーヒーを提供する。",
    "collected_at": "2026-11-28",
    "id": "ca3abf3e7a57",
+   "is_new": true,
+   "freshness": 30,
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-11-29",
+    "source": null
+   }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "スイーツ",
+    "カフェ"
+   ],
+   "name": "LE FLEUR TOKYO",
+   "area": "恵比寿",
+   "address": "東京都目黒区三田1-2-1",
+   "lat": 35.641521,
+   "lng": 139.717697,
+   "period": {
+    "start": "2026-11-28",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000004.000195488.html"
+   ],
+   "summary": "恵比寿駅から徒歩約6分、完全予約制のフルーツパフェ専門スイーツカフェ。2026年11月28日グランドオープン。予約は11時・13時・15時の90分制。",
+   "collected_at": "2026-11-29",
+   "id": "04160ef807e1",
+   "is_new": true,
+   "freshness": 30,
+   "hours": null
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "カフェ",
+    "コーヒー"
+   ],
+   "name": "喫茶 白煙珈琲店 池袋西口店",
+   "area": "池袋",
+   "address": "東京都豊島区西池袋1-38-5",
+   "lat": 35.732857,
+   "lng": 139.709152,
+   "period": {
+    "start": "2026-11-29",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000269.000035671.html"
+   ],
+   "summary": "「あの頃の喫茶をいまの街に」をテーマにしたレトロ喫茶。池袋駅西口から徒歩約3分の場所に2026年11月29日グランドオープン。",
+   "collected_at": "2026-11-29",
+   "id": "fe7d50bbd2e4",
    "is_new": true,
    "freshness": 30,
    "hours": null
@@ -6438,7 +6512,7 @@
    "collected_at": "2026-10-05",
    "id": "afad9a58f04d",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "10:00–21:00",
     "closed": "東京ソラマチに準ずる",
@@ -6469,7 +6543,7 @@
    "collected_at": "2026-10-05",
    "id": "92a2830925b1",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": null,
     "closed": null,
