@@ -685,6 +685,13 @@
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000001077.000010329.html"
  },
+ "6300d981b492": {
+  "checked_at": "2026-11-29",
+  "closed": "日曜",
+  "hours": "平日 8:00–22:00 / 土曜 10:00–22:00（L.O. 料理21:00・ドリンク21:30）",
+  "note": "",
+  "source": "https://prtimes.jp/main/html/rd/p/000000280.000097330.html"
+ },
  "632032fa254e": {
   "checked_at": "2026-11-01",
   "closed": "無休",
@@ -985,6 +992,13 @@
   "hours": "10:00–21:00（L.O.20:00）",
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000000323.000012385.html"
+ },
+ "90a1d325d7f1": {
+  "checked_at": "2026-11-29",
+  "closed": null,
+  "hours": "11:00–21:00",
+  "note": "定休日の記載なし",
+  "source": "https://prtimes.jp/main/html/rd/p/000000039.000064119.html"
  },
  "9181c14e8a50": {
   "checked_at": "2026-11-28",
@@ -1343,6 +1357,13 @@
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000002570.000011498.html"
  },
+ "ca3abf3e7a57": {
+  "checked_at": "2026-11-29",
+  "closed": null,
+  "hours": null,
+  "note": "2026年12月21日開店前のため営業時間未公表。公式サイト・SNSにも記載なし",
+  "source": null
+ },
  "ca48666cdd93": {
   "checked_at": "2026-10-31",
   "closed": null,
@@ -1433,6 +1454,13 @@
   "hours": "11:00–21:00（フードL.O.20:00・ドリンクL.O.20:30）",
   "note": "クリスマスマーケット開催期間中の営業時間",
   "source": "https://aumo.jp/articles/5614489"
+ },
+ "d6ed05bf1968": {
+  "checked_at": "2026-11-29",
+  "closed": "元旦・1月2日を除き無休",
+  "hours": "10:00–20:00",
+  "note": "",
+  "source": "https://chiikawabakery.jp/"
  },
  "d73a49311945": {
   "checked_at": "2026-11-05",

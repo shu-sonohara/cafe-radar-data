@@ -7482,5 +7482,27 @@
   "summary": "学芸大学で親しまれたコーヒースタンド「WR.」の2号店。人気ビストロが料理を監修するオールデイダイニング＆カフェとしてグランドオープンした。",
   "collected_at": "2026-11-28",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ"
+  ],
+  "name": "WR.Yoyogi Park",
+  "area": "富ヶ谷・代々木公園",
+  "address": "東京都渋谷区富ヶ谷1-14-13",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-11-06",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.timeout.jp/tokyo/ja/レストラン/wr-yoyogi-park"
+  ],
+  "summary": "学芸大学のコーヒースタンド「WR」が展開するオールデイダイニング＆カフェ。代々木公園・富ヶ谷エリアに2026年11月6日オープン。",
+  "collected_at": "2026-11-29",
+  "id": ""
  }
 ]

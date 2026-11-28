@@ -9662,5 +9662,120 @@
   "summary": "メリーチョコレートカムパニーが展開する東京駅限定ブランド「東京喫茶メリー」がグランスタ東京の改札内にオープン。プリンミルフィーユなど手土産商品も販売する。",
   "collected_at": "2026-11-28",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "スイーツ",
+   "カフェ"
+  ],
+  "name": "LE FLEUR TOKYO",
+  "area": "恵比寿",
+  "address": "東京都目黒区三田1-2-1",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-11-28",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000000004.000195488.html"
+  ],
+  "summary": "恵比寿駅から徒歩約6分、完全予約制のフルーツパフェ専門スイーツカフェ。2026年11月28日グランドオープン。予約は11時・13時・15時の90分制。",
+  "collected_at": "2026-11-29",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー",
+   "コラボカフェ"
+  ],
+  "name": "ちいかわベーカリー mini",
+  "area": "東京駅・丸の内",
+  "address": "東京都千代田区丸の内1-9-1 大丸東京店地下1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-18",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://chiikawabakery.jp/"
+  ],
+  "summary": "「ちいかわベーカリー」初の百貨店出店。東京駅直結・大丸東京店地下1階に2026年12月18日オープン。お顔パン3種セットなどを展開。",
+  "collected_at": "2026-11-29",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "ミッフィーほかほかダイニング（東京会場：BOX cafe&space東京ソラマチ店）",
+  "area": "押上・東京ソラマチ",
+  "address": "東京都墨田区押上1-1-2",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-31",
+   "end": "2027-01-24"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.walkerplus.com/article/1451409/"
+  ],
+  "summary": "ミッフィーをテーマにした期間限定ダイニング。東京ソラマチ内「BOX cafe&space東京ソラマチ店」で2026年10月31日から2027年1月24日まで開催。体も心も温まるメニューを提供。",
+  "collected_at": "2026-11-29",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "葬送のフリーレンCafe ～Winter Journey～（東京会場：BOX cafe&space ルミネエスト新宿1号店）",
+  "area": "新宿",
+  "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿8階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-17",
+   "end": "2027-02-07"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.scketto.com/news/202611263"
+  ],
+  "summary": "『葬送のフリーレン』の冬をテーマにしたコラボカフェ。ルミネエスト新宿8階で2026年12月17日から2027年2月7日まで開催。足湯シーンを再現した「ぽかぽか足湯ラテ」や好評だった「ミミックサンド」を再販売。",
+  "collected_at": "2026-11-29",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ",
+   "コーヒー"
+  ],
+  "name": "喫茶 白煙珈琲店 池袋西口店",
+  "area": "池袋",
+  "address": "東京都豊島区西池袋1-38-5",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-11-29",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000000269.000035671.html"
+  ],
+  "summary": "「あの頃の喫茶をいまの街に」をテーマにしたレトロ喫茶。池袋駅西口から徒歩約3分の場所に2026年11月29日グランドオープン。",
+  "collected_at": "2026-11-29",
+  "id": ""
  }
 ]
