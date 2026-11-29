@@ -9777,5 +9777,73 @@
   "summary": "「あの頃の喫茶をいまの街に」をテーマにしたレトロ喫茶。池袋駅西口から徒歩約3分の場所に2026年11月29日グランドオープン。",
   "collected_at": "2026-11-29",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー",
+   "コラボカフェ"
+  ],
+  "name": "ちいかわベーカリー mini",
+  "area": "東京駅",
+  "address": "東京都千代田区丸の内1-9-1 大丸東京店地階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-18",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.fashion-press.net/news/153963"
+  ],
+  "summary": "ちいかわ公式ベーカリーの小型店舗が東京駅直結の大丸東京店地下1階に初出店。ちいかわ・ハチワレ・うさぎの顔パン3種セット（1,770円）などを販売。営業時間10:00〜20:00、無休（元日・1月2日を除く）。",
+  "collected_at": "2026-11-30",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "葬送のフリーレンCafe ～Winter Journey～",
+  "area": "新宿",
+  "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿8階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-17",
+   "end": "2027-02-07"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.shibukei.com/release/691555/"
+  ],
+  "summary": "TVアニメ『葬送のフリーレン』のテーマカフェ「Winter Journey」が新宿のBOX cafe&space ルミネエスト新宿1号店で開催。冬の世界観メニューやミミックサンドの再販売、オリジナルグッズを展開。",
+  "collected_at": "2026-11-30",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ"
+  ],
+  "name": "東京ばな奈カフェスタンド",
+  "area": "羽田空港第1ターミナル",
+  "address": "東京都大田区羽田空港3-3-2 第1旅客ターミナルビル2階 出発ゲートラウンジ(北)16番ゲート前",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-09-17",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://bestcalendar.jp/press/150450"
+  ],
+  "summary": "東京ばな奈ブランド初のカフェスタンドが羽田空港第1ターミナル2階の出発ゲートラウンジ(北)16番ゲート前にオープン。東京ばな奈バーやソフトクリームなど限定スイーツを販売。保安検査後エリアのため搭乗する利用者のみ利用可。",
+  "collected_at": "2026-11-30",
+  "id": ""
  }
 ]

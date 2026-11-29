@@ -7,11 +7,18 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000005.000174669.html"
  },
  "026ba09fe972": {
-  "checked_at": "2026-10-31",
+  "checked_at": "2026-11-30",
   "closed": null,
   "hours": null,
-  "note": "開店前(2027年1月20日オープン予定)。公式発表なし、原神CAFE公式Xで順次案内予定",
+  "note": "未オープン（2027年1月20日予定）。現時点では公式Xのみ案内で営業時間の記載なし",
   "source": null
+ },
+ "04160ef807e1": {
+  "checked_at": "2026-11-30",
+  "closed": "水曜",
+  "hours": "11:00–17:00（完全予約制、11:00/13:00/15:00の90分入替制）",
+  "note": "",
+  "source": "https://prtimes.jp/main/html/rd/p/000000004.000195488.html"
  },
  "052ae0e4556e": {
   "checked_at": "2026-11-07",
@@ -1008,10 +1015,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000039.000064119.html"
  },
  "92a2830925b1": {
-  "checked_at": "2026-10-31",
+  "checked_at": "2026-11-30",
   "closed": null,
   "hours": null,
-  "note": "開店前(10月下旬オープン予定)。公式サイト・東京ソラマチ発表に営業時間記載なし",
+  "note": "東京ソラマチ全体は10:00–21:00（一部店舗除く、不定休）だが当該店固有の時間は未確認",
   "source": null
  },
  "9321f4055aca": {
@@ -1113,10 +1120,10 @@
   "source": "https://www.mont-blanc.jp/view/page/access"
  },
  "a430ba42a4d8": {
-  "checked_at": "2026-10-31",
+  "checked_at": "2026-11-30",
   "closed": null,
   "hours": null,
-  "note": "開店前(11/4オープニングセレモニー)。営業時間は未発表",
+  "note": "プレスリリースに営業時間の記載なし。学園広報・運営会社への問い合わせ先のみ案内",
   "source": null
  },
  "a534a7118988": {
@@ -1365,10 +1372,10 @@
   "source": null
  },
  "ca48666cdd93": {
-  "checked_at": "2026-10-31",
+  "checked_at": "2026-11-30",
   "closed": null,
   "hours": null,
-  "note": "開店前(11/6グランドオープン)。「朝8時オープン」の記載のみで閉店時刻・定休日は未発表",
+  "note": "プレスリリースに開店時刻（8:00）のみ記載、閉店時刻・定休日は不明",
   "source": null
  },
  "cb82f50009e6": {
@@ -1706,6 +1713,13 @@
   "hours": "10:00–20:00（施設に準ずる）",
   "note": "伊勢丹新宿店本館地下1階の洋菓子エリア。売場個別の営業時間は未公開のため本館の営業時間を記載",
   "source": "https://www.mistore.jp/store/shinjuku/access.html"
+ },
+ "fe7d50bbd2e4": {
+  "checked_at": "2026-11-30",
+  "closed": null,
+  "hours": "8:00–翌5:00",
+  "note": "",
+  "source": "https://prtimes.jp/main/html/rd/p/000000269.000035671.html"
  },
  "fffae75c5c08": {
   "checked_at": "2026-11-12",
