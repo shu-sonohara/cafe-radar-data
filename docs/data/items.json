@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29",
+ "updated_at": "2026-11-30",
  "items": [
   {
    "type": "new_cafe",
@@ -2229,38 +2229,6 @@
     "スイーツ"
    ],
    "name": "Cheese is... ポップアップストア",
-   "area": "品川",
-   "address": "東京都港区高輪3-26-27 エキュート品川",
-   "lat": 35.629002,
-   "lng": 139.737823,
-   "period": {
-    "start": "2026-11-16",
-    "end": "2026-11-29"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://cake.jp/mag/new-items/68840/",
-    "https://straightpress.jp/20260807/1676272",
-    "https://prtimes.jp/main/html/rd/p/000000023.000176183.html"
-   ],
-   "summary": "チーズスイーツブランド「Cheese is...」の第二弾ポップアップストアがエキュート品川にて2026年11月16日〜29日開催。カマンベール・パルメザンを使ったフィナンシェやクッキーを販売。",
-   "collected_at": "2026-09-04",
-   "id": "af9b002749bd",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "月〜土 8:00–22:00 / 日・祝 8:00–21:00",
-    "closed": null,
-    "checked_at": "2026-11-06",
-    "source": "https://prtimes.jp/main/html/rd/p/000000023.000176183.html"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "スイーツ"
-   ],
-   "name": "Cheese is... ポップアップストア",
    "area": "池袋",
    "address": "東京都豊島区西池袋1-1-25 東武百貨店池袋本店",
    "lat": 35.729939,
@@ -2936,7 +2904,7 @@
     "https://bestcalendar.jp/press/150450"
    ],
    "summary": "東京ばな奈ブランド史上初のカフェスタンド。羽田空港第1ターミナル2F出発ゲートラウンジ(北)16番ゲート前に2026年9月17日オープン。注文ごとに作る「東京ばな奈バー」を提供。",
-   "collected_at": "2026-11-04",
+   "collected_at": "2026-11-30",
    "id": "ebff69bf9a94",
    "is_new": true,
    "freshness": 90,
@@ -3794,7 +3762,7 @@
    "collected_at": "2026-09-26",
    "id": "83ca787d24bd",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "11:00–20:00（コラボメニューL.O.19:00）",
     "closed": "有楽町マルイの営業時間に準ずる",
@@ -4266,7 +4234,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-10-31",
+    "checked_at": "2026-11-30",
     "source": null
    }
   },
@@ -4391,7 +4359,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-10-31",
+    "checked_at": "2026-11-30",
     "source": null
    }
   },
@@ -4486,38 +4454,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-10-31",
-    "source": null
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
-   "name": "VIVANTカフェ占拠計画 by 悪役会議室",
-   "area": "赤坂",
-   "address": "東京都港区赤坂5-4-7 THE HEXAGON 1F",
-   "lat": 35.671631,
-   "lng": 139.735382,
-   "period": {
-    "start": "2026-10-28",
-    "end": "2026-11-29"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://tinpanblog.com/?p=65614"
-   ],
-   "summary": "TBSラジオ『VIVANT 悪役会議室』のコラボカフェ「ブランチパーク」赤坂にて開催。悪役モチーフのメニューや番組グッズを展開。2026年10月28日〜11月29日。",
-   "collected_at": "2026-10-24",
-   "id": "d491ccd37984",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-06",
+    "checked_at": "2026-11-30",
     "source": null
    }
   },
@@ -4732,7 +4669,7 @@
    "collected_at": "2026-10-29",
    "id": "5c3cb72f4691",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "10:00–18:00",
     "closed": null,
@@ -5722,10 +5659,11 @@
    "confidence": "official",
    "sources": [
     "https://prtimes.jp/main/html/rd/p/000000340.000086964.html",
-    "https://www.scketto.com/news/202611263"
+    "https://www.scketto.com/news/202611263",
+    "https://www.shibukei.com/release/691555/"
    ],
    "summary": "TVアニメ『葬送のフリーレン』のテーマカフェ「Winter Journey」が東京・大阪で開催。東京会場はBOX cafe&space ルミネエスト新宿1号店。フリーレン・ヒンメル・フェルン・シュタルクをイメージしたスープや魔導書サンド、再販売のミミックサンドなどを提供。",
-   "collected_at": "2026-11-29",
+   "collected_at": "2026-11-30",
    "id": "a914aeefc7cc",
    "is_new": false,
    "freshness": null,
@@ -5907,10 +5845,11 @@
    "confidence": "official",
    "sources": [
     "https://prtimes.jp/main/html/rd/p/000000341.000086964.html",
-    "https://chiikawabakery.jp/"
+    "https://chiikawabakery.jp/",
+    "https://www.fashion-press.net/news/153963"
    ],
    "summary": "東京駅直結の大丸東京店地下1階に「ちいかわベーカリー mini」が初出店。ちいかわ・ハチワレ・うさぎの顔パン3種セットやオリジナルグッズを展開する。",
-   "collected_at": "2026-11-29",
+   "collected_at": "2026-11-30",
    "id": "d6ed05bf1968",
    "is_new": true,
    "freshness": 30,
@@ -6007,7 +5946,12 @@
    "id": "04160ef807e1",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": "11:00–17:00（完全予約制、11:00/13:00/15:00の90分入替制）",
+    "closed": "水曜",
+    "checked_at": "2026-11-30",
+    "source": "https://prtimes.jp/main/html/rd/p/000000004.000195488.html"
+   }
   },
   {
    "type": "new_cafe",
@@ -6033,7 +5977,12 @@
    "id": "fe7d50bbd2e4",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": "8:00–翌5:00",
+    "closed": null,
+    "checked_at": "2026-11-30",
+    "source": "https://prtimes.jp/main/html/rd/p/000000269.000035671.html"
+   }
   },
   {
    "type": "new_cafe",
@@ -6339,37 +6288,6 @@
     "カフェ",
     "コラボカフェ"
    ],
-   "name": "BanG Dream! Our Notes × SWEETS PARADISE 新宿東口店",
-   "area": "新宿",
-   "address": "東京都新宿区新宿3-26-6 新宿FFビルB1F",
-   "lat": 35.691593,
-   "lng": 139.701706,
-   "period": {
-    "start": "2026-11-02",
-    "end": "2026-11-29"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://www.sweets-paradise.jp/collaboration/ournotes"
-   ],
-   "summary": "リズムゲーム『BanG Dream! Our Notes』とスイーツパラダイスのコラボカフェ。新宿東口店ほか全国店舗で開催。",
-   "collected_at": "2026-10-01",
-   "id": "582cf48a397a",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "平日11:00–21:00 / 土日祝10:30–21:00",
-    "closed": "なし",
-    "checked_at": "2026-11-07",
-    "source": "https://www.sweets-paradise.jp/shop/shinjuku/"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
    "name": "Choko Yaba Café Stand in MZYB FAIR 2026（アニメイトカフェスタンド池袋4号店）",
    "area": "池袋",
    "address": "東京都豊島区東池袋1丁目23-5 オトメイトビル1F",
@@ -6547,7 +6465,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-10-31",
+    "checked_at": "2026-11-30",
     "source": null
    }
   },
