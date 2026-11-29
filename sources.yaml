@@ -9,6 +9,12 @@ sources:
   # 最新200件＝当日分しか保持しないため、2時間おきに取得して蓄積する。
   - name: prtimes_all
     url: https://prtimes.jp/index.rdf
+  # 2026-11-29 補強: 個人店・ローカル記事の媒体。食べログ本体・Retty本体は
+  # 規約・robots で機械収集不可のため、RSSを出している編集部メディアだけ購読する。
+  - name: tabelog_magazine
+    url: https://magazine.tabelog.com/feed
+  - name: cotrip
+    url: https://co-trip.jp/feed/
 
 # GoogleニュースRSS（クエリ指定で購読可能）。Fashion Press・Time Out・
 # レッツエンジョイ東京・WWDなど、直接RSSを出していない媒体の記事をここで拾う。
@@ -21,3 +27,8 @@ google_news_queries:
   - 東京 ポップアップ スイーツ
   - 東京 スイーツフェス 催事
   - 東京 期間限定 カフェ
+  # 2026-11-29 補強: RSS未提供の媒体を媒体名付きクエリで拾う
+  - 東京カレンダー カフェ オープン
+  - オズモール カフェ 新店
+  - 食べログマガジン カフェ 東京
+  - Retty 東京 カフェ 新店
