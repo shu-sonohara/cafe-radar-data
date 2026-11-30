@@ -175,10 +175,10 @@
   "source": "https://www.attable.co.jp/cafe/meijiyasuda/"
  },
  "204c467ee4dd": {
-  "checked_at": "2026-11-01",
+  "checked_at": "2026-12-01",
   "closed": null,
   "hours": null,
-  "note": "コインランドリーは24時間営業だが、カフェ部分単独の営業時間は公式発表に記載なし",
+  "note": "コインランドリー部分は24時間無休だがカフェ単体の営業時間は未公開。公式LINEにも洗足池店の記載なし",
   "source": null
  },
  "216676ba20ae": {
@@ -1197,10 +1197,10 @@
   "source": "https://resemom.jp/release/prtimes/20261008/218475.html"
  },
  "b1f7e926797c": {
-  "checked_at": "2026-11-01",
+  "checked_at": "2026-12-01",
   "closed": null,
   "hours": null,
-  "note": "公式に営業時間の記載なし",
+  "note": "PR TIMES・WebSearchともに営業時間の記載なし。食べログ等の口コミサイトのみで公式情報なし",
   "source": null
  },
  "b25d650a3b11": {
@@ -1211,10 +1211,10 @@
   "source": "https://syougyoushisetsu.com/news/pierre-marcolini-jiyugaoka-muse-square/"
  },
  "b34d545c6bf3": {
-  "checked_at": "2026-11-01",
+  "checked_at": "2026-12-01",
   "closed": null,
   "hours": null,
-  "note": "公式に営業時間の記載なし",
+  "note": "公式サイトが見つからず（jype.com/jp/flagship は404）、報道記事にも営業時間の記載なし",
   "source": null
  },
  "b3621959d0e3": {
@@ -1281,10 +1281,10 @@
   "source": null
  },
  "bab5a79edbdf": {
-  "checked_at": "2026-11-01",
+  "checked_at": "2026-12-01",
   "closed": null,
   "hours": null,
-  "note": "公式に営業時間の記載なし",
+  "note": "運営会社の公式サイト（shirucafe.com）がこの環境のネットワーク許可外でWebFetch不可。大学・報道発表にも営業時間の記載なし",
   "source": null
  },
  "baed51babb92": {

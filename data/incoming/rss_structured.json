@@ -9845,5 +9845,117 @@
   "summary": "東京ばな奈ブランド初のカフェスタンドが羽田空港第1ターミナル2階の出発ゲートラウンジ(北)16番ゲート前にオープン。東京ばな奈バーやソフトクリームなど限定スイーツを販売。保安検査後エリアのため搭乗する利用者のみ利用可。",
   "collected_at": "2026-11-30",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー",
+   "コラボカフェ"
+  ],
+  "name": "ちいかわベーカリー mini 大丸東京店",
+  "area": "東京駅",
+  "address": "東京都千代田区丸の内1-9-1 大丸東京店 地階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-18",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.fashion-press.net/news/153963"
+  ],
+  "summary": "キャラクター「ちいかわ」のベーカリー新業態「mini」が大丸東京店地階に初出店。ちいかわ・ハチワレ・うさぎのお顔パン3種セット（1,770円）などを販売。",
+  "collected_at": "2026-12-01",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "ホテル椿山荘東京 銀座三越ポップアップストア",
+  "area": "銀座",
+  "address": "東京都中央区銀座4-6-16 銀座三越 本館地下2階 ギンザスイーツパークI",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-09",
+   "end": "2026-12-15"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://hotel-chinzanso-tokyo.jp/wp/wp-content/uploads/261130__ginzamitsukoshi_final.pdf"
+  ],
+  "summary": "ホテル椿山荘東京が銀座三越で2回目のスイーツポップアップを開催。「和栗といちじくのシュトーレン」先行販売や新作生ケーキ5種、看板商品「東京雲海プリン」など。",
+  "collected_at": "2026-12-01",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ"
+  ],
+  "name": "カフェ・ミケランジェロ 日本橋",
+  "area": "日本橋",
+  "address": "東京都中央区日本橋1-3-13 東京建物日本橋ビル1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2027-01-25",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://gourmet.watch.impress.co.jp/docs/news/2160216.html"
+  ],
+  "summary": "代官山で29年営業する「カフェ・ミケランジェロ」の姉妹店がひらまつ運営で日本橋に出店。ハンガリーのグーラッシュやイタリアのペポーゾなどヨーロッパ各地の料理とカンノンチーノを提供。56席。",
+  "collected_at": "2026-12-01",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "あさぎり牛乳",
+  "area": "吉祥寺",
+  "address": "東京都武蔵野市吉祥寺南町1-1-24 アトレ吉祥寺 本館1階4番街",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-04",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000000094.000161984.html"
+  ],
+  "summary": "静岡のミルクスイーツブランド「あさぎり牛乳」がアトレ吉祥寺に催事出店。過去の同館催事では1万9千人が来店。",
+  "collected_at": "2026-12-01",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "『劇場版 薬屋のひとりごと 亡妃の秘宝』カフェ",
+  "area": "池袋",
+  "address": "東京都豊島区東池袋1-30-3 B1F BOX cafe&space グランドスケープ池袋店",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-11",
+   "end": "2027-01-17"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://game.watch.impress.co.jp/docs/news/2160556.html"
+  ],
+  "summary": "劇場版公開記念のコラボカフェが東京・愛知・大阪・福岡で順次開催。東京会場は池袋。「選べる包子とスープのプレート」など猫猫たちの旅路をイメージしたメニューを提供。",
+  "collected_at": "2026-12-01",
+  "id": ""
  }
 ]

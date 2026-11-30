@@ -1,24 +1,24 @@
 [
  {
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13N3hrV2pTM2M3UWxCTGgyUmRXRWxEalBmTVU1VjN4WXdaQkFDMDdhcnVGVENCWDJlWThhZ0hxcEtpU3VLUHBtTnRlNUZDMnNLcTFCQVZHWlRtREZFaVo4?oc=5",
+  "title": "おでカフェ（富士町）",
+  "note": "再確認（2026-12-01）も不可：WebSearchで西東京市富士町の求人情報以外に『おでカフェ』の情報源が見つからない。公式SNS・開店発表を待つ。（初出 2026-10-27）",
+  "first_seen": "2026-10-27",
+  "hold_until": "2026-12-08"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qeVBvdUtKQ24yNXYzdUxQQ1RjVERMbjhMbmlDS3FPTVR5ZGhzTW1SOTlIalpYcmhlRVJTenI2RnZNVHFoUFpRRW1oSmdqd2NXZGpKM0lzQVFJTlY3d0N1M2pocGNEYzFDeGNIMlNYNk5TOU9NN1E?oc=5",
+  "title": "韓国カフェ＆ダイニング リウル（清瀬市）",
+  "note": "再確認（2026-12-01）も不可：WebSearchで清瀬市の『リウル』の店名・住所・プレオープン日が一件も見つからず、記事実URLにもWebFetchで到達できなかった（news.google.comの中間URLのみで元記事を特定できず）。公式SNS・号外NET元記事での確認待ち。（初出 2026-11-24）",
+  "first_seen": "2026-11-24",
+  "hold_until": "2026-12-08"
+ },
+ {
   "url": "https://news.livedoor.com/article/detail/8041167/",
   "title": "アラモアナカフェ（墨田区・ハワイアンパンケーキ）",
   "note": "元記事削除のため未確定。該当住所（墨田区吾妻橋3-6-15 サンサーラ吾妻橋1F）はRetty掲載で10年以上前から存在する既存店の可能性が高く、新規オープン報道の裏付けが取れない。新装オープン等の追加情報がなければ次回も確定困難。",
   "first_seen": "2026-11-21",
   "hold_until": "2026-12-05"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13N3hrV2pTM2M3UWxCTGgyUmRXRWxEalBmTVU1VjN4WXdaQkFDMDdhcnVGVENCWDJlWThhZ0hxcEtpU3VLUHBtTnRlNUZDMnNLcTFCQVZHWlRtREZFaVo4?oc=5",
-  "title": "おでカフェ（富士町）",
-  "note": "再確認（2026-11-24）も不可：WebSearchで西東京市富士町の求人情報以外に『おでカフェ』の情報源が見つからない。公式SNS・開店発表を待つ。（初出 2026-10-27）",
-  "first_seen": "2026-10-27",
-  "hold_until": "2026-12-01"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qeVBvdUtKQ24yNXYzdUxQQ1RjVERMbjhMbmlDS3FPTVR5ZGhzTW1SOTlIalpYcmhlRVJTenI2RnZNVHFoUFpRRW1oSmdqd2NXZGpKM0lzQVFJTlY3d0N1M2pocGNEYzFDeGNIMlNYNk5TOU9NN1E?oc=5",
-  "title": "韓国カフェ＆ダイニング リウル（清瀬市）",
-  "note": "清瀬市『東京たーべる』跡地にプレオープンとの報道のみ。WebSearchでは『リウル』の正式表記・住所・プレオープン日が一件も見つからず、記事実URLにもWebFetchで到達できなかった（news.google.comの中間URLのみで元記事を特定できず）。公式SNS・号外NET元記事での確認待ち。",
-  "first_seen": "2026-11-24",
-  "hold_until": "2026-12-01"
  },
  {
   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBScm5tN2VHY3FCaWJ5NU1oRHhQTmJFa0IxVHY4ZU5NWmd1b3dCbndfNUNuRlQwWVdEa0ZSWDhVQkxwX0pXWEMyM1E0OWRnQXB3TXVSZ0RRN1pLTHJxU2EwdGEtbmhUekVVMF9fTHRPNUdiUQ?oc=5",
