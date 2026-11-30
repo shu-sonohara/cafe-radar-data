@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30",
+ "updated_at": "2026-12-01",
  "items": [
   {
    "type": "new_cafe",
@@ -2214,8 +2214,8 @@
    "summary": "抹茶・日本茶カフェ「nana's green tea」が創業の地・自由が丘に2号店「サンセットアレイ店」を2026年9月1日オープン予定。もちバブルティーなどブランド初登場メニューも展開。",
    "collected_at": "2026-08-22",
    "id": "8801b4281c80",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": null,
     "closed": "年末年始",
@@ -3014,39 +3014,6 @@
     "closed": "月曜（祝日の場合は翌火曜）・年末年始(12/28–1/3)",
     "checked_at": "2026-10-31",
     "source": "https://prtimes.jp/main/html/rd/p/000000212.000027005.html"
-   }
-  },
-  {
-   "type": "event",
-   "genre": [
-    "スイーツ"
-   ],
-   "name": "スーパースイーツビュッフェ2026～栗とぶどう～",
-   "area": "紀尾井町",
-   "address": "東京都千代田区紀尾井町4-1 ホテルニューオータニ（東京） ガーデンタワー ロビィ階 ガーデンラウンジ",
-   "lat": 35.680435,
-   "lng": 139.734283,
-   "period": {
-    "start": "2026-09-01",
-    "end": "2026-11-30"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://www.newotani.co.jp/tokyo/restaurant/gardenlounge/chestnut-grape/",
-    "https://www.newotani.co.jp/group/marron-grape/",
-    "https://www.newotani.co.jp/tokyo/",
-    "https://www.newotani.co.jp/group/marron-grape/tokyo/"
-   ],
-   "summary": "ホテルニューオータニ東京のガーデンラウンジで秋のスイーツビュッフェを開催。栗とぶどうを使ったモンブランやゼリーなどを提供。",
-   "collected_at": "2026-09-05",
-   "id": "66f9c0b51423",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:30–／12:00–／13:30–／14:00–（各回90分制・事前予約制）",
-    "closed": null,
-    "checked_at": "2026-11-07",
-    "source": "https://www.newotani.co.jp/tokyo/restaurant/gardenlounge/"
    }
   },
   {
@@ -4169,8 +4136,8 @@
    "summary": "COOGEE株式会社の本社移転に合わせ、千駄ヶ谷にオープンしたコーヒースタンド。オフィス・ショールームと一体化した空間で「日常の途中にあるコーヒー」をコンセプトにする。",
    "collected_at": "2026-10-15",
    "id": "c427c961da92",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "9:00–17:00",
     "closed": "土・日・祝（イベント開催等で不定休あり）",
@@ -5017,38 +4984,6 @@
     "closed": null,
     "checked_at": "2026-11-07",
     "source": "https://prtimes.jp/main/html/rd/p/000000773.000037629.html"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
-   "name": "Her lip to BEAUTY × LATTEST",
-   "area": "表参道",
-   "address": "東京都渋谷区神宮前3丁目5-2",
-   "lat": 35.6689,
-   "lng": 139.712463,
-   "period": {
-    "start": "2026-11-10",
-    "end": "2026-11-30"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000195.000074953.html",
-    "https://netshop.impress.co.jp/r/prtimes/items/000000195.000074953"
-   ],
-   "summary": "小嶋陽菜プロデュースのビューティブランド「Her lip to BEAUTY」が表参道のエスプレッソバー「LATTEST」で期間限定カフェ。新色リップをイメージしたラテ・ティーを提供。",
-   "collected_at": "2026-11-06",
-   "id": "747f13b60b5d",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "10:00–19:00（初日11/10のみ12:00–19:00）",
-    "closed": null,
-    "checked_at": "2026-11-07",
-    "source": "https://prtimes.jp/main/html/rd/p/000000195.000074953.html"
    }
   },
   {

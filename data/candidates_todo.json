@@ -1,5 +1,103 @@
 [
  {
+  "source": "pending:再確認",
+  "title": "おでカフェ（富士町）",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13N3hrV2pTM2M3UWxCTGgyUmRXRWxEalBmTVU1VjN4WXdaQkFDMDdhcnVGVENCWDJlWThhZ0hxcEtpU3VLUHBtTnRlNUZDMnNLcTFCQVZHWlRtREZFaVo4?oc=5",
+  "also_urls": [],
+  "published": "",
+  "published_date": "2026-10-27",
+  "seen_at": "2026-10-27",
+  "summary": "【保留の再確認】再確認（2026-11-24）も不可：WebSearchで西東京市富士町の求人情報以外に『おでカフェ』の情報源が見つからない。公式SNS・開店発表を待つ。（初出 2026-10-27）（初出 2026-10-27）"
+ },
+ {
+  "source": "pending:再確認",
+  "title": "韓国カフェ＆ダイニング リウル（清瀬市）",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qeVBvdUtKQ24yNXYzdUxQQ1RjVERMbjhMbmlDS3FPTVR5ZGhzTW1SOTlIalpYcmhlRVJTenI2RnZNVHFoUFpRRW1oSmdqd2NXZGpKM0lzQVFJTlY3d0N1M2pocGNEYzFDeGNIMlNYNk5TOU9NN1E?oc=5",
+  "also_urls": [],
+  "published": "",
+  "published_date": "2026-11-24",
+  "seen_at": "2026-11-24",
+  "summary": "【保留の再確認】清瀬市『東京たーべる』跡地にプレオープンとの報道のみ。WebSearchでは『リウル』の正式表記・住所・プレオープン日が一件も見つからず、記事実URLにもWebFetchで到達できなかった（news.google.comの中間URLのみで元記事を特定できず）。公式SNS・号外NET元記事での確認待ち。（初出 2026-11-24）"
+ },
+ {
+  "source": "gnews:東京 カフェ オープン",
+  "title": "「カフェ キツネ」が抹茶に特化した世界初の常設カフェを京都にオープン！（Numero TOKYO） - Yahoo!ニュース",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KVnNqY3NUX2stUkpDTnlaeGh2WlJaOWh1UmN5QXRMTzVBTFhKSDhyWDI0MGFoZUplREdNMXNBYUVUT251ZkpPV3lKWmg2X29EZzU3MXBZLVUtUjNrclp0QWliSmdWRnFEbWJPZzhLX3BCMUFYZmxSTThOaTQyRDg?oc=5",
+  "published": "Mon, 30 Nov 2026 11:30:41 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9KVnNqY3NUX2stUkpDTnlaeGh2WlJaOWh1UmN5QXRMTzVBTFhKSDhyWDI0MGFoZUplREdNMXNBYUVUT251ZkpPV3lKWmg2X29EZzU3MXBZLVUtUjNrclp0QWliSmdWRnFEbWJPZzhLX3BCMUFYZmxSTThOaTQyRDg?oc=5\" target=\"_blank\">「カフェ キツネ」が抹茶に特化した世界初の常設カフェを京都にオープン！（Numero TOKYO）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+  "seen_at": "2026-12-01",
+  "published_date": "2026-11-30",
+  "also_urls": []
+ },
+ {
+  "source": "gnews:東京 カフェ オープン",
+  "title": "「劇場版 薬屋のひとりごと 亡妃の秘宝」カフェが東京、愛知、大阪、福岡で12月11日から期間限定オープン - GAME Watch",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tOEZBN0N5NjBwc19fN1VzMFJzTnlfbTRrU2JRdXBWVjFJVGNqU2Z4X2txQzFudURGOE5tUTNHVzZhN01ZOGVmY0RDZFRnb3Z6b1FSVEhxMDNjMUFYYlM3Q2NQeXFvZw?oc=5",
+  "published": "Mon, 30 Nov 2026 08:05:50 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tOEZBN0N5NjBwc19fN1VzMFJzTnlfbTRrU2JRdXBWVjFJVGNqU2Z4X2txQzFudURGOE5tUTNHVzZhN01ZOGVmY0RDZFRnb3Z6b1FSVEhxMDNjMUFYYlM3Q2NQeXFvZw?oc=5\" target=\"_blank\">「劇場版 薬屋のひとりごと 亡妃の秘宝」カフェが東京、愛知、大阪、福岡で12月11日から期間限定オープン</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GAME Watch</font>",
+  "seen_at": "2026-12-01",
+  "published_date": "2026-11-30",
+  "also_urls": [
+   "https://news.google.com/rss/articles/CBMif0FVX3lxTE91R0JmeDdYNFc0UlFaaE52ZEQ4NHJFZWdYV2tJNGNzZ19kaEpweFRPdnpWaHBUdVJZbDRRSWRHSU9iTURjQWhfamRZN0dab2l3YmR0WFpGS0dhelJQWjVGYlJyNnROVHAzNDRhNVFObHRsOWZPZzlQbHJjTTIxeDA?oc=5",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN2hNNFhqWDU0SVhxOTFhMnNkS3JNOHNjSVVYTENXUFVoN1Vwc3lMOHQxS2ZYM1hvaDBHSzZEZUJ1OEwxZUF1S1FyLXRDbG9qTUlhYW1ZbGRDNUNGWlRMSjZRdmhGcmxNc1k3ZlhKTnRSWVgyR2NBZFRUalNadjJ4MDRoTnJIUWQ0LXU1TDln?oc=5"
+  ]
+ },
+ {
+  "source": "gnews:東京 カフェ オープン",
+  "title": "『劇場版 薬屋のひとりごと 亡妃の秘宝』公開記念東京・愛知・大阪・福岡で開催決定！『劇場版 薬屋のひとりごと 亡妃の秘宝』カフェ期間限定オープン！！ | 株式会社エルティーアールのプレスリリース - PR TIMES",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yamJXTjlBYjR6TVdHQVVBOXlaMGJ4YTZPcER1UjBfaWNMR190X25LZ1VnUnpaN2ozZnF0ODdrNVNaRi1hLWFXVVNEbzYtcUQxa29zQW8yNFF0SWJ1WUNJU0RlRmQwaXVxY3c?oc=5",
+  "published": "Mon, 30 Nov 2026 05:00:02 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1yamJXTjlBYjR6TVdHQVVBOXlaMGJ4YTZPcER1UjBfaWNMR190X25LZ1VnUnpaN2ozZnF0ODdrNVNaRi1hLWFXVVNEbzYtcUQxa29zQW8yNFF0SWJ1WUNJU0RlRmQwaXVxY3c?oc=5\" target=\"_blank\">『劇場版 薬屋のひとりごと 亡妃の秘宝』公開記念東京・愛知・大阪・福岡で開催決定！『劇場版 薬屋のひとりごと 亡妃の秘宝』カフェ期間限定オープン！！ | 株式会社エルティーアールのプレスリリース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+  "seen_at": "2026-12-01",
+  "published_date": "2026-11-30",
+  "also_urls": []
+ },
+ {
+  "source": "gnews:東京 カフェ オープン",
+  "title": "「薬屋のひとりごと」劇場版カフェが全国4都市にオープン！ 猫猫＆壬氏をイメージしたドリンクや包子プレートが登場♪ - Yahoo!ニュース",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ScVF3UFRaQVh0eUZoWFVoU29NcTVGN1ZuT212LVZwcHk5WGxhVFdwQS0xamhqVTVDLTBvS2tLdUpuRUsycTMxelY4Y0JVUy1ZZWpMQnZ4M0dlbWhKcE5nMDBUVUFacms5NWtCY2ZVb2s5b0x2cUIxeE9ESTJaRms?oc=5",
+  "published": "Mon, 30 Nov 2026 08:45:03 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1ScVF3UFRaQVh0eUZoWFVoU29NcTVGN1ZuT212LVZwcHk5WGxhVFdwQS0xamhqVTVDLTBvS2tLdUpuRUsycTMxelY4Y0JVUy1ZZWpMQnZ4M0dlbWhKcE5nMDBUVUFacms5NWtCY2ZVb2s5b0x2cUIxeE9ESTJaRms?oc=5\" target=\"_blank\">「薬屋のひとりごと」劇場版カフェが全国4都市にオープン！ 猫猫＆壬氏をイメージしたドリンクや包子プレートが登場♪</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+  "seen_at": "2026-12-01",
+  "published_date": "2026-11-30",
+  "also_urls": [
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BUEplaXdtM3V0cWt0aEw1TWFfQWw0UGdnOER4WkZlYUZPQ09ka0xUVmVRWmZ4ZWlKNUhULS1ZME1xeklrQ1ZuVTZoalFRZVZ4bnROZmM3bFd0LXIwUTlJODNB?oc=5"
+  ]
+ },
+ {
+  "source": "gnews:東京 コーヒースタンド オープン",
+  "title": "「ちいかわベーカリー mini」が大丸東京店にオープン！ 人気のお顔パン3種が入った限定セットも販売 - グルメ Watch",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzYy1qVERFTTFaRXFzTTh0WnJvR0I4VkdfNEFVX2NDRFdJeUhDZ2RXMjJQRzRoUDFFZlA5ZHRwa0ZsTHc1QUdnd21IQllVOXVIMW53YkdtS05DQllkQWhrakpDSm5JcW90ZVE?oc=5",
+  "published": "Mon, 30 Nov 2026 12:00:00 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFAzYy1qVERFTTFaRXFzTTh0WnJvR0I4VkdfNEFVX2NDRFdJeUhDZ2RXMjJQRzRoUDFFZlA5ZHRwa0ZsTHc1QUdnd21IQllVOXVIMW53YkdtS05DQllkQWhrakpDSm5JcW90ZVE?oc=5\" target=\"_blank\">「ちいかわベーカリー mini」が大丸東京店にオープン！ 人気のお顔パン3種が入った限定セットも販売</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">グルメ Watch</font>",
+  "seen_at": "2026-12-01",
+  "published_date": "2026-11-30",
+  "also_urls": [
+   "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SUExWX1poOFpVcG50TWdBRjNXVy1WakdZaENYSWFRQ3RhajdxOW1FN25ZZVBxUml1Y0RlYjFjWC1jMDkzbGdZTzFsWkNqRjZDemVlRWp1SUlRNEtyR0dYOTlWR3RXdFBabDhHa1hlbGhWZHZBS3Zha1g1d2hETjg?oc=5",
+   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FWURPSjAzOGV1NS1kaG54ajBQeXl6YnZqSnZBWHNISC1EY2hTWWYtMUlkb1RPX0xJb3hTWFpYbGo0Qzd4UmxzbW91Z0MwTTFSb21IX0c4c0xvV2tCX2l3?oc=5"
+  ]
+ },
+ {
+  "source": "gnews:東京 ベーカリー オープン",
+  "title": "「ちいかわベーカリー mini」大丸東京店に12/18オープン！ ハチワレたちのお顔パンBOXも - マイナビ子育て",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45LTRpZ2kxb3BySnlWZUdMY3Ewb3NtRHd4WGsyQ3k0VzU5aG1VcEY2dUNtODlSNTFiTFlXeDMtLVk1eGgyNTVTR3RjUEdjazJXQ1VN?oc=5",
+  "published": "Mon, 30 Nov 2026 10:54:00 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE45LTRpZ2kxb3BySnlWZUdMY3Ewb3NtRHd4WGsyQ3k0VzU5aG1VcEY2dUNtODlSNTFiTFlXeDMtLVk1eGgyNTVTR3RjUEdjazJXQ1VN?oc=5\" target=\"_blank\">「ちいかわベーカリー mini」大丸東京店に12/18オープン！ ハチワレたちのお顔パンBOXも</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">マイナビ子育て</font>",
+  "seen_at": "2026-12-01",
+  "published_date": "2026-11-30",
+  "also_urls": []
+ },
+ {
+  "source": "gnews:東京 ポップアップ スイーツ",
+  "title": "【ホテル椿山荘東京】クリスマスシーズンに、ホテル椿山荘東京のスイーツが銀座に集結 銀座三越にてポップアップストアが12月9日（水）より登場 - PR TIMES",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwTlRic0RTMXFoR0M3TW1mSUJTM3F4MjJ5YjhIMjM1Z1hJaXJiSmlfNV9qRkdmYVF2ZlRIb0NzekRqODJBMUxfdEJSOEtJZXZGSC1zcktYU3BnR0hRYjBwX2wxMGhENUtzd0E?oc=5",
+  "published": "Mon, 30 Nov 2026 06:00:02 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFAwTlRic0RTMXFoR0M3TW1mSUJTM3F4MjJ5YjhIMjM1Z1hJaXJiSmlfNV9qRkdmYVF2ZlRIb0NzekRqODJBMUxfdEJSOEtJZXZGSC1zcktYU3BnR0hRYjBwX2wxMGhENUtzd0E?oc=5\" target=\"_blank\">【ホテル椿山荘東京】クリスマスシーズンに、ホテル椿山荘東京のスイーツが銀座に集結 銀座三越にてポップアップストアが12月9日（水）より登場</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+  "seen_at": "2026-12-01",
+  "published_date": "2026-11-30",
+  "also_urls": []
+ },
+ {
   "source": "gnews:東京 カフェ オープン",
   "title": "ひらまつ「カフェ・ミケランジェロ 日本橋」をオープン。イタリアやハンガリーなどヨーロッパの伝統料理を提供 - グルメ Watch",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZRWNiYTBKZTRieDJndHVMRWpkWjl0NTNhRnZ1VVJMVzdkUjgwNEpBalBrQ1BfYTNvXzFmSWtQY3ExRkJETV9RcXFCSGg3dGdzRVZNdm1renhIQU55ZE1oUnJoOVB6YmNEcHc?oc=5",
@@ -17,6 +115,48 @@
   "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9XcGFiY09sU05XREtHbElTM2RDMEYtM2xYaUdXeUZsUm5uRHVfeE5Nczh1aXRhWm93QnFsY0hDQXlWSXU2S0pXRXVUYnhvV2dmVllOWEg2LWNib2lVQUVnRHNRWDUzQWNlQ3UwQXBwLUtEbl9EUU94NHNvQlktMjA?oc=5\" target=\"_blank\">ポール・スミスの紅茶カフェ 表参道LOTUSに期間限定で誕生（FINDERS）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
   "seen_at": "2026-11-30",
   "published_date": "2026-11-29",
+  "also_urls": [
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDMwR0dJaDU2ZHp6Q1V3a0M3OUNRT3hTZDAwNDRNbGRmRDFjUmJXSlQ4Zm5ia2pPQ09UZDJDSW43c3U1THJqSUFLeUtmZEFNV29QOHhzenhYdEZEd25XOUlXQ3hiaFhTWVBmZEdzaGNrZDRrdVBRU0dZRm8zRzBqRkE2VFBIOENwYk90a1VR?oc=5"
+  ]
+ },
+ {
+  "source": "gnews:東京 ベーカリー オープン",
+  "title": "東京駅の大丸に「ちいかわベーカリー mini」12月18日オープン！ - ｄメニューニュース",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMEg3a3pxTGRELWhtTjFsSnhMME40T1ZlU2ppeFBQRk5FOTRSVElPRTlkSUpCbENiWGZwWjNteGYzRm14RFo5MlRxamJZZU5HaVB5bXNURHBfSFBIekk0a2Q5XzFlWXhPUGtqWlVIQmRFSGc2Tl9vS3RudEszMnpBRjA1MWhJbzBWeHVKb1RZdUpOYjVvbFExR2xDelDSAZwBQVVfeXFMTTBIN2t6cUxkRC1obU4xbEp4TDBONE9WZVNqaXhQUEZORTk0UlRJT0U5ZElKQmxDYlhmcFozbXhmM0ZteERaOTJUcWpiWWVOR2lQeW1zVERwX0hQSHpJNGtkOV8xZVl4T1BralpVSEJkRUhnNk5fb0t0bnRLMzJ6QUYwNTFoSW8wVnh1Sm9UWXVKTmI1b2xRMUdsQ3pQ?oc=5",
+  "published": "Sun, 29 Nov 2026 01:30:00 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNMEg3a3pxTGRELWhtTjFsSnhMME40T1ZlU2ppeFBQRk5FOTRSVElPRTlkSUpCbENiWGZwWjNteGYzRm14RFo5MlRxamJZZU5HaVB5bXNURHBfSFBIekk0a2Q5XzFlWXhPUGtqWlVIQmRFSGc2Tl9vS3RudEszMnpBRjA1MWhJbzBWeHVKb1RZdUpOYjVvbFExR2xDelDSAZwBQVVfeXFMTTBIN2t6cUxkRC1obU4xbEp4TDBONE9WZVNqaXhQUEZORTk0UlRJT0U5ZElKQmxDYlhmcFozbXhmM0ZteERaOTJUcWpiWWVOR2lQeW1zVERwX0hQSHpJNGtkOV8xZVl4T1BralpVSEJkRUhnNk5fb0t0bnRLMzJ6QUYwNTFoSW8wVnh1Sm9UWXVKTmI1b2xRMUdsQ3pQ?oc=5\" target=\"_blank\">東京駅の大丸に「ちいかわベーカリー mini」12月18日オープン！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ｄメニューニュース</font>",
+  "seen_at": "2026-12-01",
+  "published_date": "2026-11-29",
+  "also_urls": []
+ },
+ {
+  "source": "gnews:東京 ベーカリー オープン",
+  "title": "「ちいかわベーカリー mini」が大丸東京店に12月18日オープン、限定のお顔パンセットは1,770円 - えんウチ",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tdGlwdGVPdGx0Q1lPS0VMWDY3djdLcmI3YVRzd0Nyc0d1X3VyMDVpUm5DSk1ZVm9VcUtCVlRDZFhfOUo2ZUtWTzNzTWotNkI0YktEWmc3RU9aQVZRYkkwWHJBSnJocDhKQzd2VFIwMEs3MUM2aXlqZdIBeEFVX3lxTE0tdGlwdGVPdGx0Q1lPS0VMWDY3djdLcmI3YVRzd0Nyc0d1X3VyMDVpUm5DSk1ZVm9VcUtCVlRDZFhfOUo2ZUtWTzNzTWotNkI0YktEWmc3RU9aQVZRYkkwWHJBSnJocDhKQzd2VFIwMEs3MUM2aXlqZQ?oc=5",
+  "published": "Sun, 29 Nov 2026 04:00:00 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE0tdGlwdGVPdGx0Q1lPS0VMWDY3djdLcmI3YVRzd0Nyc0d1X3VyMDVpUm5DSk1ZVm9VcUtCVlRDZFhfOUo2ZUtWTzNzTWotNkI0YktEWmc3RU9aQVZRYkkwWHJBSnJocDhKQzd2VFIwMEs3MUM2aXlqZdIBeEFVX3lxTE0tdGlwdGVPdGx0Q1lPS0VMWDY3djdLcmI3YVRzd0Nyc0d1X3VyMDVpUm5DSk1ZVm9VcUtCVlRDZFhfOUo2ZUtWTzNzTWotNkI0YktEWmc3RU9aQVZRYkkwWHJBSnJocDhKQzd2VFIwMEs3MUM2aXlqZQ?oc=5\" target=\"_blank\">「ちいかわベーカリー mini」が大丸東京店に12月18日オープン、限定のお顔パンセットは1,770円</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">えんウチ</font>",
+  "seen_at": "2026-12-01",
+  "published_date": "2026-11-29",
+  "also_urls": []
+ },
+ {
+  "source": "gnews:東京 期間限定 カフェ",
+  "title": "表参道の裏通りで、英国の午後を。ポール・スミス日本初のポップアップカフェがLOTUSに誕生 - finders.me",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84TzdTdnJGN2toLWhGNDlKN0hSX2ZvWnRMbHFraXpXeGtkcWUtQ2ZnRXhxV0otRVN5d0xNdnU2b2RJNDBuWDRFOU1xaWlRQQ?oc=5",
+  "published": "Sun, 29 Nov 2026 23:14:43 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE84TzdTdnJGN2toLWhGNDlKN0hSX2ZvWnRMbHFraXpXeGtkcWUtQ2ZnRXhxV0otRVN5d0xNdnU2b2RJNDBuWDRFOU1xaWlRQQ?oc=5\" target=\"_blank\">表参道の裏通りで、英国の午後を。ポール・スミス日本初のポップアップカフェがLOTUSに誕生</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">finders.me</font>",
+  "seen_at": "2026-12-01",
+  "published_date": "2026-11-29",
+  "also_urls": []
+ },
+ {
+  "source": "gnews:東京 カフェ オープン",
+  "title": "完全予約制のスイーツカフェ「LE FLEUR TOKYO」が2026年11月28日（金）恵比寿にグランドオープン - フーズチャネル",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ELUNmSlZNVUo2T3VGNWdxTHNSQ1B2dlFNSzJCczd1UHBJNlpneU1mTllNXy15ck4zQmdPYjFNZEY3VGhMR3V3enFpVVc0SUF6UUFYZU13?oc=5",
+  "published": "Sat, 28 Nov 2026 17:01:29 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ELUNmSlZNVUo2T3VGNWdxTHNSQ1B2dlFNSzJCczd1UHBJNlpneU1mTllNXy15ck4zQmdPYjFNZEY3VGhMR3V3enFpVVc0SUF6UUFYZU13?oc=5\" target=\"_blank\">完全予約制のスイーツカフェ「LE FLEUR TOKYO」が2026年11月28日（金）恵比寿にグランドオープン</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">フーズチャネル</font>",
+  "seen_at": "2026-12-01",
+  "published_date": "2026-11-28",
   "also_urls": []
  },
  {
@@ -50,6 +190,26 @@
   "also_urls": []
  },
  {
+  "source": "gnews:東京 ベーカリー オープン",
+  "title": "“東京駅直結”の「ちいかわベーカリー」がオープン 人気のパン3種がセットになって登場 - オリコンニュース",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92eW5CQjVFb1VVODdELUlPZUo4bWY4bmdkOXAwQkN5czZNc3g5bHp0MXhudmhoNlY5TXU5eXZVeFRBX2VnSTh6cXJ3YnRFYUlxMkZJX0JjaXNUdw?oc=5",
+  "published": "Fri, 27 Nov 2026 04:39:28 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE92eW5CQjVFb1VVODdELUlPZUo4bWY4bmdkOXAwQkN5czZNc3g5bHp0MXhudmhoNlY5TXU5eXZVeFRBX2VnSTh6cXJ3YnRFYUlxMkZJX0JjaXNUdw?oc=5\" target=\"_blank\">“東京駅直結”の「ちいかわベーカリー」がオープン 人気のパン3種がセットになって登場</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">オリコンニュース</font>",
+  "seen_at": "2026-12-01",
+  "published_date": "2026-11-27",
+  "also_urls": []
+ },
+ {
+  "source": "gnews:東京 期間限定 カフェ",
+  "title": "ピングー45周年をお祝いする「ピングーカフェ」が東京ソラマチ(R)に期間限定オープン！乙女心をくすぐるメニュー＆グッズを展開 - ウォーカープラス",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9waGpiQzF0emZpS19vdnRKZ2t3UkRxdlY1TEtrR2E4ZUJWR21WMUtzNTFXeGRJMjFSVXJ5TFNvdkdmOVI2cFAxWTBkOFNkM2ZhRk14dGxB0gFbQVVfeXFMTlV2S19HaTFyT25QR094SENHZHNSWWV3aDlZbkdBUmFEcEhtQzZsMV9OZTU5X044NVZxeWc0Y2c2TFA0SDNSNEZoMmdkck1SY2FBLVZQNUZzQ0l2dw?oc=5",
+  "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9waGpiQzF0emZpS19vdnRKZ2t3UkRxdlY1TEtrR2E4ZUJWR21WMUtzNTFXeGRJMjFSVXJ5TFNvdkdmOVI2cFAxWTBkOFNkM2ZhRk14dGxB0gFbQVVfeXFMTlV2S19HaTFyT25QR094SENHZHNSWWV3aDlZbkdBUmFEcEhtQzZsMV9OZTU5X044NVZxeWc0Y2c2TFA0SDNSNEZoMmdkck1SY2FBLVZQNUZzQ0l2dw?oc=5\" target=\"_blank\">ピングー45周年をお祝いする「ピングーカフェ」が東京ソラマチ(R)に期間限定オープン！乙女心をくすぐるメニュー＆グッズを展開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ウォーカープラス</font>",
+  "seen_at": "2026-12-01",
+  "published_date": "2026-11-27",
+  "also_urls": []
+ },
+ {
   "source": "gnews:東京 スイーツフェス 催事",
   "title": "画像1 / 12＞エキナカで”スイーツ巡り”はいかが？グランスタ東京＆丸の内で「夏味グラススイーツフェア」開催 - ウォーカープラス",
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfa041ZkxSYkhMNll2clV4TUFMMWZHMFVqOXlGYWZBZkZ3bVRSbUxaX0VpcC0wbmdteG8yXzd4eTVCaFZQU1ZpS1ZMMlRrTllEbWxYdHYtc19PMHpJTGlCd3NjVXhaTm5qd3AyU213?oc=5",
@@ -60,26 +220,26 @@
   "also_urls": []
  },
  {
-  "source": "gnews:東京 コーヒースタンド オープン",
-  "title": "【ナルミヤキャラクターズ】東京・大阪に期間限定カフェオープン！ ベリエちゃん＆新キャラ「リパンちゃん」「ワンピーちゃん」も登場♡ - 講談社コクリコ",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SVk5maVZNQklER1BkYnF2Q3JabWtMMHlVeVRVbnhzMVRKX0hQVlhfeHQ4VVYxTDBWd3FjbDFZaERfNjlqa2hCRFVjcHBkTGNRZWJDX1pHTHp3bVJfcGJvaWFDV00xWFBXWmlRaEd2SQ?oc=5",
-  "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1SVk5maVZNQklER1BkYnF2Q3JabWtMMHlVeVRVbnhzMVRKX0hQVlhfeHQ4VVYxTDBWd3FjbDFZaERfNjlqa2hCRFVjcHBkTGNRZWJDX1pHTHp3bVJfcGJvaWFDV00xWFBXWmlRaEd2SQ?oc=5\" target=\"_blank\">【ナルミヤキャラクターズ】東京・大阪に期間限定カフェオープン！ ベリエちゃん＆新キャラ「リパンちゃん」「ワンピーちゃん」も登場♡</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">講談社コクリコ</font>",
-  "seen_at": "2026-11-27",
-  "published_date": "2026-10-14",
-  "also_urls": [
-   "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0R6UVZEcUg4ZUNtLU9WbjlxdGdPb2o5amNOb0RCTmxMak1pWE1odEJ2UXl3Tk1QdklBZFlvSnljVHM5WDNNMGo4RGNtMHBoSWtNN3FYQzFhSGdlTXQzZ1VmWkxhWDV5cUkwWVVMTXJYZnE0dHY5cnNlc2swOUlUak1rYnE?oc=5"
-  ]
+  "source": "gnews:東京 ベーカリー オープン",
+  "title": "人気ベーカリーの新業態パンビストロ「ビストロイケダヤマ」五反田にオープン｜レッツエンジョイ東京 - レッツエンジョイ東京",
+  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Qd2FlLWh6d2o3bVl2SVBUbi12ZDJGWXEwNVNqbmtkcHNuOEphTGtPZFJwSG04clVyUkpfZFlpM24xcVFIbWplU2IyUkRoNlk?oc=5",
+  "published": "Wed, 18 Nov 2026 08:00:00 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Qd2FlLWh6d2o3bVl2SVBUbi12ZDJGWXEwNVNqbmtkcHNuOEphTGtPZFJwSG04clVyUkpfZFlpM24xcVFIbWplU2IyUkRoNlk?oc=5\" target=\"_blank\">人気ベーカリーの新業態パンビストロ「ビストロイケダヤマ」五反田にオープン｜レッツエンジョイ東京</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レッツエンジョイ東京</font>",
+  "seen_at": "2026-12-01",
+  "published_date": "2026-11-18",
+  "also_urls": []
  },
  {
   "source": "gnews:東京 カフェ オープン",
-  "title": "【新規OPEN】東京新宿区・新大久保に体と心をととのえる“公園のようなカフェ”「Morning Park Cafe」が11月6日(金)グランドオープン！11月3日(火)・4日(水)はプレオープン開催 | ノーラン・エステートサービス株式会社のプレスリリース - PR TIMES",
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDS2NsUXlLY0dsVHJqT2ItSHhQY0t2S0U2SXRQX2VjZWhYWlhwbS1CTFZycVkxd0dWeDllWmx4X05mWjdTeklFM2h6MEo4bnhyeTJwYUFMY05LTUNZa1NIZ2ViZ21UY0FSQ2c?oc=5",
+  "title": "【ナルミヤキャラクターズ】東京・大阪に期間限定カフェオープン！ ベリエちゃん＆新キャラ「リパンちゃん」「ワンピーちゃん」も登場♡ - 講談社コクリコ",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0R6UVZEcUg4ZUNtLU9WbjlxdGdPb2o5amNOb0RCTmxMak1pWE1odEJ2UXl3Tk1QdklBZFlvSnljVHM5WDNNMGo4RGNtMHBoSWtNN3FYQzFhSGdlTXQzZ1VmWkxhWDV5cUkwWVVMTXJYZnE0dHY5cnNlc2swOUlUak1rYnE?oc=5",
   "published": "Wed, 14 Oct 2026 07:00:00 GMT",
-  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBDS2NsUXlLY0dsVHJqT2ItSHhQY0t2S0U2SXRQX2VjZWhYWlhwbS1CTFZycVkxd0dWeDllWmx4X05mWjdTeklFM2h6MEo4bnhyeTJwYUFMY05LTUNZa1NIZ2ViZ21UY0FSQ2c?oc=5\" target=\"_blank\">【新規OPEN】東京新宿区・新大久保に体と心をととのえる“公園のようなカフェ”「Morning Park Cafe」が11月6日(金)グランドオープン！11月3日(火)・4日(水)はプレオープン開催 | ノーラン・エステートサービス株式会社のプレスリリース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-  "seen_at": "2026-11-27",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQV0R6UVZEcUg4ZUNtLU9WbjlxdGdPb2o5amNOb0RCTmxMak1pWE1odEJ2UXl3Tk1QdklBZFlvSnljVHM5WDNNMGo4RGNtMHBoSWtNN3FYQzFhSGdlTXQzZ1VmWkxhWDV5cUkwWVVMTXJYZnE0dHY5cnNlc2swOUlUak1rYnE?oc=5\" target=\"_blank\">【ナルミヤキャラクターズ】東京・大阪に期間限定カフェオープン！ ベリエちゃん＆新キャラ「リパンちゃん」「ワンピーちゃん」も登場♡</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">講談社コクリコ</font>",
+  "seen_at": "2026-11-29",
   "published_date": "2026-10-14",
-  "also_urls": []
+  "also_urls": [
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SVk5maVZNQklER1BkYnF2Q3JabWtMMHlVeVRVbnhzMVRKX0hQVlhfeHQ4VVYxTDBWd3FjbDFZaERfNjlqa2hCRFVjcHBkTGNRZWJDX1pHTHp3bVJfcGJvaWFDV00xWFBXWmlRaEd2SQ?oc=5"
+  ]
  },
  {
   "source": "gnews:東京 パンケーキ 新店",
@@ -98,6 +258,16 @@
   "published": "Wed, 14 Oct 2026 07:00:00 GMT",
   "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTFBxdUhsYU04WGVMWjhpQ3VWSXRXZEU2cnptZ0ZyaVNPUkl0UGlYVnVfQ2daQng0ZGMxVWlqTE1SZVhIQQ?oc=5\" target=\"_blank\">スウェーデン気分を東京で！「moz × Åter Tokyo」コラボカフェが1か月限定オープン</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LifTe 北欧の暮らし</font>",
   "seen_at": "2026-11-29",
+  "published_date": "2026-10-14",
+  "also_urls": []
+ },
+ {
+  "source": "gnews:東京 カフェ オープン",
+  "title": "【新規OPEN】東京新宿区・新大久保に体と心をととのえる“公園のようなカフェ”「Morning Park Cafe」が11月6日(金)グランドオープン！11月3日(火)・4日(水)はプレオープン開催 | ノーラン・エステートサービス株式会社のプレスリリース - PR TIMES",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDS2NsUXlLY0dsVHJqT2ItSHhQY0t2S0U2SXRQX2VjZWhYWlhwbS1CTFZycVkxd0dWeDllWmx4X05mWjdTeklFM2h6MEo4bnhyeTJwYUFMY05LTUNZa1NIZ2ViZ21UY0FSQ2c?oc=5",
+  "published": "Wed, 14 Oct 2026 07:00:00 GMT",
+  "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBDS2NsUXlLY0dsVHJqT2ItSHhQY0t2S0U2SXRQX2VjZWhYWlhwbS1CTFZycVkxd0dWeDllWmx4X05mWjdTeklFM2h6MEo4bnhyeTJwYUFMY05LTUNZa1NIZ2ViZ21UY0FSQ2c?oc=5\" target=\"_blank\">【新規OPEN】東京新宿区・新大久保に体と心をととのえる“公園のようなカフェ”「Morning Park Cafe」が11月6日(金)グランドオープン！11月3日(火)・4日(水)はプレオープン開催 | ノーラン・エステートサービス株式会社のプレスリリース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
+  "seen_at": "2026-12-01",
   "published_date": "2026-10-14",
   "also_urls": []
  },
@@ -128,6 +298,16 @@
   "published": "",
   "summary": "[株式会社Kingfisher]\nピラティスで身体を整え、低酸素トレーニングで身体の可能性を引き出す。Studio Kingfisherが4周年を迎え、低酸素ルームを導入。12月9日、後楽園に新店舗グランドオープン\nジョセフ・ピラティスの誕生日に、茗荷...",
   "seen_at": "2026-11-30",
+  "published_date": null,
+  "also_urls": []
+ },
+ {
+  "source": "cotrip",
+  "title": "おひとりさまモーニングも♪ 蔵前のレトロビルをまるごと楽しむ「SUNDAE APART」",
+  "url": "https://co-trip.jp/article/738622",
+  "published": "2026-11-30T20:45:00+09:00",
+  "summary": "下町風情と新しいカルチャーが心地よく混ざり合う蔵前。そんな街の雰囲気に溶け込む「SUNDAE APART」は、築60年超のビルをリノベーションして生まれた、さまざまな楽しみがぎゅっと詰まった空間です。モーニングや焼きたての今川焼きを味わったり、ヴィンテージ雑貨を眺めたり。地下1階から4階まで、フロアごとに異なる雰囲気も魅力のひとつ。その日の気分に合わせて過ごす場所を選べるから、何度も足を運びたくなりますよ。\n\n\t\t\t\t\t\n都営浅草線・蔵前駅から歩いて約1分。大通り沿いに建つ「SUNDAE APART」は、築60年を超える細長いビル一棟をリノベーションした複合施設です。\n\t\t\t\t\t\n1階にはカウンター、地下1階と4階には喫茶スペース、2階にはヴィンテージショップがあり、土日祝日は3階も喫茶スペースとして開放されます。\n\t\t\t\t\t\nお店に入ると、スタッフがコーヒーを淹れたり、今川焼きを焼いたりする姿が。カウンター越しには、スタッフとお客さんの何気ない会話も聞こえてきます。\n\t\t\t\t\t\t\t\t\t\t\n1階で注文したら、その日の気分に合わせて好きなフロアへ。大きな窓から光が差し込む4階では、街の景色を眺めながらのんびりと。一方、地下1階は隠れ家のような雰囲気で、時間を忘れてじっくりとコーヒーを味わいたくなります。\n\nオーナーの木村さんは、美容師でもあり、複数のカフェや喫茶店を手がけています。どのお店でも大切にしているのは、店名の「サンデー」のように、異なるものが混ざり合う面白さ。SUNDAE APARTでも、何度訪れても違った過ごし方を楽しめるようにと、あえてフロアごとの雰囲気を変えたのだそう。\t\t\t\t\t\n各フロアにラジオが置かれているのも、SUNDAE APARTならではのこだわり。静かすぎると落ち着かず、音楽では空間の雰囲気が決まりすぎてしまうため、人の声がほどよく聞こえるラジオを選んだのだとか。\n\nラジオから流れる声に、街の音やスタッフの話し声、時には鳥のさえずりも。さまざまな音に包まれて過ごすうちに、自然と心がほどけていきます。\n\t\t\t\t\t\n8時30分から11時まで楽しめるのが、ひとつひとつの食材にこだわったモーニング。サンデープレートのほか、カンパーニュを使ったオープンサンド2種と、あんバタートーストから選べます。\n\n名古屋で話題のベーカリー「KISO」の食パンや、オーナーの木村さんが暮らす和歌山のベーカリー「寧暮（ネイボ）」のカンパーニュなど、こだわりのパンが主役。\n\t\t\t\t\t\n今回いただいたのは、アボカドをたっぷりのせたオープンサンド。厚切りのカンパーニュは、ふかふか、もちもちとした食感で、噛むほどに小麦のうまみが広がります。アボカドには、お酢やオリーブオイルなどを合わせた木村さん考案のオリジナルソースを使用。素材のおいしさを生かしたシンプルな味わいです。\n\t\t\t\t\t\nモーニングに合わせたいのが、熊本のロースター「Gluck Coffee Spot」の豆を使ったカフェラテ。苦味が少なく、まろやかで飲みやすい一杯です。\n\n和歌山のパンに、熊本のコーヒー。朝の光の中で各地のおいしいものをゆっくり味わえば、いい1日が始まりそう。\t\t\t\t\t\n1階で焼き上げる今川焼きは、和菓子好きの木村さんが、下町情緒の残る蔵前に似合うおやつとして考案したメニュー。あんこも生地もこだわり抜いた、お店の看板商品です。\n\t\t\t\t\t\n中にぎっしり詰まったあんこは、約100年の歴史を持つ老舗「丸勝商店」に特別に作ってもらったもの。小豆の粒の大きさまで調整してもらい、こしあんと粒あんの中間のような、なめらかな口当たりを目指しました。\n\n生地も、理想のもっちり感を求めて約1か月にわたり何度も試作を重ねたのだそう。ひと口ほおばると、香ばしい生地のほどよい弾力と、あんこのやさしい甘さが口いっぱいに広がります。\n\t\t\t\t\t\nカフェでひと息ついたら、2階のヴィンテージショップものぞいてみましょう。どこか懐かしさを感じる家具や照明、ユニークな雑貨など、思わず手に取りたくなるアイテムがずらり。\n\n木村さんがセレクトするのは、「家にあったら面白い」と感じるもの。ポストモダンやミッドセンチュリー、和のテイストなど、異なるスタイルを組み合わせる面白さを大切にしているのだそう。\n\t\t\t\t\t\nまた、今川焼きやモーニングで使われている「Part.」の器も販売。元スタッフが手がけるもので、ひとつひとつ異なる表情とやわらかなフォルムが愛らしく、手仕事ならではのぬくもりが感じられます。\n\nモーニングや今川焼き、個性豊かなヴィンテージに、ラジオから流れる声。さまざまな魅力が自然と溶け合う「SUNDAE APART」で、自分のペースで過ごす心地よいひとときをどうぞ。",
+  "seen_at": "2026-12-01",
   "published_date": null,
   "also_urls": []
  }
