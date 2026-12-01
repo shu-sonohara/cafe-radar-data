@@ -1617,7 +1617,9 @@
    },
    "confidence": "official",
    "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000030.000129324.html"
+    "https://prtimes.jp/main/html/rd/p/000000030.000129324.html",
+    "https://oggi.jp/7712721",
+    "https://www.walkerplus.com/article/1312064/"
    ],
    "summary": "福岡発ベーカリー「AMAM DACOTAN」の新カフェブランド「AMAM DACOTAN cafe&bake」が2025年12月6日、表参道にオープン。焼き菓子に特化した「生ベイク」など新しいベイク体験を提供。",
    "collected_at": "2026-08-22",
@@ -3701,7 +3703,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-01",
+    "checked_at": "2026-12-01",
     "source": null
    }
   },
@@ -3862,7 +3864,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-01",
+    "checked_at": "2026-12-01",
     "source": null
    }
   },
@@ -4016,7 +4018,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-01",
+    "checked_at": "2026-12-01",
     "source": null
    }
   },
@@ -4078,7 +4080,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-01",
+    "checked_at": "2026-12-01",
     "source": null
    }
   },
@@ -4284,12 +4286,12 @@
    "confidence": "official",
    "sources": [
     "https://prtimes.jp/main/html/rd/p/000000141.000007029.html",
+    "https://matcha-jp.com/jp/27854",
     "https://www.wwdjapan.com/?p=2532364",
-    "https://co-trip.jp/article/738563",
-    "https://matcha-jp.com/jp/27854"
+    "https://co-trip.jp/article/738563"
    ],
    "summary": "スワロフスキー銀座2階に期間限定カフェ「Café Swarovski」がオープン。パティシエ江藤英樹氏監修のスイーツやNespressoコーヒー、モクテルなどを提供。予約優先・90分制。",
-   "collected_at": "2026-10-21",
+   "collected_at": "2026-12-01",
    "id": "4baf8b4df55a",
    "is_new": false,
    "freshness": null,
@@ -5748,10 +5750,11 @@
    },
    "confidence": "official",
    "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000280.000097330.html"
+    "https://prtimes.jp/main/html/rd/p/000000280.000097330.html",
+    "https://gourmet.watch.impress.co.jp/docs/news/2160216.html"
    ],
    "summary": "代官山発の人気イタリアンカフェ「カフェ・ミケランジェロ」が日本橋交差点近くに新店舗をオープン。代官山の人気パスタやヨーロッパ各地の料理を提供する。",
-   "collected_at": "2026-11-28",
+   "collected_at": "2026-12-01",
    "id": "6300d981b492",
    "is_new": true,
    "freshness": 30,
@@ -5918,6 +5921,82 @@
     "checked_at": "2026-11-30",
     "source": "https://prtimes.jp/main/html/rd/p/000000269.000035671.html"
    }
+  },
+  {
+   "type": "popup",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "ホテル椿山荘東京 銀座三越ポップアップストア",
+   "area": "銀座",
+   "address": "東京都中央区銀座4-6-16 銀座三越 本館地下2階 ギンザスイーツパークI",
+   "lat": 35.671577,
+   "lng": 139.765594,
+   "period": {
+    "start": "2026-12-09",
+    "end": "2026-12-15"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://hotel-chinzanso-tokyo.jp/wp/wp-content/uploads/261130__ginzamitsukoshi_final.pdf"
+   ],
+   "summary": "ホテル椿山荘東京が銀座三越で2回目のスイーツポップアップを開催。「和栗といちじくのシュトーレン」先行販売や新作生ケーキ5種、看板商品「東京雲海プリン」など。",
+   "collected_at": "2026-12-01",
+   "id": "dadb212b6172",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
+  },
+  {
+   "type": "popup",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "あさぎり牛乳",
+   "area": "吉祥寺",
+   "address": "東京都武蔵野市吉祥寺南町1-1-24 アトレ吉祥寺 本館1階4番街",
+   "lat": 35.703297,
+   "lng": 139.579697,
+   "period": {
+    "start": "2026-12-04",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000094.000161984.html"
+   ],
+   "summary": "静岡のミルクスイーツブランド「あさぎり牛乳」がアトレ吉祥寺に催事出店。過去の同館催事では1万9千人が来店。",
+   "collected_at": "2026-12-01",
+   "id": "5fe91176ca71",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
+  },
+  {
+   "type": "popup",
+   "genre": [
+    "カフェ",
+    "コラボカフェ"
+   ],
+   "name": "『劇場版 薬屋のひとりごと 亡妃の秘宝』カフェ",
+   "area": "池袋",
+   "address": "東京都豊島区東池袋1-30-3 B1F BOX cafe&space グランドスケープ池袋店",
+   "lat": 35.730762,
+   "lng": 139.716202,
+   "period": {
+    "start": "2026-12-11",
+    "end": "2027-01-17"
+   },
+   "confidence": "media",
+   "sources": [
+    "https://game.watch.impress.co.jp/docs/news/2160556.html"
+   ],
+   "summary": "劇場版公開記念のコラボカフェが東京・愛知・大阪・福岡で順次開催。東京会場は池袋。「選べる包子とスープのプレート」など猫猫たちの旅路をイメージしたメニューを提供。",
+   "collected_at": "2026-12-01",
+   "id": "8700fae918d2",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
   },
   {
    "type": "new_cafe",
