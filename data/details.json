@@ -678,6 +678,13 @@
   "note": "開店8:00・月曜定休との記載はあるが閉店時間が媒体により不定で確定できず。公式SNSで要確認",
   "source": null
  },
+ "5fe91176ca71": {
+  "checked_at": "2026-12-02",
+  "closed": null,
+  "hours": "10:00–21:00",
+  "note": "",
+  "source": "https://prtimes.jp/main/html/rd/p/000000094.000161984.html"
+ },
  "60d00dd71f84": {
   "checked_at": "2026-11-09",
   "closed": null,
@@ -929,6 +936,13 @@
   "hours": "7:00–20:00",
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000000010.000165013.html"
+ },
+ "8700fae918d2": {
+  "checked_at": "2026-12-02",
+  "closed": null,
+  "hours": null,
+  "note": "公式サイト・記事に営業時間の記載なし",
+  "source": null
  },
  "873e8ba89bf7": {
   "checked_at": "2026-11-03",
@@ -1496,6 +1510,13 @@
   "hours": null,
   "note": "公式情報で営業時間の記載を確認できず（TableCheck等に記載なし）",
   "source": null
+ },
+ "dadb212b6172": {
+  "checked_at": "2026-12-02",
+  "closed": "施設に準ずる",
+  "hours": "10:00–20:00（施設に準ずる）",
+  "note": "銀座三越本館の営業時間。催事個別の時間は未公表",
+  "source": "https://www.walkerplus.com/spot/ar0313s04594/data.html"
  },
  "db5f33bc07fe": {
   "checked_at": "2026-11-13",

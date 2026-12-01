@@ -9957,5 +9957,28 @@
   "summary": "劇場版公開記念のコラボカフェが東京・愛知・大阪・福岡で順次開催。東京会場は池袋。「選べる包子とスープのプレート」など猫猫たちの旅路をイメージしたメニューを提供。",
   "collected_at": "2026-12-01",
   "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "葬送のフリーレンCafe ～Winter Journey～",
+  "area": "新宿",
+  "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿8階 BOX cafe&space ルミネエスト新宿1号店",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-17",
+   "end": "2027-02-07"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000000340.000086964.html"
+  ],
+  "summary": "TVアニメ『葬送のフリーレン』のテーマカフェ冬編。足湯シーンを再現した「ぽかぽか足湯ラテ」、ミミックサンド再販売など。",
+  "collected_at": "2026-12-02",
+  "id": ""
  }
 ]

@@ -7551,5 +7551,52 @@
   "summary": "スワロフスキー銀座にホリデー限定カフェが登場。代官山「PAYSAGE」の江藤英樹シェフによるスイーツやNespressoコーヒーを提供。予約優先・1日10食限定。",
   "collected_at": "2026-12-01",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ",
+   "コーヒー"
+  ],
+  "name": "プロント珈琲庭園 nonowa国立店",
+  "area": "国立",
+  "address": "東京都国立市北1-14-17 nonowa国立WEST",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-15",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.watch.impress.co.jp/docs/news/2156663.html",
+   "https://www.haveagood-holiday.com/ko/articles/pronto-coffee-garden-nonowa-kunitachi-opening"
+  ],
+  "summary": "プロントの新業態「珈琲庭園」1号店がJR国立駅nonowa口直結の商業施設にオープン。注文ごとに豆を挽くフルサービス型カフェ。49席（テーブル42・カウンター7）。営業時間7:00-22:00（LO21:30）。",
+  "collected_at": "2026-12-02",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "ぽすくまのおきにいり2026〜コラボカフェ〜",
+  "area": "神宮前",
+  "address": "東京都渋谷区神宮前6丁目32番10号 ECO FARM CAFE 632",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-09",
+   "end": "2026-12-13"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://www.post.japanpost.jp/event/tegami/posukumacafe2026/tokyo/"
+  ],
+  "summary": "日本郵便のキャラクター「ぽすくま」のコラボカフェ。コラボメニュー・グッズ販売は11:00-20:00（フード類LO19:00、最終入場19:30）。",
+  "collected_at": "2026-12-02",
+  "id": ""
  }
 ]
