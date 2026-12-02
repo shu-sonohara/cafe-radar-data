@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01",
+ "updated_at": "2026-12-02",
  "items": [
   {
    "type": "new_cafe",
@@ -4556,36 +4556,6 @@
   {
    "type": "popup",
    "genre": [
-    "スイーツ"
-   ],
-   "name": "Mr. CHEESECAKE YOUR CITY(小田急百貨店町田店)",
-   "area": "町田",
-   "address": "東京都町田市原町田6-12-20",
-   "lat": 35.544312,
-   "lng": 139.445557,
-   "period": {
-    "start": "2026-11-25",
-    "end": "2026-12-01"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://www.fashion-press.net/news/152491"
-   ],
-   "summary": "小田急百貨店町田店B1F食品催事場に「Mr. CHEESECAKE YOUR CITY」期間限定ストアが出店。会場限定の「ミスターチーズケーキ ストロベリー」等を販売。",
-   "collected_at": "2026-10-28",
-   "id": "8ce7fbe1bc9d",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-07",
-    "source": null
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
     "カフェ",
     "コラボカフェ"
    ],
@@ -5471,10 +5441,11 @@
    },
    "confidence": "media",
    "sources": [
-    "https://www.watch.impress.co.jp/docs/news/2156663.html"
+    "https://www.watch.impress.co.jp/docs/news/2156663.html",
+    "https://www.haveagood-holiday.com/ko/articles/pronto-coffee-garden-nonowa-kunitachi-opening"
    ],
    "summary": "プロントの新業態「珈琲庭園」1号店。注文ごとに豆を挽くフルサービス型で、JR国立駅直結のnonowa国立WESTに12月15日オープン。",
-   "collected_at": "2026-11-21",
+   "collected_at": "2026-12-02",
    "id": "b712e371199e",
    "is_new": true,
    "freshness": 30,
@@ -5600,7 +5571,7 @@
     "https://www.shibukei.com/release/691555/"
    ],
    "summary": "TVアニメ『葬送のフリーレン』のテーマカフェ「Winter Journey」が東京・大阪で開催。東京会場はBOX cafe&space ルミネエスト新宿1号店。フリーレン・ヒンメル・フェルン・シュタルクをイメージしたスープや魔導書サンド、再販売のミミックサンドなどを提供。",
-   "collected_at": "2026-11-30",
+   "collected_at": "2026-12-02",
    "id": "a914aeefc7cc",
    "is_new": false,
    "freshness": null,
@@ -5945,7 +5916,12 @@
    "id": "dadb212b6172",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": "10:00–20:00（施設に準ずる）",
+    "closed": "施設に準ずる",
+    "checked_at": "2026-12-02",
+    "source": "https://www.walkerplus.com/spot/ar0313s04594/data.html"
+   }
   },
   {
    "type": "popup",
@@ -5970,7 +5946,12 @@
    "id": "5fe91176ca71",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": "10:00–21:00",
+    "closed": null,
+    "checked_at": "2026-12-02",
+    "source": "https://prtimes.jp/main/html/rd/p/000000094.000161984.html"
+   }
   },
   {
    "type": "popup",
@@ -5996,7 +5977,12 @@
    "id": "8700fae918d2",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-02",
+    "source": null
+   }
   },
   {
    "type": "new_cafe",
@@ -6850,6 +6836,32 @@
     "checked_at": "2026-11-21",
     "source": "https://bestcalendar.jp/press/163991"
    }
+  },
+  {
+   "type": "popup",
+   "genre": [
+    "カフェ",
+    "コラボカフェ"
+   ],
+   "name": "ぽすくまのおきにいり2026〜コラボカフェ〜",
+   "area": "神宮前",
+   "address": "東京都渋谷区神宮前6丁目32番10号 ECO FARM CAFE 632",
+   "lat": 35.668056,
+   "lng": 139.704285,
+   "period": {
+    "start": "2026-12-09",
+    "end": "2026-12-13"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://www.post.japanpost.jp/event/tegami/posukumacafe2026/tokyo/"
+   ],
+   "summary": "日本郵便のキャラクター「ぽすくま」のコラボカフェ。コラボメニュー・グッズ販売は11:00-20:00（フード類LO19:00、最終入場19:30）。",
+   "collected_at": "2026-12-02",
+   "id": "589b6662b7db",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
   }
  ]
 }
