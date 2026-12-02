@@ -7598,5 +7598,75 @@
   "summary": "日本郵便のキャラクター「ぽすくま」のコラボカフェ。コラボメニュー・グッズ販売は11:00-20:00（フード類LO19:00、最終入場19:30）。",
   "collected_at": "2026-12-02",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ",
+   "コーヒー"
+  ],
+  "name": "Drop Coffee Roasters",
+  "area": "中野",
+  "address": "東京都中野区中野3-34-28 中野マルイ 2F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-09-18",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://san-tatsu.jp/pressrelease/560092/",
+   "https://www.timeout.jp/tokyo/ja/news/drop-coffee-roasters-082626"
+  ],
+  "summary": "スウェーデン・ストックホルム発のスペシャルティコーヒー焙煎店「Drop Coffee Roasters」が日本1号店を中野マルイ2階にオープン。営業時間8:00〜22:00。",
+  "collected_at": "2026-12-03",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "スイーツ"
+  ],
+  "name": "カフェ スワロフスキー",
+  "area": "銀座",
+  "address": "東京都中央区銀座8-9-15 ジュエルボックス銀座 2階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-28",
+   "end": "2026-12-25"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://www.swarovski.com/en-JP/s-cafe-swarovski-ginza"
+  ],
+  "summary": "スワロフスキー銀座2階に期間限定「カフェ スワロフスキー」。「ペイサージュ」江藤英樹シェフ監修スイーツとネスプレッソのドリンクを提供。予約優先・90分制。",
+  "collected_at": "2026-12-03",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "ぽすくまのおきにいり2026〜期間限定コラボカフェ〜 東京店舗",
+  "area": "神宮前・原宿",
+  "address": "東京都渋谷区神宮前6-32-10（ECO FARM CAFE 632）",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-09",
+   "end": "2026-12-13"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://www.post.japanpost.jp/event/tegami/posukumacafe2026/tokyo/"
+  ],
+  "summary": "日本郵便のキャラクター「ぽすくま」の期間限定コラボカフェ。フード提供11:00〜20:00（L.O.19:00）。明治神宮前駅7番出口から徒歩2分。",
+  "collected_at": "2026-12-03",
+  "id": ""
  }
 ]

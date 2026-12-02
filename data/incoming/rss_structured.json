@@ -9980,5 +9980,74 @@
   "summary": "TVアニメ『葬送のフリーレン』のテーマカフェ冬編。足湯シーンを再現した「ぽかぽか足湯ラテ」、ミミックサンド再販売など。",
   "collected_at": "2026-12-02",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ"
+  ],
+  "name": "本と喫茶パラード",
+  "area": "上馬・三軒茶屋",
+  "address": "東京都世田谷区上馬4-41-4",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-09-11",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.timeout.jp/tokyo/ja/news/hon-to-kissa-parade-102326",
+   "https://www.kosho.or.jp/abouts/?id=12042230"
+  ],
+  "summary": "渋谷で2025年開業した古本屋併設の喫茶店が、建物建て替えを機に上馬へ移転し2026年9月11日に再スタート。弦巻通りに面した大きなガラス窓が特徴。",
+  "collected_at": "2026-12-03",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "ミッフィーほかほかダイニング",
+  "area": "押上・東京スカイツリータウン",
+  "address": "東京都墨田区押上1-1-2 東京スカイツリータウン・ソラマチ タワーヤード1F（BOX cafe&space 東京ソラマチ店）",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-31",
+   "end": "2027-01-24"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.enjoytokyo.jp/event/2090207/"
+  ],
+  "summary": "ミッフィーをテーマにした“ほかほか”メニューのダイニングが東京・大阪で期間限定開催。東京はBOX cafe&space 東京ソラマチ店にて開催。",
+  "collected_at": "2026-12-03",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "葬送のフリーレンCafe ～Winter Journey～",
+  "area": "新宿三丁目",
+  "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿8階（BOX cafe&space ルミネエスト新宿1号店）",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-17",
+   "end": "2027-02-07"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000000340.000086964.html"
+  ],
+  "summary": "TVアニメ『葬送のフリーレン』の冬テーマカフェが東京・大阪で開催。東京会場はルミネエスト新宿。魔導書サンドや足湯ラテなど冬限定メニューを提供。",
+  "collected_at": "2026-12-03",
+  "id": ""
  }
 ]

@@ -406,11 +406,11 @@
   "source": "https://www.famitsu.com/article/202605/74383"
  },
  "412d7a3c7916": {
-  "checked_at": "2026-11-03",
-  "closed": null,
-  "hours": null,
-  "note": "公式に個別営業時間の記載なし",
-  "source": null
+  "checked_at": "2026-12-03",
+  "closed": "無休",
+  "hours": "月～土 8:00–22:00 / 日・祝 8:00–21:00（翌日休日の場合は22:00まで）",
+  "note": "施設公式ページの営業時間（菓子・スイーツ区分）",
+  "source": "https://www.gransta.jp/mall/gransta_tokyo/rond_point/"
  },
  "419b21122320": {
   "checked_at": "2026-11-13",
@@ -614,6 +614,13 @@
   "hours": "平日11:00–21:00 / 土日祝10:30–21:00",
   "note": "最終入店は閉店1.5時間前",
   "source": "https://www.sweets-paradise.jp/shop/shinjuku/"
+ },
+ "589b6662b7db": {
+  "checked_at": "2026-12-03",
+  "closed": "施設に準ずる",
+  "hours": "11:00–20:00（フードL.O.19:00、最終入場19:30）",
+  "note": "開催期間限定（2026-12-09～12-13）",
+  "source": "https://www.post.japanpost.jp/event/tegami/posukumacafe2026/tokyo/"
  },
  "5902f5e6ebf2": {
   "checked_at": "2026-11-05",
@@ -1400,11 +1407,11 @@
   "source": "https://news.mynavi.jp/article/20260616-4585947/"
  },
  "cbaae22cf6e4": {
-  "checked_at": "2026-11-03",
-  "closed": null,
-  "hours": null,
-  "note": "公式に個別営業時間の記載なし（原宿本店とは別時間の可能性）",
-  "source": null
+  "checked_at": "2026-12-03",
+  "closed": "無休",
+  "hours": "月～土 8:00–22:00 / 日・祝 8:00–21:00（翌日休日の場合は22:00まで）",
+  "note": "施設公式ページの営業時間（菓子・スイーツ区分）",
+  "source": "https://www.gransta.jp/mall/gransta_tokyo/the_little_bakery_tokyo/"
  },
  "cc07ca0b199f": {
   "checked_at": "2026-11-01",
