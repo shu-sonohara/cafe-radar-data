@@ -153,6 +153,13 @@
   "note": "銀座三越の営業時間に準ずる",
   "source": "https://prtimes.jp/main/html/rd/p/000000103.000086049.html"
  },
+ "1b045b2b5265": {
+  "checked_at": "2026-12-04",
+  "closed": null,
+  "hours": null,
+  "note": "公式Instagram等が見つからず、営業時間の記載を確認できなかった",
+  "source": null
+ },
  "1bb7e779d084": {
   "checked_at": "2026-11-02",
   "closed": null,
@@ -630,10 +637,10 @@
   "source": "https://tower.jp/store"
  },
  "59140866093b": {
-  "checked_at": "2026-11-04",
+  "checked_at": "2026-12-04",
   "closed": null,
   "hours": null,
-  "note": "カフェ単体の営業時間は公式記事・施設サイトとも未掲載",
+  "note": "阪急メンズ東京の公式サイトが特定できず、キャンティーン単体の営業時間は未確認。第三者ディレクトリでは平日12:00-20:00/土日祝11:00-20:00との記載あり（出典として不採用）",
   "source": null
  },
  "5a7ebec73fd9": {
@@ -959,11 +966,11 @@
   "source": "https://bestcalendar.jp/press/150179"
  },
  "8801b4281c80": {
-  "checked_at": "2026-11-04",
+  "checked_at": "2026-12-04",
   "closed": "年末年始",
-  "hours": null,
-  "note": "営業時間の記載なし。定休日は年末年始のみ公式ブログに明記",
-  "source": "https://www.nanasgreentea.com/blogs/news/20260804"
+  "hours": "11:00–21:00",
+  "note": "",
+  "source": "https://prtimes.jp/main/html/rd/p/000000097.000113812.html"
  },
  "8864596dd7e2": {
   "checked_at": "2026-11-12",
@@ -1169,10 +1176,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000001.000176749.html"
  },
  "a7d83ce2073b": {
-  "checked_at": "2026-11-04",
+  "checked_at": "2026-12-04",
   "closed": null,
   "hours": null,
-  "note": "グランドオープン日(8/28 11:30開店・23:00閉店)の特別案内のみで通常営業時間は公式未掲載",
+  "note": "公式サイトでの営業時間の記載が見つからず未確認（ぐるなび掲載の「新宿東口店」は別店舗のため採用せず）",
   "source": null
  },
  "a914aeefc7cc": {
@@ -1183,10 +1190,10 @@
   "source": null
  },
  "ac4d5bff9dcb": {
-  "checked_at": "2026-11-04",
+  "checked_at": "2026-12-04",
   "closed": null,
   "hours": null,
-  "note": "プレスリリースに記載なし。公式サイト(ellecafe.jp)は取材時点で未公開",
+  "note": "公式サイトが未公開（記事では2026年4月上旬公開予定とのみ案内）で営業時間未確認",
   "source": null
  },
  "ac85fd16401c": {
