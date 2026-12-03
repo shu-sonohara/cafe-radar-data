@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02",
+ "updated_at": "2026-12-03",
  "items": [
   {
    "type": "new_cafe",
@@ -2226,38 +2226,6 @@
    }
   },
   {
-   "type": "popup",
-   "genre": [
-    "スイーツ"
-   ],
-   "name": "Cheese is... ポップアップストア",
-   "area": "池袋",
-   "address": "東京都豊島区西池袋1-1-25 東武百貨店池袋本店",
-   "lat": 35.729939,
-   "lng": 139.71051,
-   "period": {
-    "start": "2026-11-26",
-    "end": "2026-12-02"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://cake.jp/mag/new-items/68840/",
-    "https://straightpress.jp/20260807/1676272",
-    "https://prtimes.jp/main/html/rd/p/000000023.000176183.html"
-   ],
-   "summary": "チーズスイーツブランド「Cheese is...」の第二弾ポップアップストアが東武百貨店池袋本店にて2026年11月26日〜12月2日開催。カマンベール・パルメザンを使ったフィナンシェやクッキーを販売。",
-   "collected_at": "2026-09-06",
-   "id": "052ae0e4556e",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "10:00–20:00（施設に準ずる）",
-    "closed": null,
-    "checked_at": "2026-11-07",
-    "source": "https://prtimes.jp/main/html/rd/p/000000023.000176183.html"
-   }
-  },
-  {
    "type": "new_cafe",
    "genre": [
     "カフェ"
@@ -2310,6 +2278,7 @@
     "https://straightpress.jp/20260828/1697154",
     "https://www.timeout.jp/tokyo/ja/news/drop-coffee-roasters-082626",
     "https://prtimes.jp/main/html/rd/p/000000003.000189607.html",
+    "https://san-tatsu.jp/pressrelease/560092/",
     "https://prtimes.jp/main/html/rd/p/000004215.000003860.html",
     "https://dropcoffee.jp/"
    ],
@@ -4288,7 +4257,8 @@
     "https://prtimes.jp/main/html/rd/p/000000141.000007029.html",
     "https://matcha-jp.com/jp/27854",
     "https://www.wwdjapan.com/?p=2532364",
-    "https://co-trip.jp/article/738563"
+    "https://co-trip.jp/article/738563",
+    "https://www.swarovski.com/en-JP/s-cafe-swarovski-ginza"
    ],
    "summary": "スワロフスキー銀座2階に期間限定カフェ「Café Swarovski」がオープン。パティシエ江藤英樹氏監修のスイーツやNespressoコーヒー、モクテルなどを提供。予約優先・90分制。",
    "collected_at": "2026-12-01",
@@ -4571,10 +4541,11 @@
    "confidence": "media",
    "sources": [
     "https://animeanime.jp/article/2026/10/23/104131.html",
-    "https://www.walkerplus.com/article/1451409/"
+    "https://www.walkerplus.com/article/1451409/",
+    "https://www.enjoytokyo.jp/event/2090207/"
    ],
    "summary": "ミッフィーをテーマにした期間限定コラボカフェ。冬向けの温かいメニューが中心で、グラタンパイやスープを提供。事前予約制(1名660円、先着順)。",
-   "collected_at": "2026-11-29",
+   "collected_at": "2026-12-03",
    "id": "1713d5515ea5",
    "is_new": false,
    "freshness": null,
@@ -5571,7 +5542,7 @@
     "https://www.shibukei.com/release/691555/"
    ],
    "summary": "TVアニメ『葬送のフリーレン』のテーマカフェ「Winter Journey」が東京・大阪で開催。東京会場はBOX cafe&space ルミネエスト新宿1号店。フリーレン・ヒンメル・フェルン・シュタルクをイメージしたスープや魔導書サンド、再販売のミミックサンドなどを提供。",
-   "collected_at": "2026-12-02",
+   "collected_at": "2026-12-03",
    "id": "a914aeefc7cc",
    "is_new": false,
    "freshness": null,
@@ -5987,6 +5958,32 @@
   {
    "type": "new_cafe",
    "genre": [
+    "カフェ"
+   ],
+   "name": "本と喫茶パラード",
+   "area": "上馬・三軒茶屋",
+   "address": "東京都世田谷区上馬4-41-4",
+   "lat": 35.639473,
+   "lng": 139.660828,
+   "period": {
+    "start": "2026-09-11",
+    "end": null
+   },
+   "confidence": "media",
+   "sources": [
+    "https://www.timeout.jp/tokyo/ja/news/hon-to-kissa-parade-102326",
+    "https://www.kosho.or.jp/abouts/?id=12042230"
+   ],
+   "summary": "渋谷で2025年開業した古本屋併設の喫茶店が、建物建て替えを機に上馬へ移転し2026年9月11日に再スタート。弦巻通りに面した大きなガラス窓が特徴。",
+   "collected_at": "2026-12-03",
+   "id": "1b045b2b5265",
+   "is_new": true,
+   "freshness": 90,
+   "hours": null
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
     "ベーカリー",
     "カフェ"
    ],
@@ -6023,42 +6020,6 @@
     "closed": null,
     "checked_at": "2026-11-03",
     "source": "https://prtimes.jp/main/html/rd/p/000000262.000044858.html"
-   }
-  },
-  {
-   "type": "event",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
-   "name": "FINAL FANTASY X 25TH ANNIVERSARY CAFE",
-   "area": "新宿",
-   "address": "東京都新宿区新宿3丁目36-1 パセラボタワー",
-   "lat": 35.689774,
-   "lng": 139.701981,
-   "period": {
-    "start": "2026-09-11",
-    "end": "2026-12-02"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://jp.finalfantasy.com/ffx25th_news/6121",
-    "https://www.appbank.net/2026/08/29/iphone-news/3090856.php",
-    "https://prtimes.jp/main/html/rd/p/000000199.000119643.html",
-    "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/ppc_collaboration_ffx",
-    "https://paselabo.pasela.co.jp/sqex_cafe_shop/topics/collaboration_ffx",
-    "https://www.enjoytokyo.jp/event/2081675/"
-   ],
-   "summary": "『ファイナルファンタジーX』25周年を記念したコラボメニュー・グッズ展開が、新宿の常設カフェ「Officially Licensed SQUARE ENIX Cafe & Shop SHINJUKU」で開催。前期9/11〜10/22、後期10/23〜12/2。",
-   "collected_at": "2026-11-16",
-   "id": "132b0697a195",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:00–22:00（カフェ最終入店・L.O.21:20）",
-    "closed": "無休",
-    "checked_at": "2026-11-07",
-    "source": "https://prtimes.jp/main/html/rd/p/000000181.000119643.html"
    }
   },
   {
@@ -6179,10 +6140,10 @@
    "is_new": true,
    "freshness": 90,
    "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-03",
-    "source": null
+    "text": "月～土 8:00–22:00 / 日・祝 8:00–21:00（翌日休日の場合は22:00まで）",
+    "closed": "無休",
+    "checked_at": "2026-12-03",
+    "source": "https://www.gransta.jp/mall/gransta_tokyo/the_little_bakery_tokyo/"
    }
   },
   {
@@ -6524,10 +6485,10 @@
    "is_new": true,
    "freshness": 90,
    "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-03",
-    "source": null
+    "text": "月～土 8:00–22:00 / 日・祝 8:00–21:00（翌日休日の場合は22:00まで）",
+    "closed": "無休",
+    "checked_at": "2026-12-03",
+    "source": "https://www.gransta.jp/mall/gransta_tokyo/rond_point/"
    }
   },
   {
@@ -6861,7 +6822,12 @@
    "id": "589b6662b7db",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": "11:00–20:00（フードL.O.19:00、最終入場19:30）",
+    "closed": "施設に準ずる",
+    "checked_at": "2026-12-03",
+    "source": "https://www.post.japanpost.jp/event/tegami/posukumacafe2026/tokyo/"
+   }
   }
  ]
 }
