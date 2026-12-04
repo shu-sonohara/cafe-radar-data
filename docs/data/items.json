@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03",
+ "updated_at": "2026-12-04",
  "items": [
   {
    "type": "new_cafe",
@@ -742,7 +742,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-04",
+    "checked_at": "2026-12-04",
     "source": null
    }
   },
@@ -2219,10 +2219,10 @@
    "is_new": false,
    "freshness": 180,
    "hours": {
-    "text": null,
+    "text": "11:00–21:00",
     "closed": "年末年始",
-    "checked_at": "2026-11-04",
-    "source": "https://www.nanasgreentea.com/blogs/news/20260804"
+    "checked_at": "2026-12-04",
+    "source": "https://prtimes.jp/main/html/rd/p/000000097.000113812.html"
    }
   },
   {
@@ -2351,7 +2351,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-04",
+    "checked_at": "2026-12-04",
     "source": null
    }
   },
@@ -2979,7 +2979,7 @@
    "collected_at": "2026-11-23",
    "id": "9a5d2efd9e23",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "皇居東御苑の開園時間に準ずる（10月:9:00–16:30/11月–2月:9:00–16:00、入苑は閉園30分前まで）L.O.は閉店30分前",
     "closed": "月曜（祝日の場合は翌火曜）・年末年始(12/28–1/3)",
@@ -4483,7 +4483,7 @@
    "collected_at": "2026-10-25",
    "id": "4d4a94010a28",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "皇居東御苑の開園時間に準ずる（10月:9:00–16:30/11月–2月:9:00–16:00、入苑は閉園30分前まで）L.O.は閉店30分前",
     "closed": "月曜（祝日の場合は翌火曜）・年末年始(12/28–1/3)",
@@ -5539,10 +5539,11 @@
    "sources": [
     "https://prtimes.jp/main/html/rd/p/000000340.000086964.html",
     "https://www.scketto.com/news/202611263",
-    "https://www.shibukei.com/release/691555/"
+    "https://www.shibukei.com/release/691555/",
+    "https://premium.gamepedia.jp/hobby/?p=303314"
    ],
    "summary": "TVアニメ『葬送のフリーレン』のテーマカフェ「Winter Journey」が東京・大阪で開催。東京会場はBOX cafe&space ルミネエスト新宿1号店。フリーレン・ヒンメル・フェルン・シュタルクをイメージしたスープや魔導書サンド、再販売のミミックサンドなどを提供。",
-   "collected_at": "2026-12-03",
+   "collected_at": "2026-12-04",
    "id": "a914aeefc7cc",
    "is_new": false,
    "freshness": null,
@@ -5979,6 +5980,37 @@
    "id": "1b045b2b5265",
    "is_new": true,
    "freshness": 90,
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-04",
+    "source": null
+   }
+  },
+  {
+   "type": "popup",
+   "genre": [
+    "カフェ",
+    "コラボカフェ"
+   ],
+   "name": "インスパイアードカフェ（『アベンジャーズ／ドゥームズデイ』公開記念）",
+   "area": "渋谷",
+   "address": "東京都渋谷区道玄坂1-12-2 渋谷エクセルホテル東急（渋谷マークシティ イースト棟）5階 ラウンジ「エスタシオン カフェ」",
+   "lat": 35.658218,
+   "lng": 139.698624,
+   "period": {
+    "start": "2026-12-04",
+    "end": "2026-12-20"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.jp/main/html/rd/p/000004392.000005113.html"
+   ],
+   "summary": "映画『アベンジャーズ／ドゥームズデイ』公開記念の期間限定カフェ。スイーツプレート1種・ドリンク5種を提供し、対象メニュー注文で非売品限定グッズの抽選キャンペーンも実施。",
+   "collected_at": "2026-12-04",
+   "id": "627af507e884",
+   "is_new": false,
+   "freshness": null,
    "hours": null
   },
   {
@@ -6045,8 +6077,8 @@
    "summary": "「のびーるクロワッサン」で知られるR Bakerの約6坪の超コンパクトモデル店舗。品川イノベーションパーク1階に2026年9月4日オープン。焼きたてパンと冷凍技術で風味を保ったパンを提供。",
    "collected_at": "2026-09-04",
    "id": "61a6dc80814d",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "8:00–18:00",
     "closed": "土・日・祝",
@@ -6080,7 +6112,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-04",
+    "checked_at": "2026-12-04",
     "source": null
    }
   },
@@ -6105,8 +6137,8 @@
    "summary": "ビアードパパが手がけるシューギフト専門店「Dessert Choux」が東京ギフトパレットに初の常設店舗としてオープン。ジャンドゥーヤと餅を合わせた「シュー餅」など、お土産向けのシュークリーム商品を展開。",
    "collected_at": "2026-09-07",
    "id": "e6fb6cb0de71",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "平日9:30–20:30 / 土日祝9:00–20:30",
     "closed": null,
