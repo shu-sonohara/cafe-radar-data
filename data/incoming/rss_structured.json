@@ -10095,5 +10095,51 @@
   "summary": "『葬送のフリーレン』の冬の世界観をテーマにした期間限定カフェ。フリーレン・ヒンメル・フェルンのスープや魔導書サンドのプレートなどを提供。",
   "collected_at": "2026-12-04",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ",
+   "コーヒー"
+  ],
+  "name": "Pulse Records Tokyo",
+  "area": "成増",
+  "address": "東京都板橋区成増3-31-4",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-19",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://itabashi-times.com/archives/pulse-records-narimasu.html"
+  ],
+  "summary": "成増北口のBOOKOFF跡地に、カフェを併設したレコードショップ「Pulse Records Tokyo」が12月19日オープン。レコード・CD・オーディオ機材の買取も行う。オープン初日・2日目にDJ・ライブイベント予定。",
+  "collected_at": "2026-12-05",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "映画『アベンジャーズ／ドゥームズデイ』インスパイアードカフェ",
+  "area": "渋谷",
+  "address": "東京都渋谷区道玄坂1-12-2 渋谷エクセルホテル東急 5階 ラウンジ「エスタシオン カフェ」",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-04",
+   "end": "2026-12-20"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000004392.000005113.html"
+  ],
+  "summary": "映画『アベンジャーズ／ドゥームズデイ』公開記念のコラボカフェ。抹茶ムースのスイーツプレートとドリンク5種を提供。予約優先・1テーブル6名まで・滞在90分以内。",
+  "collected_at": "2026-12-05",
+  "id": ""
  }
 ]

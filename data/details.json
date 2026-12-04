@@ -595,10 +595,10 @@
   "source": "https://online.fivefoxes.co.jp/topics/ccm-grandopen_ginzastage"
  },
  "556f29247541": {
-  "checked_at": "2026-11-05",
+  "checked_at": "2026-12-05",
   "closed": null,
   "hours": null,
-  "note": "食べログ以外の出典（公式サイト・SNS）が見つからず、営業時間未確認",
+  "note": "公式サイト・公式SNSが見つからず、食べログ等の口コミサイトのみのため未確認（再挑戦待ち）",
   "source": null
  },
  "55a9ac475638": {
@@ -712,6 +712,13 @@
   "hours": "8:00–18:00",
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000001077.000010329.html"
+ },
+ "627af507e884": {
+  "checked_at": "2026-12-05",
+  "closed": "施設に準ずる",
+  "hours": "11:30–22:00（L.O.21:30）／ラウンジ営業は9:00–22:00（L.O.21:30）",
+  "note": "予約優先・1テーブル6名まで・滞在90分以内",
+  "source": "https://prtimes.jp/main/html/rd/p/000004392.000005113.html"
  },
  "6300d981b492": {
   "checked_at": "2026-11-29",
