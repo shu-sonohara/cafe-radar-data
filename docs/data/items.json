@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04",
+ "updated_at": "2026-12-05",
  "items": [
   {
    "type": "new_cafe",
@@ -3260,8 +3260,8 @@
    "summary": "札幌の焼肉店「だるま」運営元が手がける新業態、塩ソフトクリーム専門のカフェ&バー。ウイスキーやエスプレッソを合わせるアフォガートを提供。",
    "collected_at": "2026-09-13",
    "id": "f612c22e264a",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "11:00–23:00",
     "closed": null,
@@ -4294,7 +4294,7 @@
    "collected_at": "2026-10-21",
    "id": "a430ba42a4d8",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": null,
     "closed": null,
