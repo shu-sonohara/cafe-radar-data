@@ -7691,5 +7691,74 @@
   "summary": "三菱一号館美術館「Café 1894」で、次回展覧会「パリ・モンマルトル」に着想を得たアフタヌーンティーを提供。1人6,000円(税込)・2人から・2日前までに予約必要。",
   "collected_at": "2026-12-05",
   "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "葬送のフリーレンCafe ~Winter Journey~（新宿店）",
+  "area": "新宿",
+  "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿8階「BOX cafe&space ルミネエスト新宿1号店」",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-17",
+   "end": "2027-02-07"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://dengekionline.com/article/202611/95412",
+   "https://san-tatsu.jp/pressrelease/485859/"
+  ],
+  "summary": "『葬送のフリーレン』冬の世界観をコンセプトにしたコラボカフェが新宿ルミネエスト8階「BOX cafe&space」で2026年12月17日〜2027年2月7日開催。大阪会場は1月17日で終了し、以降は新宿のみで営業。",
+  "collected_at": "2026-12-06",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "Café Swarovski（カフェ スワロフスキー）銀座",
+  "area": "銀座",
+  "address": "東京都中央区銀座8-9-15 ジュエルボックス銀座2階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-28",
+   "end": "2026-12-25"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://matcha-jp.com/jp/27854"
+  ],
+  "summary": "スワロフスキー銀座2階に期間限定「カフェ スワロフスキー」が登場。クリスマス限定スイーツを提供し、2026年10月28日〜12月25日の期間中無休で営業。",
+  "collected_at": "2026-12-06",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー"
+  ],
+  "name": "THE CITY BAKERY 新宿",
+  "area": "新宿",
+  "address": "東京都新宿区西新宿1-9-1 明治安田新宿ビルB1F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-11-28",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://bestcalendar.jp/press/166150"
+  ],
+  "summary": "新宿駅直結の明治安田新宿ビルB1Fに「THE CITY BAKERY 新宿」が2026年11月28日グランドオープン。レストラン業態「THE CITY BAKERY BISTRO RUBIN 新宿」を併設。営業時間7:00〜22:00。",
+  "collected_at": "2026-12-06",
+  "id": ""
  }
 ]
