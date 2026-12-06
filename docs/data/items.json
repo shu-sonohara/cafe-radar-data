@@ -4542,10 +4542,11 @@
    "sources": [
     "https://animeanime.jp/article/2026/10/23/104131.html",
     "https://www.walkerplus.com/article/1451409/",
-    "https://www.enjoytokyo.jp/event/2090207/"
+    "https://www.enjoytokyo.jp/event/2090207/",
+    "https://bestcalendar.jp/press/160939"
    ],
    "summary": "ミッフィーをテーマにした期間限定コラボカフェ。冬向けの温かいメニューが中心で、グラタンパイやスープを提供。事前予約制(1名660円、先着順)。",
-   "collected_at": "2026-12-03",
+   "collected_at": "2026-12-06",
    "id": "1713d5515ea5",
    "is_new": false,
    "freshness": null,
@@ -5540,10 +5541,12 @@
     "https://prtimes.jp/main/html/rd/p/000000340.000086964.html",
     "https://www.scketto.com/news/202611263",
     "https://www.shibukei.com/release/691555/",
-    "https://premium.gamepedia.jp/hobby/?p=303314"
+    "https://premium.gamepedia.jp/hobby/?p=303314",
+    "https://dengekionline.com/article/202611/95412",
+    "https://san-tatsu.jp/pressrelease/485859/"
    ],
    "summary": "TVアニメ『葬送のフリーレン』のテーマカフェ「Winter Journey」が東京・大阪で開催。東京会場はBOX cafe&space ルミネエスト新宿1号店。フリーレン・ヒンメル・フェルン・シュタルクをイメージしたスープや魔導書サンド、再販売のミミックサンドなどを提供。",
-   "collected_at": "2026-12-04",
+   "collected_at": "2026-12-06",
    "id": "a914aeefc7cc",
    "is_new": false,
    "freshness": null,
@@ -6042,7 +6045,12 @@
    "id": "8728b4cd8194",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-06",
+    "source": null
+   }
   },
   {
    "type": "new_cafe",
@@ -6916,6 +6924,36 @@
    "id": "da29aeeeff54",
    "is_new": false,
    "freshness": null,
+   "hours": {
+    "text": "ランチ 11:00–14:30（L.O.14:00）／カフェ 14:30–17:00（L.O.16:30）／ディナー 17:00–23:00（L.O.22:00）",
+    "closed": "不定休",
+    "checked_at": "2026-12-06",
+    "source": "https://mimt.jp/cafe1894/"
+   }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "ベーカリー"
+   ],
+   "name": "THE CITY BAKERY 新宿",
+   "area": "新宿",
+   "address": "東京都新宿区西新宿1-9-1 明治安田新宿ビルB1F",
+   "lat": 35.690872,
+   "lng": 139.698105,
+   "period": {
+    "start": "2026-11-28",
+    "end": null
+   },
+   "confidence": "media",
+   "sources": [
+    "https://bestcalendar.jp/press/166150"
+   ],
+   "summary": "新宿駅直結の明治安田新宿ビルB1Fに「THE CITY BAKERY 新宿」が2026年11月28日グランドオープン。レストラン業態「THE CITY BAKERY BISTRO RUBIN 新宿」を併設。営業時間7:00〜22:00。",
+   "collected_at": "2026-12-06",
+   "id": "a8b984dfd8bc",
+   "is_new": true,
+   "freshness": 30,
    "hours": null
   }
  ]
