@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06",
+ "updated_at": "2026-12-07",
  "items": [
   {
    "type": "new_cafe",
@@ -1280,7 +1280,7 @@
    "collected_at": "2026-08-22",
    "id": "cb82f50009e6",
    "is_new": false,
-   "freshness": 180,
+   "freshness": 365,
    "hours": {
     "text": "11:00–22:00（L.O.21:00）",
     "closed": null,
@@ -1598,39 +1598,6 @@
     "closed": null,
     "checked_at": "2026-11-14",
     "source": "https://prtimes.jp/main/html/rd/p/000000005.000151268.html"
-   }
-  },
-  {
-   "type": "new_cafe",
-   "genre": [
-    "カフェ",
-    "スイーツ"
-   ],
-   "name": "AMAM DACOTAN cafe&bake",
-   "area": "表参道",
-   "address": "東京都港区北青山3-6-23",
-   "lat": 35.665234,
-   "lng": 139.711334,
-   "period": {
-    "start": "2025-12-06",
-    "end": null
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000030.000129324.html",
-    "https://oggi.jp/7712721",
-    "https://www.walkerplus.com/article/1312064/"
-   ],
-   "summary": "福岡発ベーカリー「AMAM DACOTAN」の新カフェブランド「AMAM DACOTAN cafe&bake」が2025年12月6日、表参道にオープン。焼き菓子に特化した「生ベイク」など新しいベイク体験を提供。",
-   "collected_at": "2026-08-22",
-   "id": "72bdbfef54c2",
-   "is_new": false,
-   "freshness": 365,
-   "hours": {
-    "text": "9:30–19:00（L.O.18:00）",
-    "closed": "毎週水曜日",
-    "checked_at": "2026-11-14",
-    "source": "https://prtimes.jp/main/html/rd/p/000000030.000129324.html"
    }
   },
   {
@@ -2731,87 +2698,13 @@
    "summary": "菓子製造工程を見学できる体験型複合施設。イオン八王子滝山内に2026年9月7日グランドオープン。ペット同伴可のテラス席を備えたカフェを併設。",
    "collected_at": "2026-09-16",
    "id": "d9178326e07a",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "10:00–19:00",
     "closed": null,
     "checked_at": "2026-11-04",
     "source": "https://gourmetpress.net/1476836/"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "コラボカフェ",
-    "カフェ"
-   ],
-   "name": "Ringo Jam Café（BOX cafe&space GEMS渋谷店）",
-   "area": "渋谷",
-   "address": "東京都渋谷区渋谷3-27-11 GEMS渋谷3階",
-   "lat": 35.655605,
-   "lng": 139.704498,
-   "period": {
-    "start": "2026-09-25",
-    "end": "2026-12-06"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://news.yahoo.co.jp/articles/29685e2ca69792c05efddddb681039340b446c9b",
-    "https://mrsgreenapple.com/feature/ringojamshow2026",
-    "https://natalie.mu/music/news/687935",
-    "https://prtimes.jp/main/html/rd/p/000000321.000086964.html",
-    "https://news.mynavi.jp/article/20260904-4914991/",
-    "https://www.sakigake.jp/news/article/20260904OR0098/",
-    "https://collabo-cafe.com/events/collabo/mrs-green-apple-ringo-jam-cafe-2026/",
-    "https://www.enjoytokyo.jp/event/2082881/"
-   ],
-   "summary": "Mrs. GREEN APPLEのコラボカフェ「Ringo Jam Café」。BOX cafe&space GEMS渋谷店にて2026年9月25日〜12月6日開催。メンバーモチーフのソーダやオリジナルグッズを展開。",
-   "collected_at": "2026-10-21",
-   "id": "bfc3fa6a253d",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-07",
-    "source": null
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "コラボカフェ",
-    "カフェ"
-   ],
-   "name": "Ringo Jam Café（BOX cafe&space グランドスケープ池袋店）",
-   "area": "池袋",
-   "address": "東京都豊島区東池袋1-30-3 グランドスケープ池袋 B1",
-   "lat": 35.730762,
-   "lng": 139.716202,
-   "period": {
-    "start": "2026-10-02",
-    "end": "2026-12-06"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://news.yahoo.co.jp/articles/29685e2ca69792c05efddddb681039340b446c9b",
-    "https://mrsgreenapple.com/feature/ringojamshow2026",
-    "https://prtimes.jp/main/html/rd/p/000000321.000086964.html",
-    "https://natalie.mu/music/news/687935",
-    "https://news.mynavi.jp/article/20260904-4914991/",
-    "https://www.enjoytokyo.jp/event/2082881/"
-   ],
-   "summary": "Mrs. GREEN APPLEのコラボカフェ「Ringo Jam Café」。BOX cafe&space グランドスケープ池袋店にて2026年10月2日〜12月6日開催。",
-   "collected_at": "2026-10-20",
-   "id": "0a7e2e501e7e",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-07",
-    "source": null
    }
   },
   {
@@ -3776,38 +3669,6 @@
    }
   },
   {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
-   "name": "平成ファンシーカフェ",
-   "area": "渋谷",
-   "address": "東京都渋谷区道玄坂2-29-1 SHIBUYA109渋谷 地下2階（BOX cafe&space SHIBUYA109渋谷店）",
-   "lat": 35.659466,
-   "lng": 139.698898,
-   "period": {
-    "start": "2026-10-22",
-    "end": "2026-12-06"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://www.zaikei.co.jp/releases/3641783/",
-    "https://koubo.jp/press-release/prtimes/c78611_r276"
-   ],
-   "summary": "カミオジャパンの「ぷくぷくあわわちゃん」「ハッピーマーチ」「ハムハムカフェ」「ぷわぷわパンちゃん」とクラックスの「フワフワらびちゃん」が集結する平成キャラクターコラボカフェ。SHIBUYA109渋谷のBOX cafe&spaceで期間限定開催。予約受付は10月1日18時開始。",
-   "collected_at": "2026-10-02",
-   "id": "714e128eb578",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-07",
-    "source": null
-   }
-  },
-  {
    "type": "new_cafe",
    "genre": [
     "カフェ"
@@ -4168,7 +4029,7 @@
    "collected_at": "2026-10-18",
    "id": "ca48666cdd93",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": null,
     "closed": null,
@@ -4299,38 +4160,6 @@
     "text": null,
     "closed": null,
     "checked_at": "2026-11-30",
-    "source": null
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
-   "name": "Ringo Jam Café（BOX cafe&spaceグランドスケープ池袋店）",
-   "area": "池袋",
-   "address": "東京都豊島区東池袋1丁目",
-   "lat": 35.731373,
-   "lng": 139.715302,
-   "period": {
-    "start": "2026-10-02",
-    "end": "2026-12-06"
-   },
-   "confidence": "unverified",
-   "sources": [
-    "https://news.mynavi.jp/article/20260904-4914991/",
-    "https://www.enjoytokyo.jp/event/2082881/"
-   ],
-   "summary": "Mrs. GREEN APPLE OFFICIAL FAN CLUB発足10周年記念のテーマカフェ「Ringo Jam Café」がグランドスケープ池袋のBOX cafe&spaceで開催。番地は媒体間で表記揺れがあるため未確定。",
-   "collected_at": "2026-10-25",
-   "id": "9a25ccc58a3e",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-07",
     "source": null
    }
   },
@@ -4737,7 +4566,7 @@
    "collected_at": "2026-11-29",
    "id": "35d5621b47b9",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "8:00–23:00（朝食8:00–11:00/ランチ&カフェ11:00–17:00/ディナー18:00–23:00、17:00–18:00は一時クローズ）",
     "closed": null,
@@ -4922,7 +4751,7 @@
    "collected_at": "2026-11-25",
    "id": "d309d6e7ed30",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "9:00–20:00",
     "closed": null,
@@ -6315,37 +6144,6 @@
    }
   },
   {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
-   "name": "Choko Yaba Café Stand in MZYB FAIR 2026（アニメイトカフェスタンド池袋4号店）",
-   "area": "池袋",
-   "address": "東京都豊島区東池袋1丁目23-5 オトメイトビル1F",
-   "lat": 35.729126,
-   "lng": 139.715439,
-   "period": {
-    "start": "2026-11-12",
-    "end": "2026-12-06"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://collabo-cafe.com/en/events/category/cafe/"
-   ],
-   "summary": "「Chokotto Yabasity」とアニメイトカフェのコラボスタンド。アニメイトカフェスタンド池袋4号店にて開催。",
-   "collected_at": "2026-10-01",
-   "id": "dec0fcfa2de4",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-07",
-    "source": null
-   }
-  },
-  {
    "type": "new_cafe",
    "genre": [
     "ベーカリー",
@@ -6594,36 +6392,6 @@
    }
   },
   {
-   "type": "popup",
-   "genre": [
-    "コラボカフェ"
-   ],
-   "name": "ハイキュー!! コラボカフェ at and GALLERY 池袋店",
-   "area": "池袋",
-   "address": "東京都豊島区東池袋1丁目5-7 LABI1 LIFE SELECT池袋7F",
-   "lat": 35.730808,
-   "lng": 139.713196,
-   "period": {
-    "start": "2026-11-03",
-    "end": "2026-12-06"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://www.inside-games.jp/release/prtimes/20261008/311690.html"
-   ],
-   "summary": "『ハイキュー!!』コラボカフェがand GALLERY池袋店で開催。日向のたまごかけごはん風パフェなどコラボフード・ドリンクを提供、事前予約制。",
-   "collected_at": "2026-10-31",
-   "id": "f81757267d69",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-07",
-    "source": null
-   }
-  },
-  {
    "type": "event",
    "genre": [
     "スイーツ"
@@ -6742,38 +6510,6 @@
     "closed": null,
     "checked_at": "2026-11-12",
     "source": "https://www.timeout.jp/tokyo/ja/レストラン/athomecafe-akibacultureszoneten"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "コラボカフェ",
-    "カフェ"
-   ],
-   "name": "TVアニメ『らんま1/2』アイスクリームカフェ",
-   "area": "原宿",
-   "address": "東京都渋谷区神宮前6-31-21 東急プラザ原宿「ハラカド」6F 洒落CAFE",
-   "lat": 35.668522,
-   "lng": 139.704971,
-   "period": {
-    "start": "2026-11-21",
-    "end": "2026-12-06"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://bestcalendar.jp/press/161683",
-    "https://www.iwafu.com/jp/events/1169728"
-   ],
-   "summary": "TVアニメ「らんま1/2」のアイスクリームテーマのコラボカフェが東急プラザ原宿「ハラカド」の洒落CAFEで開催。営業時間11:00〜23:00(コラボメニューL.O.22:00)。",
-   "collected_at": "2026-11-11",
-   "id": "7a8072804a7a",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:00–23:00（コラボメニューL.O.22:00）",
-    "closed": null,
-    "checked_at": "2026-11-12",
-    "source": "https://bestcalendar.jp/press/161683"
    }
   },
   {
