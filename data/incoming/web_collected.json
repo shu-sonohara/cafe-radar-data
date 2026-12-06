@@ -7760,5 +7760,28 @@
   "summary": "新宿駅直結の明治安田新宿ビルB1Fに「THE CITY BAKERY 新宿」が2026年11月28日グランドオープン。レストラン業態「THE CITY BAKERY BISTRO RUBIN 新宿」を併設。営業時間7:00〜22:00。",
   "collected_at": "2026-12-06",
   "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "スイーツ",
+   "コラボカフェ"
+  ],
+  "name": "Dior Sweet Atelier of Dreams",
+  "area": "表参道",
+  "address": "東京都渋谷区神宮前4-12-10 表参道ヒルズ本館B3F Space O",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-11",
+   "end": "2026-12-27"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.haveagood-holiday.com/en/articles/dior-sweet-atelier-of-dreams-omotesando-hills-2026"
+  ],
+  "summary": "ディオールのホリデーポップアップ「Dior Sweet Atelier of Dreams」が表参道ヒルズ本館B3Fで開催。スイーツとテイクアウトカフェを展開し、館内4カ所のQRコードを巡る企画も実施。",
+  "collected_at": "2026-12-07",
+  "id": ""
  }
 ]

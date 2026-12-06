@@ -1141,10 +1141,10 @@
   "source": "http://www.capcom.co.jp/amusement/brands/capcomcafe-ikebukuro/"
  },
  "a03e3aab176d": {
-  "checked_at": "2026-11-07",
+  "checked_at": "2026-12-07",
   "closed": null,
   "hours": null,
-  "note": "特設サイト・ルミネエスト新宿イベントページに営業時間の記載なし",
+  "note": "公式サイト・プレスリリースに営業時間の記載なし",
   "source": null
  },
  "a2d2e489c5ba": {
@@ -1195,6 +1195,13 @@
   "hours": null,
   "note": "公式サイトでの営業時間の記載が見つからず未確認（ぐるなび掲載の「新宿東口店」は別店舗のため採用せず）",
   "source": null
+ },
+ "a8b984dfd8bc": {
+  "checked_at": "2026-12-07",
+  "closed": null,
+  "hours": "7:00–22:00",
+  "note": "11/28開業日のみ11:00開店。定休日の記載なし",
+  "source": "https://bestcalendar.jp/press/166150"
  },
  "a914aeefc7cc": {
   "checked_at": "2026-11-28",

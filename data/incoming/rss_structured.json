@@ -10165,5 +10165,75 @@
   "summary": "ミッフィーの期間限定カフェ「ミッフィーほかほかダイニング」が東京・ソラマチの「BOX cafe&space」で2026年10月31日〜2027年1月24日開催。心も体も温まるメニューを提供。",
   "collected_at": "2026-12-06",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー",
+   "コラボカフェ"
+  ],
+  "name": "ちいかわベーカリー mini（大丸東京店）",
+  "area": "東京駅・丸の内",
+  "address": "東京都千代田区丸の内1-9-1 大丸東京店地下1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-18",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.walkerplus.com/article/1462850/",
+   "https://gourmet.watch.impress.co.jp/docs/news/2160414.html"
+  ],
+  "summary": "大丸東京店地下1階に「ちいかわベーカリー mini」が初出店。2026年12月18日オープン、営業時間10時〜20時。お顔パン3種セットなど店舗限定商品を販売。",
+  "collected_at": "2026-12-07",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "薬屋のひとりごとCafé（劇場版 亡妃の秘宝）",
+  "area": "池袋",
+  "address": "東京都豊島区東池袋1-30-3 B1F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-11",
+   "end": "2027-01-17"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://animeanime.jp/article/2026/11/30/105224.html"
+  ],
+  "summary": "「劇場版 薬屋のひとりごと 亡妃の秘宝」テーマカフェが池袋のBOX cafe&space グランドスケープ池袋店で開催。2026年12月11日〜2027年1月17日。包子とスープのプレートなど限定メニュー。",
+  "collected_at": "2026-12-07",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ",
+   "スイーツ"
+  ],
+  "name": "Cookie Monday",
+  "area": "柿の木坂",
+  "address": "東京都目黒区柿の木坂2-30-12 メディックガーデン柿の木坂ウエスト1-B",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-05-22",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000000002.000190903.html"
+  ],
+  "summary": "俳優とスタイリストが手掛ける焼き菓子カフェ「Cookie Monday」。2026年5月22日グランドオープン、営業時間10時〜19時。12月8・9日に新作チョコレートクッキー缶のお披露目会を開催。",
+  "collected_at": "2026-12-07",
+  "id": ""
  }
 ]
