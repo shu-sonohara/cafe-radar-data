@@ -4253,7 +4253,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-07",
+    "checked_at": "2026-12-07",
     "source": null
    }
   },
@@ -5559,10 +5559,12 @@
    "sources": [
     "https://prtimes.jp/main/html/rd/p/000000341.000086964.html",
     "https://chiikawabakery.jp/",
-    "https://www.fashion-press.net/news/153963"
+    "https://www.fashion-press.net/news/153963",
+    "https://www.walkerplus.com/article/1462850/",
+    "https://gourmet.watch.impress.co.jp/docs/news/2160414.html"
    ],
    "summary": "東京駅直結の大丸東京店地下1階に「ちいかわベーカリー mini」が初出店。ちいかわ・ハチワレ・うさぎの顔パン3種セットやオリジナルグッズを展開する。",
-   "collected_at": "2026-11-30",
+   "collected_at": "2026-12-07",
    "id": "d6ed05bf1968",
    "is_new": true,
    "freshness": 30,
@@ -5774,7 +5776,8 @@
    },
    "confidence": "media",
    "sources": [
-    "https://game.watch.impress.co.jp/docs/news/2160556.html"
+    "https://game.watch.impress.co.jp/docs/news/2160556.html",
+    "https://animeanime.jp/article/2026/11/30/105224.html"
    ],
    "summary": "劇場版公開記念のコラボカフェが東京・愛知・大阪・福岡で順次開催。東京会場は池袋。「選べる包子とスープのプレート」など猫猫たちの旅路をイメージしたメニューを提供。",
    "collected_at": "2026-12-01",
@@ -5880,6 +5883,32 @@
     "checked_at": "2026-12-06",
     "source": null
    }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "カフェ",
+    "スイーツ"
+   ],
+   "name": "Cookie Monday",
+   "area": "柿の木坂",
+   "address": "東京都目黒区柿の木坂2-30-12 メディックガーデン柿の木坂ウエスト1-B",
+   "lat": 35.625896,
+   "lng": 139.672455,
+   "period": {
+    "start": "2026-05-22",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000002.000190903.html"
+   ],
+   "summary": "俳優とスタイリストが手掛ける焼き菓子カフェ「Cookie Monday」。2026年5月22日グランドオープン、営業時間10時〜19時。12月8・9日に新作チョコレートクッキー缶のお披露目会を開催。",
+   "collected_at": "2026-12-07",
+   "id": "31ffd5af10b6",
+   "is_new": false,
+   "freshness": 365,
+   "hours": null
   },
   {
    "type": "new_cafe",
@@ -6690,6 +6719,37 @@
    "id": "a8b984dfd8bc",
    "is_new": true,
    "freshness": 30,
+   "hours": {
+    "text": "7:00–22:00",
+    "closed": null,
+    "checked_at": "2026-12-07",
+    "source": "https://bestcalendar.jp/press/166150"
+   }
+  },
+  {
+   "type": "popup",
+   "genre": [
+    "スイーツ",
+    "コラボカフェ"
+   ],
+   "name": "Dior Sweet Atelier of Dreams",
+   "area": "表参道",
+   "address": "東京都渋谷区神宮前4-12-10 表参道ヒルズ本館B3F Space O",
+   "lat": 35.667229,
+   "lng": 139.708557,
+   "period": {
+    "start": "2026-12-11",
+    "end": "2026-12-27"
+   },
+   "confidence": "media",
+   "sources": [
+    "https://www.haveagood-holiday.com/en/articles/dior-sweet-atelier-of-dreams-omotesando-hills-2026"
+   ],
+   "summary": "ディオールのホリデーポップアップ「Dior Sweet Atelier of Dreams」が表参道ヒルズ本館B3Fで開催。スイーツとテイクアウトカフェを展開し、館内4カ所のQRコードを巡る企画も実施。",
+   "collected_at": "2026-12-07",
+   "id": "97a2bbf3617f",
+   "is_new": false,
+   "freshness": null,
    "hours": null
   }
  ]
