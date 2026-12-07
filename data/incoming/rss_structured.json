@@ -10235,5 +10235,94 @@
   "summary": "俳優とスタイリストが手掛ける焼き菓子カフェ「Cookie Monday」。2026年5月22日グランドオープン、営業時間10時〜19時。12月8・9日に新作チョコレートクッキー缶のお披露目会を開催。",
   "collected_at": "2026-12-07",
   "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "ホテル椿山荘東京 銀座三越ポップアップストア",
+  "area": "銀座",
+  "address": "東京都中央区銀座4-6-16",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-09",
+   "end": "2026-12-15"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://ginza.keizai.biz/headline/4538"
+  ],
+  "summary": "銀座三越本館地下2階「ギンザスイーツパークI」で、ホテル椿山荘東京のクリスマス向けポップアップストアを開催。新作生ケーキ5種や、12月18日発売の「和栗といちじくのシュトーレン」の先行販売あり。今年5月に続く2回目の出店。",
+  "collected_at": "2026-12-08",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー",
+   "コラボカフェ"
+  ],
+  "name": "ちいかわベーカリー mini（大丸東京店）",
+  "area": "東京駅",
+  "address": "東京都千代田区丸の内1-9-1",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-18",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://gourmet.watch.impress.co.jp/docs/news/2160414.html"
+  ],
+  "summary": "大丸東京店地下1階に「ちいかわベーカリー mini」が初出店。ちいかわ・ハチワレ・うさぎのお顔パン3種を詰めた店舗限定セット（税込1,770円）を販売。10〜20時営業、無休。",
+  "collected_at": "2026-12-08",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー"
+  ],
+  "name": "Merci life organics（JR中野駅西改札内）",
+  "area": "中野",
+  "address": "東京都中野区中野5-31-1",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-06",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.ryutsuu.biz/store/s110571.html"
+  ],
+  "summary": "JR中野駅の新しい西改札内コンコースに12月6日オープンしたオーガニックベーカリー。パン生地にオーガニックシュガー、餡に有機小豆を使用。開業記念の限定「オニオングラタンチーズピザ」を12月31日まで販売。",
+  "collected_at": "2026-12-08",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "コーヒー"
+  ],
+  "name": "サザコーヒー 且座喫茶（JR中野駅西改札内）",
+  "area": "中野",
+  "address": "東京都中野区中野5-31-1",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-06",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.ryutsuu.biz/store/s110571.html"
+  ],
+  "summary": "JR中野駅の新しい西改札内コンコースに12月6日オープンしたサザコーヒーの喫茶店舗。テーブル席20席を備える。新南北通路からも直結する立地。",
+  "collected_at": "2026-12-08",
+  "id": ""
  }
 ]

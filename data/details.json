@@ -56,10 +56,10 @@
   "source": "https://www.fashionsnap.com/article/2026-06-11/bachacoffee-marunouchi/"
  },
  "0789473f4de5": {
-  "checked_at": "2026-11-08",
+  "checked_at": "2026-12-08",
   "closed": null,
   "hours": null,
-  "note": "heroaca.comは403で取得不可、公式サイト(ltr-online.com)はJS中心のため営業時間未確認",
+  "note": "heroaca.comは403。collabo-cafe.comの記事に営業時間記載なし。公式特設サイトはJS表示で不可。",
   "source": null
  },
  "08713f5e5893": {
@@ -126,10 +126,10 @@
   "source": "https://www.quil-fait-bon.com/blogs/news/shinjuku-open-2026"
  },
  "1713d5515ea5": {
-  "checked_at": "2026-11-08",
+  "checked_at": "2026-12-08",
   "closed": null,
   "hours": null,
-  "note": "要予約制(先着順・予約金660円)。報道・公式サイトに具体的な営業時間の記載なし",
+  "note": "walkerplus記事に営業時間記載なし。公式サイト(ltr-online.com)はJS表示で不可。",
   "source": null
  },
  "194145317edb": {
@@ -313,6 +313,13 @@
   "hours": "7:00–21:00",
   "note": "",
   "source": "https://stories.starbucks.co.jp/press/2026/pr-2026-0324/"
+ },
+ "31ffd5af10b6": {
+  "checked_at": "2026-12-08",
+  "closed": "火曜・水曜",
+  "hours": "10:00–19:00",
+  "note": "",
+  "source": "https://prtimes.jp/main/html/rd/p/000000002.000190903.html"
  },
  "325c0a99cabc": {
   "checked_at": "2026-11-06",
@@ -546,10 +553,10 @@
   "source": "https://www.sharelounge.jp/store/2144"
  },
  "50cd5e6649c6": {
-  "checked_at": "2026-11-08",
+  "checked_at": "2026-12-08",
   "closed": null,
   "hours": null,
-  "note": "プレスリリース・公式サイト(JS中心で取得不可)に営業時間の記載なし",
+  "note": "PR記事(prtimes)に営業時間記載なし。公式サイトはJS表示でWebFetch不可。",
   "source": null
  },
  "516c2c29d951": {
@@ -777,17 +784,17 @@
   "source": "https://rakuspa.com/rakucafe/"
  },
  "6ab8f5bbb3b5": {
-  "checked_at": "2026-11-08",
+  "checked_at": "2026-12-08",
   "closed": null,
   "hours": null,
-  "note": "プレスリリース・公式サイト(JS中心で取得不可)に営業時間の記載なし",
+  "note": "PR記事(prtimes)・公式特設サイト(JS)いずれにも営業時間記載なし。",
   "source": null
  },
  "6b136c6a64e8": {
-  "checked_at": "2026-11-08",
+  "checked_at": "2026-12-08",
   "closed": null,
   "hours": null,
-  "note": "先着予約制。公式サイト(sqex.to→motto-cafe.com)はJS中心のため営業時間未確認",
+  "note": "PR記事(gamespark)・公式サイト(motto-cafe.com)いずれにも営業時間記載なし。",
   "source": null
  },
  "6c0da5654c92": {
@@ -1091,6 +1098,13 @@
   "note": "",
   "source": "https://stories.starbucks.co.jp/press/2026/pr2026-0217/"
  },
+ "97a2bbf3617f": {
+  "checked_at": "2026-12-08",
+  "closed": null,
+  "hours": null,
+  "note": "precious.jp記事・表参道ヒルズ公式いずれにも開催時間の明記なし。",
+  "source": null
+ },
  "994758521d18": {
   "checked_at": "2026-11-13",
   "closed": null,
@@ -1344,10 +1358,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000125.000177867.html"
  },
  "beb400d6fb5e": {
-  "checked_at": "2026-11-08",
+  "checked_at": "2026-12-08",
   "closed": null,
   "hours": null,
-  "note": "同イベント(東京会場)。公式サイトJS中心のため営業時間未確認",
+  "note": "原宿会場と同件。公式特設サイトはJS表示で不可、他記事にも営業時間記載なし。",
   "source": null
  },
  "bfc3fa6a253d": {

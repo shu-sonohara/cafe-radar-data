@@ -7783,5 +7783,95 @@
   "summary": "ディオールのホリデーポップアップ「Dior Sweet Atelier of Dreams」が表参道ヒルズ本館B3Fで開催。スイーツとテイクアウトカフェを展開し、館内4カ所のQRコードを巡る企画も実施。",
   "collected_at": "2026-12-07",
   "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "コラボカフェ",
+   "スイーツ"
+  ],
+  "name": "カフェ スワロフスキー銀座",
+  "area": "銀座",
+  "address": "東京都中央区銀座8-9-15",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-28",
+   "end": "2026-12-25"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.wwdjapan.com/articles/2532364"
+  ],
+  "summary": "スワロフスキー銀座店2階「ジュエルボックス銀座」に期間限定オープン。「PAYSAGE」江藤英樹シェフ監修のスイーツやモクテルを提供。予約優先・90分制。",
+  "collected_at": "2026-12-08",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "コラボカフェ"
+  ],
+  "name": "葬送のフリーレンCafe ~Winter Journey~（東京・新宿店）",
+  "area": "新宿",
+  "address": "東京都新宿区新宿3-38-1",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-17",
+   "end": "2027-02-07"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://dengekionline.com/article/202611/95412"
+  ],
+  "summary": "ルミネエスト新宿内「BOX cafe&space」1号店で開催。『葬送のフリーレン』の冬の世界観をコンセプトにしたコラボカフェで、人気の“ミミックサンド”などコラボメニューを提供。",
+  "collected_at": "2026-12-08",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "コラボカフェ",
+   "スイーツ"
+  ],
+  "name": "ディオール スウィート アトリエ オブ ドリームズ",
+  "area": "表参道",
+  "address": "東京都渋谷区神宮前4-12-10",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-11",
+   "end": "2026-12-27"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://precious.jp/articles/-/64341"
+  ],
+  "summary": "表参道ヒルズ本館B3「スペース オー」で開催のディオールのホリデーポップアップ。テイクアウト専用カフェを併設し、限定メニューを提供。入場無料・予約優先。",
+  "collected_at": "2026-12-08",
+  "id": ""
+ },
+ {
+  "type": "event",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "第4回 芋・栗・あんこフェス（東武百貨店池袋本店）",
+  "area": "池袋",
+  "address": "東京都豊島区西池袋1-1-25",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-09",
+   "end": "2026-12-15"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://report.iko-yo.net/articles/36188"
+  ],
+  "summary": "東武百貨店池袋本店8階催事場で開催。芋・栗・あんこの専門店など44店舗が出店し、焼き芋・ほし芋の食べ比べやイートインメニューも楽しめる。東武限定品は13種。",
+  "collected_at": "2026-12-08",
+  "id": ""
  }
 ]

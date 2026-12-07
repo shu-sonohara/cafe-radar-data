@@ -1,5 +1,19 @@
 [
  {
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13N3hrV2pTM2M3UWxCTGgyUmRXRWxEalBmTVU1VjN4WXdaQkFDMDdhcnVGVENCWDJlWThhZ0hxcEtpU3VLUHBtTnRlNUZDMnNLcTFCQVZHWlRtREZFaVo4?oc=5",
+  "title": "おでカフェ（富士町）",
+  "note": "再確認（2026-12-08）も不可：WebSearchで西東京市富士町の求人情報以外に『おでカフェ』の情報源が見つからない。公式SNS・開店発表を待つ。（初出 2026-10-27）",
+  "first_seen": "2026-10-27",
+  "hold_until": "2026-12-15"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qeVBvdUtKQ24yNXYzdUxQQ1RjVERMbjhMbmlDS3FPTVR5ZGhzTW1SOTlIalpYcmhlRVJTenI2RnZNVHFoUFpRRW1oSmdqd2NXZGpKM0lzQVFJTlY3d0N1M2pocGNEYzFDeGNIMlNYNk5TOU9NN1E?oc=5",
+  "title": "韓国カフェ＆ダイニング リウル（清瀬市）",
+  "note": "再確認（2026-12-08）も不可：WebSearchで清瀬市『リウル』の店名・住所・プレオープン日が一件も見つからず（D-Style Cafeや高倉町珈琲など別店舗のみヒット）。公式SNS・号外NET元記事での確認待ち。（初出 2026-11-24）",
+  "first_seen": "2026-11-24",
+  "hold_until": "2026-12-15"
+ },
+ {
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKQW5VdFRtSWw2bXJsS1NqaFV6Vm1ab0V0dEk5blFleEN5ZllhaHR6UGVtdXJfd001U0FZV1oxWkJtYUJvN3JMaGdMTGxEdGNYLWpMZkhUd09kOXFVekc0Rko0NVd5Y05TSlZNUHdmTQ?oc=5",
   "title": "知るカフェ 電気通信大学店（仮称）",
   "note": "開設予定は2026年10月（電気通信大学キャンパスC棟1階、約60席、運営エンリッション）。UEC公式サイトのニュース一覧には『電気通信大学キャンパスに「知るカフェ」がオープン』という見出しも表示されたが、日付（9月24日）は別検索では裏付けが取れず、WebFetchの読み取り誤りの可能性があるため未採用。号室・開店日ともに確定情報なし（初出 2026-11-23、再確認 2026-11-30・12-07）",
@@ -19,20 +33,6 @@
   "note": "2026-10-09オープン済み。防衛省正面・四ツ谷/市ヶ谷/曙橋/四谷三丁目駅圏内。複数検索・公式SNS確認したが丁目・番地なお未確認、公式サイト見当たらず。旧新宿店(市谷柳町10-4)から徒歩20分の立地。",
   "first_seen": "2026-11-26",
   "hold_until": "2026-12-10"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13N3hrV2pTM2M3UWxCTGgyUmRXRWxEalBmTVU1VjN4WXdaQkFDMDdhcnVGVENCWDJlWThhZ0hxcEtpU3VLUHBtTnRlNUZDMnNLcTFCQVZHWlRtREZFaVo4?oc=5",
-  "title": "おでカフェ（富士町）",
-  "note": "再確認（2026-12-01）も不可：WebSearchで西東京市富士町の求人情報以外に『おでカフェ』の情報源が見つからない。公式SNS・開店発表を待つ。（初出 2026-10-27）",
-  "first_seen": "2026-10-27",
-  "hold_until": "2026-12-08"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qeVBvdUtKQ24yNXYzdUxQQ1RjVERMbjhMbmlDS3FPTVR5ZGhzTW1SOTlIalpYcmhlRVJTenI2RnZNVHFoUFpRRW1oSmdqd2NXZGpKM0lzQVFJTlY3d0N1M2pocGNEYzFDeGNIMlNYNk5TOU9NN1E?oc=5",
-  "title": "韓国カフェ＆ダイニング リウル（清瀬市）",
-  "note": "再確認（2026-12-01）も不可：WebSearchで清瀬市の『リウル』の店名・住所・プレオープン日が一件も見つからず、記事実URLにもWebFetchで到達できなかった（news.google.comの中間URLのみで元記事を特定できず）。公式SNS・号外NET元記事での確認待ち。（初出 2026-11-24）",
-  "first_seen": "2026-11-24",
-  "hold_until": "2026-12-08"
  },
  {
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6UlhFYWttTmh2ZGFsRUtCRklDU25mOEVZSnRhVG5QNHp6QTdaakFaLXRWeUtOOEU3Vk1hbko0ZVNxOHB1M0x3ZjhTSXViYmtXUWVzNHl3U3FGd1NqSnRuN3VHRy1maE1QTEVJbHlHMA?oc=5",
