@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07",
+ "updated_at": "2026-12-08",
  "items": [
   {
    "type": "new_cafe",
@@ -2738,7 +2738,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-08",
+    "checked_at": "2026-12-08",
     "source": null
    }
   },
@@ -3664,7 +3664,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-08",
+    "checked_at": "2026-12-08",
     "source": null
    }
   },
@@ -3942,7 +3942,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-08",
+    "checked_at": "2026-12-08",
     "source": null
    }
   },
@@ -4119,7 +4119,8 @@
     "https://matcha-jp.com/jp/27854",
     "https://www.wwdjapan.com/?p=2532364",
     "https://co-trip.jp/article/738563",
-    "https://www.swarovski.com/en-JP/s-cafe-swarovski-ginza"
+    "https://www.swarovski.com/en-JP/s-cafe-swarovski-ginza",
+    "https://www.wwdjapan.com/articles/2532364"
    ],
    "summary": "スワロフスキー銀座2階に期間限定カフェ「Café Swarovski」がオープン。パティシエ江藤英樹氏監修のスイーツやNespressoコーヒー、モクテルなどを提供。予約優先・90分制。",
    "collected_at": "2026-12-01",
@@ -4284,7 +4285,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-08",
+    "checked_at": "2026-12-08",
     "source": null
    }
   },
@@ -4382,7 +4383,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-08",
+    "checked_at": "2026-12-08",
     "source": null
    }
   },
@@ -5375,7 +5376,7 @@
     "https://san-tatsu.jp/pressrelease/485859/"
    ],
    "summary": "TVアニメ『葬送のフリーレン』のテーマカフェ「Winter Journey」が東京・大阪で開催。東京会場はBOX cafe&space ルミネエスト新宿1号店。フリーレン・ヒンメル・フェルン・シュタルクをイメージしたスープや魔導書サンド、再販売のミミックサンドなどを提供。",
-   "collected_at": "2026-12-06",
+   "collected_at": "2026-12-08",
    "id": "a914aeefc7cc",
    "is_new": false,
    "freshness": null,
@@ -5564,7 +5565,7 @@
     "https://gourmet.watch.impress.co.jp/docs/news/2160414.html"
    ],
    "summary": "東京駅直結の大丸東京店地下1階に「ちいかわベーカリー mini」が初出店。ちいかわ・ハチワレ・うさぎの顔パン3種セットやオリジナルグッズを展開する。",
-   "collected_at": "2026-12-07",
+   "collected_at": "2026-12-08",
    "id": "d6ed05bf1968",
    "is_new": true,
    "freshness": 30,
@@ -5715,10 +5716,11 @@
    },
    "confidence": "official",
    "sources": [
-    "https://hotel-chinzanso-tokyo.jp/wp/wp-content/uploads/261130__ginzamitsukoshi_final.pdf"
+    "https://hotel-chinzanso-tokyo.jp/wp/wp-content/uploads/261130__ginzamitsukoshi_final.pdf",
+    "https://ginza.keizai.biz/headline/4538"
    ],
    "summary": "ホテル椿山荘東京が銀座三越で2回目のスイーツポップアップを開催。「和栗といちじくのシュトーレン」先行販売や新作生ケーキ5種、看板商品「東京雲海プリン」など。",
-   "collected_at": "2026-12-01",
+   "collected_at": "2026-12-08",
    "id": "dadb212b6172",
    "is_new": false,
    "freshness": null,
@@ -5908,6 +5910,61 @@
    "id": "31ffd5af10b6",
    "is_new": false,
    "freshness": 365,
+   "hours": {
+    "text": "10:00–19:00",
+    "closed": "火曜・水曜",
+    "checked_at": "2026-12-08",
+    "source": "https://prtimes.jp/main/html/rd/p/000000002.000190903.html"
+   }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "ベーカリー"
+   ],
+   "name": "Merci life organics（JR中野駅西改札内）",
+   "area": "中野",
+   "address": "東京都中野区中野5-31-1",
+   "lat": 35.705841,
+   "lng": 139.668457,
+   "period": {
+    "start": "2026-12-06",
+    "end": null
+   },
+   "confidence": "media",
+   "sources": [
+    "https://www.ryutsuu.biz/store/s110571.html"
+   ],
+   "summary": "JR中野駅の新しい西改札内コンコースに12月6日オープンしたオーガニックベーカリー。パン生地にオーガニックシュガー、餡に有機小豆を使用。開業記念の限定「オニオングラタンチーズピザ」を12月31日まで販売。",
+   "collected_at": "2026-12-08",
+   "id": "d0f74c861d43",
+   "is_new": true,
+   "freshness": 30,
+   "hours": null
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "コーヒー"
+   ],
+   "name": "サザコーヒー 且座喫茶（JR中野駅西改札内）",
+   "area": "中野",
+   "address": "東京都中野区中野5-31-1",
+   "lat": 35.705841,
+   "lng": 139.668457,
+   "period": {
+    "start": "2026-12-06",
+    "end": null
+   },
+   "confidence": "media",
+   "sources": [
+    "https://www.ryutsuu.biz/store/s110571.html"
+   ],
+   "summary": "JR中野駅の新しい西改札内コンコースに12月6日オープンしたサザコーヒーの喫茶店舗。テーブル席20席を備える。新南北通路からも直結する立地。",
+   "collected_at": "2026-12-08",
+   "id": "3612480cd69c",
+   "is_new": true,
+   "freshness": 30,
    "hours": null
   },
   {
@@ -6004,8 +6061,8 @@
    "summary": "フランスの雑誌『ELLE』発のカフェ「ELLE café TAKANAWA」がTAKANAWA GATEWAY CITY RESIDENCE 2階にグランドオープン。クロワッサンとバーガーを掛け合わせた「Croger」やタルティーヌなどフレンチテイストのメニューを提供。",
    "collected_at": "2026-09-07",
    "id": "ac4d5bff9dcb",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": null,
     "closed": null,
@@ -6354,7 +6411,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-08",
+    "checked_at": "2026-12-08",
     "source": null
    }
   },
@@ -6743,11 +6800,42 @@
    },
    "confidence": "media",
    "sources": [
-    "https://www.haveagood-holiday.com/en/articles/dior-sweet-atelier-of-dreams-omotesando-hills-2026"
+    "https://www.haveagood-holiday.com/en/articles/dior-sweet-atelier-of-dreams-omotesando-hills-2026",
+    "https://precious.jp/articles/-/64341"
    ],
    "summary": "ディオールのホリデーポップアップ「Dior Sweet Atelier of Dreams」が表参道ヒルズ本館B3Fで開催。スイーツとテイクアウトカフェを展開し、館内4カ所のQRコードを巡る企画も実施。",
    "collected_at": "2026-12-07",
    "id": "97a2bbf3617f",
+   "is_new": false,
+   "freshness": null,
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-08",
+    "source": null
+   }
+  },
+  {
+   "type": "event",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "第4回 芋・栗・あんこフェス（東武百貨店池袋本店）",
+   "area": "池袋",
+   "address": "東京都豊島区西池袋1-1-25",
+   "lat": 35.729939,
+   "lng": 139.71051,
+   "period": {
+    "start": "2026-12-09",
+    "end": "2026-12-15"
+   },
+   "confidence": "media",
+   "sources": [
+    "https://report.iko-yo.net/articles/36188"
+   ],
+   "summary": "東武百貨店池袋本店8階催事場で開催。芋・栗・あんこの専門店など44店舗が出店し、焼き芋・ほし芋の食べ比べやイートインメニューも楽しめる。東武限定品は13種。",
+   "collected_at": "2026-12-08",
+   "id": "21d28a7beddc",
    "is_new": false,
    "freshness": null,
    "hours": null
