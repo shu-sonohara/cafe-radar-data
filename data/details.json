@@ -35,11 +35,11 @@
   "source": "https://www.atpress.ne.jp/news/581681"
  },
  "067403362da5": {
-  "checked_at": "2026-11-09",
-  "closed": null,
-  "hours": null,
-  "note": "公式ページ・記事に記載なし。表参道ヒルズ施設は11:00–20:00（レストランは22:30、金土祝前日23:00）だが店舗個別の時間は未確認",
-  "source": null
+  "checked_at": "2026-12-09",
+  "closed": "1/1（表参道ヒルズ全館休業）",
+  "hours": "11:00–21:00（12/1–27）/11:00–20:00（12/28–30、1/4以降）/11:00–19:00（12/31、1/2–3）",
+  "note": "会場(表参道ヒルズ)の施設営業時間。店舗個別の時間・2月分は未確認",
+  "source": "https://www.omotesandohills.com/information/opening_hour.html"
  },
  "06a5c5f08e87": {
   "checked_at": "2026-11-01",
@@ -195,6 +195,13 @@
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000000041.000080397.html"
  },
+ "21d28a7beddc": {
+  "checked_at": "2026-12-09",
+  "closed": null,
+  "hours": null,
+  "note": "東武百貨店公式サイトに接続不可(503)。過去の同催事は10:00-19:00という報道あり(未確認)",
+  "source": null
+ },
  "22984c43c640": {
   "checked_at": "2026-11-12",
   "closed": "平日（土日祝限定営業）",
@@ -287,10 +294,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000002.000183784.html"
  },
  "302f790bdf43": {
-  "checked_at": "2026-11-09",
+  "checked_at": "2026-12-09",
   "closed": null,
   "hours": null,
-  "note": "公式サイト・記事に記載なし。セレオ八王子の施設営業時間は10:00–21:00（店舗により異なる）",
+  "note": "セレオ八王子公式サイトの1階フロア営業時間未発見",
   "source": null
  },
  "313d7ed4df75": {
@@ -356,6 +363,13 @@
   "note": "定休日は公式発表に記載なし",
   "source": "https://prtimes.jp/main/html/rd/p/000000002.000192515.html"
  },
+ "3612480cd69c": {
+  "checked_at": "2026-12-09",
+  "closed": null,
+  "hours": null,
+  "note": "公式サイト・公式SNS未確認",
+  "source": null
+ },
  "362ae31366b0": {
   "checked_at": "2026-11-03",
   "closed": "水曜",
@@ -392,10 +406,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000002.000136860.html"
  },
  "3c26a853d944": {
-  "checked_at": "2026-11-09",
+  "checked_at": "2026-12-09",
   "closed": null,
   "hours": null,
-  "note": "公式サイト(cafe.gge-collabo.com)に接続できず、他媒体にも営業時間の記載なし。完全予約制",
+  "note": "公式サイト(cafe.gge-collabo.com)に接続不可、他の公式情報も未確認",
   "source": null
  },
  "3c3c30267fbb": {
@@ -651,10 +665,10 @@
   "source": null
  },
  "5a7ebec73fd9": {
-  "checked_at": "2026-11-09",
+  "checked_at": "2026-12-09",
   "closed": null,
   "hours": null,
-  "note": "公式情報に営業時間の記載見つからず",
+  "note": "公式サイト・公式SNS未確認",
   "source": null
  },
  "5b9f9e70e49a": {
@@ -1489,6 +1503,13 @@
   "hours": "平日・土 9:00–22:00 / 日・祝 9:00–21:00",
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000001069.000082978.html"
+ },
+ "d0f74c861d43": {
+  "checked_at": "2026-12-09",
+  "closed": null,
+  "hours": null,
+  "note": "公式サイト・公式SNS未確認(メディア報道のみ8:00-21:00だが出典が公式でないため不採用)",
+  "source": null
  },
  "d2c649d58adf": {
   "checked_at": "2026-11-08",

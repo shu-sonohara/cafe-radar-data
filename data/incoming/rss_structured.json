@@ -10324,5 +10324,73 @@
   "summary": "JR中野駅の新しい西改札内コンコースに12月6日オープンしたサザコーヒーの喫茶店舗。テーブル席20席を備える。新南北通路からも直結する立地。",
   "collected_at": "2026-12-08",
   "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "ちいかわ×東京ばな奈 ポップアップストア(上野駅)",
+  "area": "上野駅",
+  "address": "東京都台東区上野7丁目1-1 JR上野駅中央改札外グランドコンコース",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-01",
+   "end": "2026-12-21"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://animeanime.jp/release/prtimes/20261126/329640.html"
+  ],
+  "summary": "ちいかわと東京ばな奈のコラボポップアップが上野駅に初登場。ちいかわバナナプリンケーキやクッキーサンド(バナナミルク味)、コラボグッズを販売。",
+  "collected_at": "2026-12-09",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー",
+   "カフェ"
+  ],
+  "name": "ベーカリー&レストラン 沢村 高輪(ニュウマン高輪店)",
+  "area": "高輪ゲートウェイ/ニュウマン高輪",
+  "address": "東京都港区高輪2-21-47 ニュウマン高輪 North 1F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-22",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000000291.000044858.html"
+  ],
+  "summary": "軽井沢発のベーカリー「沢村」が高輪エリア初出店。ニュウマン高輪Northにベーカリーカフェとレストランがオープン。",
+  "collected_at": "2026-12-09",
+  "id": ""
+ },
+ {
+  "type": "event",
+  "genre": [
+   "スイーツ",
+   "コーヒー"
+  ],
+  "name": "Hugh Morgan × renag coffee コラボ催事(日本橋三越本店)",
+  "area": "日本橋",
+  "address": "東京都中央区日本橋室町1-4-1 日本橋三越本店 新館地下2階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-16",
+   "end": "2026-12-29"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000000025.000149457.html"
+  ],
+  "summary": "高級バニラ専門店「Hugh Morgan」とスペシャルティコーヒー「renag coffee」が日本橋三越本店で初コラボ催事を開催。",
+  "collected_at": "2026-12-09",
+  "id": ""
  }
 ]

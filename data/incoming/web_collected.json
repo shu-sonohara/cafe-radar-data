@@ -7873,5 +7873,140 @@
   "summary": "東武百貨店池袋本店8階催事場で開催。芋・栗・あんこの専門店など44店舗が出店し、焼き芋・ほし芋の食べ比べやイートインメニューも楽しめる。東武限定品は13種。",
   "collected_at": "2026-12-08",
   "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "コラボカフェ"
+  ],
+  "name": "葬送のフリーレンCafe ~Winter Journey~(新宿)",
+  "area": "新宿",
+  "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿8階 BOX cafe&space ルミネエスト新宿1号店",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-17",
+   "end": "2027-02-07"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://dengekionline.com/article/202611/95412"
+  ],
+  "summary": "『葬送のフリーレン』冬の世界観をテーマにしたコラボカフェ。ミミックサンドなどコラボメニューを提供、事前予約制。",
+  "collected_at": "2026-12-09",
+  "id": ""
+ },
+ {
+  "type": "event",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "第4回「芋・栗・あんこフェス」(東武百貨店池袋本店)",
+  "area": "池袋",
+  "address": "東京都豊島区西池袋1-1-25 東武百貨店池袋本店 8階催事場",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-09",
+   "end": "2026-12-15"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://zaikei.co.jp/releases/3214326/"
+  ],
+  "summary": "芋・栗・あんこの専門店など44店舗が集結する催事。東武限定品13種や焼き芋・ほし芋の食べ比べを展開。",
+  "collected_at": "2026-12-09",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "スイーツ",
+   "カフェ"
+  ],
+  "name": "ディオール スウィート アトリエ オブ ドリームズ(表参道ヒルズ)",
+  "area": "表参道",
+  "address": "東京都渋谷区神宮前4-12-10 表参道ヒルズ本館B3 スペース・オー",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-11",
+   "end": "2026-12-27"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://precious.jp/articles/-/64341"
+  ],
+  "summary": "ディオールのホリデーポップアップイベント。会場内にテイクアウト専用カフェがあり限定メニューを提供。入場無料・予約優先。",
+  "collected_at": "2026-12-09",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "スイーツ"
+  ],
+  "name": "Café Swarovski(銀座)",
+  "area": "銀座",
+  "address": "東京都中央区銀座8-9-15 Swarovski Ginza 2階(Jewel Box Ginza)",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-28",
+   "end": "2026-12-25"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://www.swarovski.com/en-JP/s-cafe-swarovski-ginza"
+  ],
+  "summary": "スワロフスキー銀座店2階に期間限定カフェが登場。代官山「PAYSAGE」江藤英樹シェフ監修のスイーツとドリンクを提供。予約推奨・90分制。",
+  "collected_at": "2026-12-09",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ",
+   "コーヒー"
+  ],
+  "name": "プロント珈琲庭園(nonowa国立WEST)",
+  "area": "国立",
+  "address": "東京都国立市北1-14-17 nonowa国立WEST",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-15",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.haveagood-holiday.com/en/articles/pronto-coffee-garden-nonowa-kunitachi-opening"
+  ],
+  "summary": "プロントの新業態「珈琲庭園」がnonowa国立WESTにオープン。終日営業のフルサービス型カフェ。",
+  "collected_at": "2026-12-09",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー"
+  ],
+  "name": "Hatch(中目黒・Nakame Village)",
+  "area": "中目黒",
+  "address": "東京都目黒区上目黒1丁目",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-24",
+   "end": null
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://bestcalendar.jp/press/165088"
+  ],
+  "summary": "中目黒駅徒歩4分の複合施設「Nakame Village」1階に、ベーカリー・ペストリー「Hatch」が初出店。施設全体は2026年12月開業予定。",
+  "collected_at": "2026-12-09",
+  "id": ""
  }
 ]
