@@ -8008,5 +8008,119 @@
   "summary": "中目黒駅徒歩4分の複合施設「Nakame Village」1階に、ベーカリー・ペストリー「Hatch」が初出店。施設全体は2026年12月開業予定。",
   "collected_at": "2026-12-09",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー",
+   "コラボカフェ"
+  ],
+  "name": "ちいかわベーカリー mini（大丸東京店）",
+  "area": "東京駅/丸の内",
+  "address": "東京都千代田区丸の内1-9-1 大丸東京店 地下1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-18",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://gourmet.watch.impress.co.jp/docs/news/2160414.html",
+   "https://www.walkerplus.com/article/1462850/"
+  ],
+  "summary": "「ちいかわベーカリー」が大丸東京店地下1階に初出店。ちいかわ・ハチワレ・うさぎの顔パンのセットやオリジナルグッズを販売。営業時間10:00-20:00、無休(元旦・1/2除く)。",
+  "collected_at": "2026-12-10",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー"
+  ],
+  "name": "THE CITY BAKERY 新宿",
+  "area": "新宿",
+  "address": "東京都新宿区西新宿1-9-1 明治安田新宿ビル 地下1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-11-28",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://bestcalendar.jp/press/166150"
+  ],
+  "summary": "ニューヨーク発ベーカリー「THE CITY BAKERY」が新宿駅直結の明治安田新宿ビル地下1階にグランドオープン。石窯ビストロ「BISTRO RUBIN」併設。",
+  "collected_at": "2026-12-10",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "葬送のフリーレンCafe ~Winter Journey~（新宿）",
+  "area": "新宿",
+  "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿 地下1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-17",
+   "end": "2027-02-07"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://premium.gamepedia.jp/hobby/?p=303314"
+  ],
+  "summary": "「葬送のフリーレン」冬の世界観をコンセプトにしたテーマカフェ。BOX cafe&space ルミネエスト新宿1号店で開催。人気の「ミミックサンド」再登場、オリジナルグッズ販売。",
+  "collected_at": "2026-12-10",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "Café Swarovski（銀座）",
+  "area": "銀座",
+  "address": "東京都中央区銀座8-9-15 ジュエルボックス銀座 2階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-28",
+   "end": "2026-12-25"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://matcha-jp.com/jp/27854"
+  ],
+  "summary": "スワロフスキー銀座店2階に期間限定オープンするホリデーカフェ。シェフ監修のセットとクリスマス限定デザートを提供。",
+  "collected_at": "2026-12-10",
+  "id": ""
+ },
+ {
+  "type": "event",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "芋・栗・あんこフェス（第4回）",
+  "area": "池袋",
+  "address": "東京都豊島区西池袋1-1-25 東武百貨店池袋本店 8階催事場",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-09",
+   "end": "2026-12-15"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://report.iko-yo.net/articles/36188"
+  ],
+  "summary": "東武百貨店池袋本店8階催事場で開催。芋・栗・あんこの専門店など44店舗が集まり、焼き芋・ほし芋の食べ比べや東武限定スイーツも登場。",
+  "collected_at": "2026-12-10",
+  "id": ""
  }
 ]

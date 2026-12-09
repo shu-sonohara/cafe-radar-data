@@ -10392,5 +10392,95 @@
   "summary": "高級バニラ専門店「Hugh Morgan」とスペシャルティコーヒー「renag coffee」が日本橋三越本店で初コラボ催事を開催。",
   "collected_at": "2026-12-09",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ"
+  ],
+  "name": "ANELLA CAFE 新宿四ツ谷店",
+  "area": "四谷/市谷/曙橋",
+  "address": "東京都新宿区四谷坂町9-9 三廣ビル1階・2階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-09",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://report.iko-yo.net/articles/34504"
+  ],
+  "summary": "保護犬・保護猫と触れ合える動物カフェ。旧新宿店から移転リニューアル。平日12:00-18:00、土日祝11:00-18:00、年中無休。",
+  "collected_at": "2026-12-10",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ"
+  ],
+  "name": "ゴンチャ 秋葉原UDX店",
+  "area": "秋葉原",
+  "address": "東京都千代田区外神田4-14-1 秋葉原UDX1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-11-19",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://bestcalendar.jp/press/165610"
+  ],
+  "summary": "台湾発ティーカフェ「ゴンチャ」が秋葉原UDX1階の旧タリーズコーヒー跡地にオープン。32席、営業時間10:00-22:00。",
+  "collected_at": "2026-12-10",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "劇場版 薬屋のひとりごと 亡妃の秘宝 テーマカフェ（池袋）",
+  "area": "池袋",
+  "address": "東京都豊島区東池袋1-30-3 B1F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-11",
+   "end": "2027-01-17"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://report.iko-yo.net/articles/36059"
+  ],
+  "summary": "劇場版「薬屋のひとりごと 亡妃の秘宝」公開記念のテーマカフェ。BOX cafe&space グランドスケープ池袋店で開催。東京・愛知・大阪・福岡の4都市開催の一つ。",
+  "collected_at": "2026-12-10",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "ミッフィーほかほかダイニング（東京・押上）",
+  "area": "押上/東京スカイツリータウン",
+  "address": "東京都墨田区押上1-1-2 東京スカイツリータウン・ソラマチ タワーヤード6番地 1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-31",
+   "end": "2027-01-24"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.walkerplus.com/article/1451409/"
+  ],
+  "summary": "ミッフィーをテーマにした冬期限定ダイニング。BOX cafe&space東京ソラマチ店で開催。心も体も温まるシチュー・パンケーキ・スモアなどのメニュー。",
+  "collected_at": "2026-12-10",
+  "id": ""
  }
 ]

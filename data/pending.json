@@ -28,13 +28,6 @@
   "hold_until": "2026-12-12"
  },
  {
-  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sOWlQMkhVRDNFbVhEaVdjMVAzQjkwUlpPdXVZV19mdmI5eTkwWEJSY0xQLWZ6dXhyTjBRMmtFUlNJMWVyUlo4M0dXTm05bmpSd2c?oc=5",
-  "title": "ANELLA CAFE 新宿四ツ谷店（保護犬・保護猫カフェ）",
-  "note": "2026-10-09オープン済み。防衛省正面・四ツ谷/市ヶ谷/曙橋/四谷三丁目駅圏内。複数検索・公式SNS確認したが丁目・番地なお未確認、公式サイト見当たらず。旧新宿店(市谷柳町10-4)から徒歩20分の立地。",
-  "first_seen": "2026-11-26",
-  "hold_until": "2026-12-10"
- },
- {
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6UlhFYWttTmh2ZGFsRUtCRklDU25mOEVZSnRhVG5QNHp6QTdaakFaLXRWeUtOOEU3Vk1hbko0ZVNxOHB1M0x3ZjhTSXViYmtXUWVzNHl3U3FGd1NqSnRuN3VHRy1maE1QTEVJbHlHMA?oc=5",
   "title": "REC COFFEE 立川 GREEN SPRINGS店 / MLESNA TEA TOKYO TACHIKAWA",
   "note": "立飛ストラテジーラボ発表(2026-12-01)。GREEN SPRINGS(東京都立川市緑町3-1)2Fにレックコーヒー(REC COFFEE 立川 GREEN SPRINGS店)とムレスナティー(MLESNA TEA TOKYO TACHIKAWA)が2027年春オープン予定。具体的なオープン日は未確定(決定次第公式サイト・SNSで発表)。住所はGREEN SPRINGS 2Fまで判明、番地レベルは本体施設と同一。source: https://prtimes.jp/main/html/rd/p/000000200.000099018.html",
@@ -89,5 +82,12 @@
   "note": "千葉テレビ放送が11月下旬オープンと報道。WebSearchでは住所・出店確認ができず（同チェーンの他店舗情報のみ）。公式サイト店舗一覧で要再確認。",
   "first_seen": "2026-12-06",
   "hold_until": "2026-12-13"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuQjVuaXdJWi01MmZsRFdvWi1VQWw0YmFwVGVDaWhqZWY4eER3enQyT2Z3elhrQXYxMFl1NFVIQl9aOGRORHhaaXZHLUZpVU5KQng1dGtMRdIBU0FVX3lxTE1Vb3JkSTY0ckxiblpVdWZwa0MtQ0xGejRQNEFjVE9aaVdYQkZ5V2dfTDV3UHltUmp0YUNWTXFqb2JlQ1hzeW9HN2JEamp1TGpraFpN?oc=5",
+  "title": "the coffee.ザ・コーヒー 新宿御苑前(日本1号店)",
+  "note": "2027年2月オープン予定。ブラジル発コーヒーブランド日本1号店、新宿御苑前エリア。住所・メニュー等詳細は後日発表(PR TIMES: https://prtimes.jp/main/html/rd/p/000000071.000047806.html)。公式発表を要再確認。",
+  "first_seen": "2026-12-10",
+  "hold_until": "2027-01-09"
  }
 ]

@@ -524,6 +524,13 @@
   "note": "",
   "source": "https://precious.jp/articles/-/59508"
  },
+ "4ad7c5a2d3bf": {
+  "checked_at": "2026-12-10",
+  "closed": "施設に準ずる",
+  "hours": "10:00–19:30",
+  "note": "日本橋三越本店の催事営業時間",
+  "source": "https://prtimes.jp/main/html/rd/p/000000025.000149457.html"
+ },
  "4baf8b4df55a": {
   "checked_at": "2026-11-08",
   "closed": "期間中無休",
@@ -937,6 +944,13 @@
   "note": "通常営業は東急プラザ原宿ハラカドの営業時間に準ずる",
   "source": "https://bestcalendar.jp/press/161683"
  },
+ "7c2ddf919d1f": {
+  "checked_at": "2026-12-10",
+  "closed": null,
+  "hours": "12/1 12:00–21:00／12/2–12/20 10:00–21:00／12/21(最終日) 10:00–17:00",
+  "note": "JR上野駅中央改札外グランドコンコース催事の営業時間",
+  "source": "https://animeanime.jp/release/prtimes/20261126/329640.html"
+ },
  "7e34688a831f": {
   "checked_at": "2026-11-05",
   "closed": null,
@@ -964,6 +978,13 @@
   "hours": "11:00–20:00（コラボメニューL.O.19:00）",
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000000352.000048489.html"
+ },
+ "8405be1e520c": {
+  "checked_at": "2026-12-10",
+  "closed": null,
+  "hours": "11:00–19:00",
+  "note": "オープン予定時点の案内。変更の可能性あり",
+  "source": "https://bestcalendar.jp/press/165088"
  },
  "843d00c4c50a": {
   "checked_at": "2026-11-15",
@@ -1539,6 +1560,13 @@
   "note": "公式サイトの記載見つからず（出典がブログのみのため採用せず）",
   "source": null
  },
+ "d4d1615a0221": {
+  "checked_at": "2026-12-10",
+  "closed": null,
+  "hours": "ベーカリーカフェ 平日9:00–20:00／土日祝8:00–20:00・レストラン 平日11:00–23:00（L.O.22:00）／土8:00–23:00（L.O.22:00）／日祝8:00–22:00（L.O.21:00）",
+  "note": "",
+  "source": "https://prtimes.jp/main/html/rd/p/000000291.000044858.html"
+ },
  "d564187b1583": {
   "checked_at": "2026-11-11",
   "closed": null,
@@ -1575,11 +1603,11 @@
   "source": "https://gourmetpress.net/1476836/"
  },
  "d976ad4c617a": {
-  "checked_at": "2026-11-10",
+  "checked_at": "2026-12-10",
   "closed": null,
-  "hours": null,
-  "note": "公式情報で営業時間の記載を確認できず（TableCheck等に記載なし）",
-  "source": null
+  "hours": "9:00–20:00（L.O.18:30）",
+  "note": "DIGS公式サイトの店舗情報より",
+  "source": "https://www.digs-shinjuku.com/"
  },
  "da29aeeeff54": {
   "checked_at": "2026-12-06",
