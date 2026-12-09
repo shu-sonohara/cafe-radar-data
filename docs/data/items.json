@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08",
+ "updated_at": "2026-12-09",
  "items": [
   {
    "type": "new_cafe",
@@ -800,7 +800,7 @@
    "collected_at": "2026-08-22",
    "id": "06f9ab71c364",
    "is_new": false,
-   "freshness": 180,
+   "freshness": 365,
    "hours": {
     "text": "平日・土曜11:00–21:00 / 日祝11:00–20:00",
     "closed": null,
@@ -836,7 +836,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-09",
+    "checked_at": "2026-12-09",
     "source": null
    }
   },
@@ -1055,7 +1055,7 @@
    "collected_at": "2026-08-22",
    "id": "994758521d18",
    "is_new": false,
-   "freshness": 180,
+   "freshness": 365,
    "hours": {
     "text": null,
     "closed": null,
@@ -1592,7 +1592,7 @@
    "collected_at": "2026-08-22",
    "id": "f8c75e23519a",
    "is_new": false,
-   "freshness": 180,
+   "freshness": 365,
    "hours": {
     "text": "10:00–20:00",
     "closed": null,
@@ -1994,7 +1994,7 @@
    "collected_at": "2026-08-24",
    "id": "e4cce494ee85",
    "is_new": false,
-   "freshness": 180,
+   "freshness": 365,
    "hours": {
     "text": "9:00–20:00（L.O.19:30・変動あり）",
     "closed": null,
@@ -4117,13 +4117,13 @@
    "sources": [
     "https://prtimes.jp/main/html/rd/p/000000141.000007029.html",
     "https://matcha-jp.com/jp/27854",
+    "https://www.swarovski.com/en-JP/s-cafe-swarovski-ginza",
     "https://www.wwdjapan.com/?p=2532364",
     "https://co-trip.jp/article/738563",
-    "https://www.swarovski.com/en-JP/s-cafe-swarovski-ginza",
     "https://www.wwdjapan.com/articles/2532364"
    ],
    "summary": "スワロフスキー銀座2階に期間限定カフェ「Café Swarovski」がオープン。パティシエ江藤英樹氏監修のスイーツやNespressoコーヒー、モクテルなどを提供。予約優先・90分制。",
-   "collected_at": "2026-12-01",
+   "collected_at": "2026-12-09",
    "id": "4baf8b4df55a",
    "is_new": false,
    "freshness": null,
@@ -4662,7 +4662,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-09",
+    "checked_at": "2026-12-09",
     "source": null
    }
   },
@@ -4787,10 +4787,10 @@
    "is_new": false,
    "freshness": null,
    "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-09",
-    "source": null
+    "text": "11:00–21:00（12/1–27）/11:00–20:00（12/28–30、1/4以降）/11:00–19:00（12/31、1/2–3）",
+    "closed": "1/1（表参道ヒルズ全館休業）",
+    "checked_at": "2026-12-09",
+    "source": "https://www.omotesandohills.com/information/opening_hour.html"
    }
   },
   {
@@ -4907,7 +4907,7 @@
    "collected_at": "2026-11-08",
    "id": "5e44fe9ff5dd",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "9:00–20:00（月〜金）/ 8:00–20:00（土・日）",
     "closed": "無休",
@@ -5244,7 +5244,8 @@
    "confidence": "media",
    "sources": [
     "https://www.watch.impress.co.jp/docs/news/2156663.html",
-    "https://www.haveagood-holiday.com/ko/articles/pronto-coffee-garden-nonowa-kunitachi-opening"
+    "https://www.haveagood-holiday.com/ko/articles/pronto-coffee-garden-nonowa-kunitachi-opening",
+    "https://www.haveagood-holiday.com/en/articles/pronto-coffee-garden-nonowa-kunitachi-opening"
    ],
    "summary": "プロントの新業態「珈琲庭園」1号店。注文ごとに豆を挽くフルサービス型で、JR国立駅直結のnonowa国立WESTに12月15日オープン。",
    "collected_at": "2026-12-02",
@@ -5376,7 +5377,7 @@
     "https://san-tatsu.jp/pressrelease/485859/"
    ],
    "summary": "TVアニメ『葬送のフリーレン』のテーマカフェ「Winter Journey」が東京・大阪で開催。東京会場はBOX cafe&space ルミネエスト新宿1号店。フリーレン・ヒンメル・フェルン・シュタルクをイメージしたスープや魔導書サンド、再販売のミミックサンドなどを提供。",
-   "collected_at": "2026-12-08",
+   "collected_at": "2026-12-09",
    "id": "a914aeefc7cc",
    "is_new": false,
    "freshness": null,
@@ -5940,7 +5941,12 @@
    "id": "d0f74c861d43",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-09",
+    "source": null
+   }
   },
   {
    "type": "new_cafe",
@@ -5965,6 +5971,90 @@
    "id": "3612480cd69c",
    "is_new": true,
    "freshness": 30,
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-09",
+    "source": null
+   }
+  },
+  {
+   "type": "popup",
+   "genre": [
+    "スイーツ",
+    "コラボカフェ"
+   ],
+   "name": "ちいかわ×東京ばな奈 ポップアップストア(上野駅)",
+   "area": "上野駅",
+   "address": "東京都台東区上野7丁目1-1 JR上野駅中央改札外グランドコンコース",
+   "lat": 35.713696,
+   "lng": 139.776917,
+   "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-21"
+   },
+   "confidence": "media",
+   "sources": [
+    "https://animeanime.jp/release/prtimes/20261126/329640.html"
+   ],
+   "summary": "ちいかわと東京ばな奈のコラボポップアップが上野駅に初登場。ちいかわバナナプリンケーキやクッキーサンド(バナナミルク味)、コラボグッズを販売。",
+   "collected_at": "2026-12-09",
+   "id": "7c2ddf919d1f",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "ベーカリー",
+    "カフェ"
+   ],
+   "name": "ベーカリー&レストラン 沢村 高輪(ニュウマン高輪店)",
+   "area": "高輪ゲートウェイ/ニュウマン高輪",
+   "address": "東京都港区高輪2-21-47 ニュウマン高輪 North 1F",
+   "lat": 35.635559,
+   "lng": 139.739594,
+   "period": {
+    "start": "2026-12-22",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000291.000044858.html"
+   ],
+   "summary": "軽井沢発のベーカリー「沢村」が高輪エリア初出店。ニュウマン高輪Northにベーカリーカフェとレストランがオープン。",
+   "collected_at": "2026-12-09",
+   "id": "d4d1615a0221",
+   "is_new": true,
+   "freshness": 30,
+   "hours": null
+  },
+  {
+   "type": "event",
+   "genre": [
+    "スイーツ",
+    "コーヒー",
+    "コラボカフェ"
+   ],
+   "name": "Hugh Morgan × renag coffee コラボ催事(日本橋三越本店)",
+   "area": "日本橋",
+   "address": "東京都中央区日本橋室町1-4-1 日本橋三越本店 新館地下2階",
+   "lat": 35.685177,
+   "lng": 139.77298,
+   "period": {
+    "start": "2026-12-16",
+    "end": "2026-12-29"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000025.000149457.html"
+   ],
+   "summary": "高級バニラ専門店「Hugh Morgan」とスペシャルティコーヒー「renag coffee」が日本橋三越本店で初コラボ催事を開催。",
+   "collected_at": "2026-12-09",
+   "id": "4ad7c5a2d3bf",
+   "is_new": false,
+   "freshness": null,
    "hours": null
   },
   {
@@ -6319,7 +6409,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-09",
+    "checked_at": "2026-12-09",
     "source": null
    }
   },
@@ -6831,13 +6921,44 @@
    },
    "confidence": "media",
    "sources": [
-    "https://report.iko-yo.net/articles/36188"
+    "https://report.iko-yo.net/articles/36188",
+    "https://zaikei.co.jp/releases/3214326/"
    ],
    "summary": "東武百貨店池袋本店8階催事場で開催。芋・栗・あんこの専門店など44店舗が出店し、焼き芋・ほし芋の食べ比べやイートインメニューも楽しめる。東武限定品は13種。",
    "collected_at": "2026-12-08",
    "id": "21d28a7beddc",
    "is_new": false,
    "freshness": null,
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-09",
+    "source": null
+   }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "ベーカリー"
+   ],
+   "name": "Hatch(中目黒・Nakame Village)",
+   "area": "中目黒",
+   "address": "東京都目黒区上目黒1丁目",
+   "lat": 35.645035,
+   "lng": 139.699829,
+   "period": {
+    "start": "2026-12-24",
+    "end": null
+   },
+   "confidence": "unverified",
+   "sources": [
+    "https://bestcalendar.jp/press/165088"
+   ],
+   "summary": "中目黒駅徒歩4分の複合施設「Nakame Village」1階に、ベーカリー・ペストリー「Hatch」が初出店。施設全体は2026年12月開業予定。",
+   "collected_at": "2026-12-09",
+   "id": "8405be1e520c",
+   "is_new": true,
+   "freshness": 30,
    "hours": null
   }
  ]
