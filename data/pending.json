@@ -1,5 +1,12 @@
 [
  {
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2T2gyVVlUNkRsU2I4bXdvQ3AzUUpHdzlaelVCWkljMXlBOE1vR1d2ZTdwUEZzWXE1Ykt6M3NNSC1hMGhfUi1iUGV2NXlVSkdlejJyV3JnZzJmdzdFV2JmQkZBZ2NMWEltWnFIVjdB?oc=5",
+  "title": "ペンギンベーカリー高田馬場店",
+  "note": "公式サイト・プレスリリースで確認できず（WebSearchでは阪急川西能勢口駅店など別店舗のオープン情報のみヒット）。住所は東京都新宿区高田馬場2丁目1-2 TOHMA高田馬場1F。求人サイトに『12/23 NEW OPEN』の記載もあるが未確定（2026-12-11時点でも公式発表確認できず）",
+  "first_seen": "2026-12-04",
+  "hold_until": "2026-12-18"
+ },
+ {
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13N3hrV2pTM2M3UWxCTGgyUmRXRWxEalBmTVU1VjN4WXdaQkFDMDdhcnVGVENCWDJlWThhZ0hxcEtpU3VLUHBtTnRlNUZDMnNLcTFCQVZHWlRtREZFaVo4?oc=5",
   "title": "おでカフェ（富士町）",
   "note": "再確認（2026-12-08）も不可：WebSearchで西東京市富士町の求人情報以外に『おでカフェ』の情報源が見つからない。公式SNS・開店発表を待つ。（初出 2026-10-27）",
@@ -33,20 +40,6 @@
   "note": "立飛ストラテジーラボ発表(2026-12-01)。GREEN SPRINGS(東京都立川市緑町3-1)2Fにレックコーヒー(REC COFFEE 立川 GREEN SPRINGS店)とムレスナティー(MLESNA TEA TOKYO TACHIKAWA)が2027年春オープン予定。具体的なオープン日は未確定(決定次第公式サイト・SNSで発表)。住所はGREEN SPRINGS 2Fまで判明、番地レベルは本体施設と同一。source: https://prtimes.jp/main/html/rd/p/000000200.000099018.html",
   "first_seen": "2026-12-03",
   "hold_until": "2027-01-02"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQZW9IQUVSM3d2ZVVVRVNHNk01MTNPYTc4b2tUOWE0UEZfNkZpbHpmcjhNUXBfVTVfQXJsLWRNbmlfdVJua01NSFE3THZrc1IzOHYyTE9GbjBKZGtfdWxhM2lkdHlaVk1UeFE?oc=5",
-  "title": "GREEN SPRINGS カフェ2店舗(REC COFFEE/MLESNA TEA)",
-  "note": "2027年春予定で開業日未定（公式: https://prtimes.jp/main/html/rd/p/000000200.000099018.html）。店舗名REC COFFEE立川GREEN SPRINGS店／MLESNA TEA TOKYO TACHIKAWA、住所は東京都立川市緑町3-1 GREEN SPRINGS 2F（具体的開業日・出店場所は未定）",
-  "first_seen": "2026-12-04",
-  "hold_until": "2026-12-11"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2T2gyVVlUNkRsU2I4bXdvQ3AzUUpHdzlaelVCWkljMXlBOE1vR1d2ZTdwUEZzWXE1Ykt6M3NNSC1hMGhfUi1iUGV2NXlVSkdlejJyV3JnZzJmdzdFV2JmQkZBZ2NMWEltWnFIVjdB?oc=5",
-  "title": "ペンギンベーカリー高田馬場店",
-  "note": "公式発表未確認。複数ブログ・求人サイトで11月下旬オープン予定（既に経過）、住所は東京都新宿区高田馬場2丁目1-2 TOHMA高田馬場1F。一部求人情報には「12/23 NEW OPEN」の記載もあり、実際のオープン日が要再確認",
-  "first_seen": "2026-12-04",
-  "hold_until": "2026-12-11"
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yRzdCYkZMNWRfOGlMempTQmFvQm53ODIzOE94Z3pDLTJEbzBSZVNNSWpaOWY3Sk1SRkFJbnJJNUIxLWJ6RXg1QXhuNUtja0I4QjlMWA?oc=5",
@@ -89,5 +82,12 @@
   "note": "2027年2月オープン予定。ブラジル発コーヒーブランド日本1号店、新宿御苑前エリア。住所・メニュー等詳細は後日発表(PR TIMES: https://prtimes.jp/main/html/rd/p/000000071.000047806.html)。公式発表を要再確認。",
   "first_seen": "2026-12-10",
   "hold_until": "2027-01-09"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPZW9IQUVSM3d2ZVVVRVNHNk01MTNPYTc4b2tUOWE0UEZfNkZpbHpmcjhNUXBfVTVfQXJsLWRNbmlfdVJua01NSFE3THZrc1IzOHYyTE9GbjBKZGtfdWxhM2lkdHlaVk1UeFE?oc=5",
+  "title": "GREEN SPRINGS カフェ2店舗(REC COFFEE/MLESNA TEA)",
+  "note": "2027年春予定で開業日未定（公式: https://prtimes.jp/main/html/rd/p/000000200.000099018.html）。立飛ストラテジーラボのプレスリリースでは詳細は2026年3月頃公開予定とのみ案内。店舗名REC COFFEE立川GREEN SPRINGS店／MLESNA TEA TOKYO TACHIKAWA、住所は東京都立川市緑町3-1 GREEN SPRINGS 2F（具体的開業日は依然未定、2026-12-11時点でも進展なし）",
+  "first_seen": "2026-12-11",
+  "hold_until": "2026-12-18"
  }
 ]

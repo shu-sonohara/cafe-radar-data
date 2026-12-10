@@ -10482,5 +10482,52 @@
   "summary": "ミッフィーをテーマにした冬期限定ダイニング。BOX cafe&space東京ソラマチ店で開催。心も体も温まるシチュー・パンケーキ・スモアなどのメニュー。",
   "collected_at": "2026-12-10",
   "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "BOX cafe&space グランドスケープ池袋店(劇場版 薬屋のひとりごと 亡妃の秘宝 コラボカフェ)",
+  "area": "池袋",
+  "address": "東京都豊島区東池袋1-30-3 B1F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-11",
+   "end": "2027-01-17"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://animeanime.jp/article/2026/11/30/105224.html"
+  ],
+  "summary": "劇場版「薬屋のひとりごと 亡妃の秘宝」のコラボカフェが東京・池袋ほか全国で開催。包子サンド＆スープ、杏仁デザート、豆花などのメニューを提供。",
+  "collected_at": "2026-12-11",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "スイーツ",
+   "コラボカフェ"
+  ],
+  "name": "「ちいかわ」×「東京ばな奈」ポップアップストア(グランスタ東京)",
+  "area": "東京駅・グランスタ東京",
+  "address": "東京都千代田区丸の内1丁目",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-11-24",
+   "end": "2026-12-13"
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.gamespark.jp/release/prtimes/20261118/329159.html",
+   "https://www.walkerplus.com/article/1460361/amp/"
+  ],
+  "summary": "JR東京駅1階改札内「グランスタ東京 POP UP GRANSTA GREEN」にて、ちいかわ×東京ばな奈のポップアップストアを開催。限定エコバッグセットやクッキーサンドを販売。",
+  "collected_at": "2026-12-11",
+  "id": ""
  }
 ]

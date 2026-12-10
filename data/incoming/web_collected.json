@@ -8122,5 +8122,99 @@
   "summary": "東武百貨店池袋本店8階催事場で開催。芋・栗・あんこの専門店など44店舗が集まり、焼き芋・ほし芋の食べ比べや東武限定スイーツも登場。",
   "collected_at": "2026-12-10",
   "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "スイーツ",
+   "コラボカフェ"
+  ],
+  "name": "Café Swarovski(カフェ スワロフスキー)",
+  "area": "銀座",
+  "address": "東京都中央区銀座8-9-15 ジュエルボックス銀座2階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-28",
+   "end": "2026-12-25"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://matcha-jp.com/jp/27854"
+  ],
+  "summary": "Swarovski銀座2階に期間限定「Café Swarovski」がオープン。PAYSAGEのシェフパティシエ監修スイーツセットやモクテルを提供。予約優先90分制。",
+  "collected_at": "2026-12-11",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "スイーツ",
+   "コラボカフェ"
+  ],
+  "name": "ディオール スウィート アトリエ オブ ドリームズ",
+  "area": "表参道",
+  "address": "東京都渋谷区神宮前4丁目12-10 表参道ヒルズ本館B3 スペースオー",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-11",
+   "end": "2026-12-27"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://precious.jp/articles/-/64341",
+   "https://www.fashionsnap.com/article/2026-11-24/dior-holiday-popup/"
+  ],
+  "summary": "表参道ヒルズでディオールのホリデーポップアップ「スウィート アトリエ オブ ドリームズ」を開催。テイクアウト専用カフェで限定メニューを提供し、コスメ・フレグランスも販売。",
+  "collected_at": "2026-12-11",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "第4回 芋・栗・あんこフェス(東武百貨店池袋本店)",
+  "area": "池袋",
+  "address": "東京都豊島区西池袋1-1-25 東武百貨店池袋本店8階催事場",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-09",
+   "end": "2026-12-15"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://news.livedoor.com/article/detail/30301450/"
+  ],
+  "summary": "東武百貨店池袋本店8階催事場で芋・栗・あんこ専門店44店舗が集結。焼き芋とほしいもの食べ比べやイートインも用意。",
+  "collected_at": "2026-12-11",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "葬送のフリーレンCafe ~Winter Journey~(BOX cafe&space ルミネエスト新宿1号店)",
+  "area": "新宿",
+  "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿8階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-17",
+   "end": "2027-02-07"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://dengekionline.com/article/202611/95412",
+   "https://animeanime.jp/article/2026/11/29/105183.html"
+  ],
+  "summary": "『葬送のフリーレン』冬の世界観をテーマにしたコラボカフェ。人気の“ミミックサンド”などのコラボメニューを提供。大阪は2027年1月17日で終了、新宿は2月7日まで。",
+  "collected_at": "2026-12-11",
+  "id": ""
  }
 ]
