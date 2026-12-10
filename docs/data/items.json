@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09",
+ "updated_at": "2026-12-10",
  "items": [
   {
    "type": "new_cafe",
@@ -897,7 +897,7 @@
    "collected_at": "2026-08-22",
    "id": "34a5a191981c",
    "is_new": false,
-   "freshness": 180,
+   "freshness": 365,
    "hours": {
     "text": "11:00–19:00（ランチ11:00–14:00、14:00以降カフェ・アラカルト。L.O.フード18:00／ドリンク18:30）",
     "closed": "不定休",
@@ -2347,10 +2347,10 @@
    "is_new": false,
    "freshness": 365,
    "hours": {
-    "text": null,
+    "text": "9:00–20:00（L.O.18:30）",
     "closed": null,
-    "checked_at": "2026-11-10",
-    "source": null
+    "checked_at": "2026-12-10",
+    "source": "https://www.digs-shinjuku.com/"
    }
   },
   {
@@ -2508,8 +2508,8 @@
    "summary": "東京湾を望むカフェ&バー。自家焙煎コーヒーやサンドイッチ、彩り豊かなワンプレートランチを提供。お台場海浜公園・自由の女神像・レインボーブリッジを望む大きな窓が特徴。",
    "collected_at": "2026-09-02",
    "id": "65cd200d00c3",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "11:00–20:00",
     "closed": null,
@@ -3868,10 +3868,11 @@
    },
    "confidence": "official",
    "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000050.000049799.html"
+    "https://prtimes.jp/main/html/rd/p/000000050.000049799.html",
+    "https://report.iko-yo.net/articles/34504"
    ],
    "summary": "保護犬・保護猫とふれあえるカフェ「ANELLA CAFE」新宿店が移転。犬と猫のスペースを完全に分離し、未就学児は入場無料。",
-   "collected_at": "2026-10-10",
+   "collected_at": "2026-12-10",
    "id": "632032fa254e",
    "is_new": true,
    "freshness": 90,
@@ -4123,7 +4124,7 @@
     "https://www.wwdjapan.com/articles/2532364"
    ],
    "summary": "スワロフスキー銀座2階に期間限定カフェ「Café Swarovski」がオープン。パティシエ江藤英樹氏監修のスイーツやNespressoコーヒー、モクテルなどを提供。予約優先・90分制。",
-   "collected_at": "2026-12-09",
+   "collected_at": "2026-12-10",
    "id": "4baf8b4df55a",
    "is_new": false,
    "freshness": null,
@@ -4376,7 +4377,7 @@
     "https://bestcalendar.jp/press/160939"
    ],
    "summary": "ミッフィーをテーマにした期間限定コラボカフェ。冬向けの温かいメニューが中心で、グラタンパイやスープを提供。事前予約制(1名660円、先着順)。",
-   "collected_at": "2026-12-06",
+   "collected_at": "2026-12-10",
    "id": "1713d5515ea5",
    "is_new": false,
    "freshness": null,
@@ -5377,7 +5378,7 @@
     "https://san-tatsu.jp/pressrelease/485859/"
    ],
    "summary": "TVアニメ『葬送のフリーレン』のテーマカフェ「Winter Journey」が東京・大阪で開催。東京会場はBOX cafe&space ルミネエスト新宿1号店。フリーレン・ヒンメル・フェルン・シュタルクをイメージしたスープや魔導書サンド、再販売のミミックサンドなどを提供。",
-   "collected_at": "2026-12-09",
+   "collected_at": "2026-12-10",
    "id": "a914aeefc7cc",
    "is_new": false,
    "freshness": null,
@@ -5566,7 +5567,7 @@
     "https://gourmet.watch.impress.co.jp/docs/news/2160414.html"
    ],
    "summary": "東京駅直結の大丸東京店地下1階に「ちいかわベーカリー mini」が初出店。ちいかわ・ハチワレ・うさぎの顔パン3種セットやオリジナルグッズを展開する。",
-   "collected_at": "2026-12-08",
+   "collected_at": "2026-12-10",
    "id": "d6ed05bf1968",
    "is_new": true,
    "freshness": 30,
@@ -5780,7 +5781,8 @@
    "confidence": "media",
    "sources": [
     "https://game.watch.impress.co.jp/docs/news/2160556.html",
-    "https://animeanime.jp/article/2026/11/30/105224.html"
+    "https://animeanime.jp/article/2026/11/30/105224.html",
+    "https://report.iko-yo.net/articles/36059"
    ],
    "summary": "劇場版公開記念のコラボカフェが東京・愛知・大阪・福岡で順次開催。東京会場は池袋。「選べる包子とスープのプレート」など猫猫たちの旅路をイメージしたメニューを提供。",
    "collected_at": "2026-12-01",
@@ -6002,7 +6004,12 @@
    "id": "7c2ddf919d1f",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": "12/1 12:00–21:00／12/2–12/20 10:00–21:00／12/21(最終日) 10:00–17:00",
+    "closed": null,
+    "checked_at": "2026-12-10",
+    "source": "https://animeanime.jp/release/prtimes/20261126/329640.html"
+   }
   },
   {
    "type": "new_cafe",
@@ -6028,7 +6035,12 @@
    "id": "d4d1615a0221",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": "ベーカリーカフェ 平日9:00–20:00／土日祝8:00–20:00・レストラン 平日11:00–23:00（L.O.22:00）／土8:00–23:00（L.O.22:00）／日祝8:00–22:00（L.O.21:00）",
+    "closed": null,
+    "checked_at": "2026-12-10",
+    "source": "https://prtimes.jp/main/html/rd/p/000000291.000044858.html"
+   }
   },
   {
    "type": "event",
@@ -6055,7 +6067,43 @@
    "id": "4ad7c5a2d3bf",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": "10:00–19:30",
+    "closed": "施設に準ずる",
+    "checked_at": "2026-12-10",
+    "source": "https://prtimes.jp/main/html/rd/p/000000025.000149457.html"
+   }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "カフェ"
+   ],
+   "name": "ゴンチャ 秋葉原UDX店",
+   "area": "秋葉原",
+   "address": "東京都千代田区外神田4-14-1 秋葉原UDX1階",
+   "lat": 35.699703,
+   "lng": 139.772049,
+   "period": {
+    "start": "2026-11-19",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://bestcalendar.jp/press/165610",
+    "https://www.oricon.co.jp/pressrelease/3082549/"
+   ],
+   "summary": "台湾発ティーカフェ「ゴンチャ」が秋葉原UDX1階の旧タリーズコーヒー跡地にオープン。32席、営業時間10:00-22:00。",
+   "collected_at": "2026-12-10",
+   "id": "9321f4055aca",
+   "is_new": true,
+   "freshness": 30,
+   "hours": {
+    "text": "10:00–22:00",
+    "closed": null,
+    "checked_at": "2026-11-19",
+    "source": "https://www.oricon.co.jp/pressrelease/3082549/"
+   }
   },
   {
    "type": "new_cafe",
@@ -6721,36 +6769,6 @@
    }
   },
   {
-   "type": "new_cafe",
-   "genre": [
-    "カフェ"
-   ],
-   "name": "ゴンチャ 秋葉原UDX店",
-   "area": "秋葉原",
-   "address": "東京都千代田区外神田4-14-1 秋葉原UDX1階",
-   "lat": 35.699703,
-   "lng": 139.772049,
-   "period": {
-    "start": "2026-11-19",
-    "end": null
-   },
-   "confidence": "official",
-   "sources": [
-    "https://www.oricon.co.jp/pressrelease/3082549/"
-   ],
-   "summary": "台湾発ティーカフェ「ゴンチャ」が秋葉原UDX1階に2026年11月19日オープン。32席、営業時間10:00-22:00。",
-   "collected_at": "2026-11-18",
-   "id": "9321f4055aca",
-   "is_new": true,
-   "freshness": 30,
-   "hours": {
-    "text": "10:00–22:00",
-    "closed": null,
-    "checked_at": "2026-11-19",
-    "source": "https://www.oricon.co.jp/pressrelease/3082549/"
-   }
-  },
-  {
    "type": "event",
    "genre": [
     "スイーツ"
@@ -6862,7 +6880,7 @@
     "https://bestcalendar.jp/press/166150"
    ],
    "summary": "新宿駅直結の明治安田新宿ビルB1Fに「THE CITY BAKERY 新宿」が2026年11月28日グランドオープン。レストラン業態「THE CITY BAKERY BISTRO RUBIN 新宿」を併設。営業時間7:00〜22:00。",
-   "collected_at": "2026-12-06",
+   "collected_at": "2026-12-10",
    "id": "a8b984dfd8bc",
    "is_new": true,
    "freshness": 30,
@@ -6959,7 +6977,12 @@
    "id": "8405be1e520c",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": "11:00–19:00",
+    "closed": null,
+    "checked_at": "2026-12-10",
+    "source": "https://bestcalendar.jp/press/165088"
+   }
   }
  ]
 }
