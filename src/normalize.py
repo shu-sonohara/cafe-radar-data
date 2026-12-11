@@ -32,6 +32,12 @@ _WS = re.compile(r"[\s　・]+")
 _DASHES = re.compile(r"[‐−–—]")
 
 
+def has_block_number(address: str) -> bool:
+    """住所に番地（「5-4-7」「1丁目9-1」）まで書かれているか。丁目止まりの住所は
+    同じキーに多くの店が入るので、店名のゆるい照合には使わない。"""
+    return key_address(address) != normalize_address(address)
+
+
 def key_address(address: str) -> str:
     """重複判定用の住所: 番地（例「赤坂5-4-7」）までで切り、建物名・階の表記ゆれを無視する。
     normalize_address はハイフンも落とすため、ここではハイフンを残した形で番地を切り出す。

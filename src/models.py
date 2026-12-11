@@ -5,6 +5,15 @@ import re
 TYPES = {"new_cafe", "popup", "event"}
 CONFIDENCES = {"official", "media", "unverified"}
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+# 対象エリア（2026-12-11 拡大）: 東京都全域 ＋ 神奈川県横浜市・川崎市全域。
+# 住所は都県名から書く前提で、先頭一致で判定する。
+AREA_PREFIXES = ("東京都", "神奈川県横浜市", "神奈川県川崎市")
+
+
+def in_area(address: str) -> bool:
+    return isinstance(address, str) and address.strip().startswith(AREA_PREFIXES)
+
+
 REQUIRED = ["id", "type", "genre", "name", "area", "address",
             "lat", "lng", "period", "confidence", "sources",
             "summary", "collected_at"]
