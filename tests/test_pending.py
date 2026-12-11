@@ -44,7 +44,7 @@ def test_todo_resurfaces_due_pending_even_if_reviewed(tmp_path, monkeypatch):
     assert "日付未確定" in todo[0]["summary"]
 
 
-def test_mark_reviewed_drops_due_pending_but_keeps_reheld(tmp_path, monkeypatch):
+def test_mark_reviewed_closes_due_pending_but_keeps_reheld(tmp_path, monkeypatch):
     _setup(tmp_path, monkeypatch, raw=[], reviewed={},
            pending=[{"url": "https://a", "title": "A", "note": "", "first_seen": "2026-10-21", "hold_until": "2026-10-28"},
                     {"url": "https://b", "title": "B", "note": "", "first_seen": "2026-10-21", "hold_until": "2026-10-28"}],
@@ -53,9 +53,12 @@ def test_mark_reviewed_drops_due_pending_but_keeps_reheld(tmp_path, monkeypatch)
     cmd_hold(today="2026-10-28", url="https://b", title="B", note="まだ未確定", days=7)  # Bは再保留
     cmd_mark_reviewed(today="2026-10-28")
     p = _read(tmp_path, "pending")
-    assert [e["url"] for e in p] == ["https://b"]
-    assert p[0]["hold_until"] == "2026-11-04"
-    assert p[0]["first_seen"] == "2026-10-21"      # 初出日は引き継ぐ
+    # 2026-12 改修: 期日が来た保留は削除せず閉じる（後から同じ店が保留されたとき初出日を引き継ぐため）
+    by_url = {e["url"]: e for e in p}
+    assert by_url["https://a"]["closed_at"] == "2026-10-28"
+    assert "closed_at" not in by_url["https://b"]
+    assert by_url["https://b"]["hold_until"] == "2026-11-04"
+    assert by_url["https://b"]["first_seen"] == "2026-10-21"      # 初出日は引き継ぐ
     assert "https://a" in _read(tmp_path, "reviewed")
 
 
