@@ -2,10 +2,12 @@
 import math
 from difflib import SequenceMatcher
 
-from src.normalize import CONF_RANK, normalize_name
+from src.normalize import CONF_RANK, key_name, normalize_name
 
 DIST_THRESHOLD_M = 50
 SIM_THRESHOLD = 0.6
+NEAR_DIST_M = 150        # 住所表記の違いで座標が揺れた同一会場を拾う距離
+MIN_CONTAIN_LEN = 5      # 包含・完全一致で同一とみなす店名の最小文字数（短い名前の誤統合防止）
 
 
 def haversine_m(lat1, lng1, lat2, lng2) -> float:
@@ -31,14 +33,29 @@ def _same_period_event(a: dict, b: dict) -> bool:
     return pa["start"] is not None and pa["end"] is not None and pa == pb
 
 
+def name_contains(a: str, b: str) -> bool:
+    """正規化した店名の一方が他方を丸ごと含むか（「JM COFFEE」と
+    「JM Coffee Ginza Lounge」）。類似度は長さの差で 0.6 に届かないため別に見る。"""
+    short, long_ = sorted((normalize_name(a), normalize_name(b)), key=len)
+    return len(short) >= MIN_CONTAIN_LEN and short in long_
+
+
 def _same(a: dict, b: dict) -> bool:
     if None in (a["lat"], a["lng"], b["lat"], b["lng"]):
         return False
-    if haversine_m(a["lat"], a["lng"], b["lat"], b["lng"]) > DIST_THRESHOLD_M:
-        return False
-    if _same_period_event(a, b):
-        return True
-    return name_similarity(a["name"], b["name"]) > SIM_THRESHOLD
+    dist = haversine_m(a["lat"], a["lng"], b["lat"], b["lng"])
+    same_type = a["type"] == b["type"]
+    if dist <= DIST_THRESHOLD_M:
+        if _same_period_event(a, b):
+            return True
+        if same_type and name_contains(a["name"], b["name"]):
+            return True
+        return name_similarity(a["name"], b["name"]) > SIM_THRESHOLD
+    if dist <= NEAR_DIST_M and same_type:
+        # 括弧書き（「（東京会場）」等）だけが違う同名は、座標が少しずれていても同一
+        ka, kb = key_name(a["name"]), key_name(b["name"])
+        return len(ka) >= MIN_CONTAIN_LEN and ka == kb
+    return False
 
 
 def dedupe_by_location(items: list[dict]) -> list[dict]:

@@ -16,13 +16,18 @@ from datetime import date, datetime, timedelta
 from difflib import SequenceMatcher
 from pathlib import Path
 
-from src.normalize import normalize_name
+from src.merge import name_contains
+from src.normalize import key_name, normalize_name
 
 RAW_PATH = "data/raw_candidates.json"
 TODO_PATH = "data/candidates_todo.json"
 REVIEWED_PATH = "data/reviewed_urls.json"
 PENDING_PATH = "data/pending.json"
+INCOMING_DIR = "data/incoming"
 PENDING_MAX_DAYS = 60      # これを過ぎても日付が確定しない保留は諦める
+PENDING_MAX_ATTEMPTS = 4   # 保留はこの回数まで。超えたら打ち切る（進展のない候補を持ち回らない）
+KNOWN_MIN_LEN = 5          # 既収録ヒントに使う店名の最小文字数（短い店名の誤ヒット防止）
+KNOWN_MAX = 3
 MAX_AGE_DAYS = 60          # これより古い記事は「新規オープン」の候補にしない
 REVIEWED_KEEP_DAYS = 45    # 処理済み記録の保持期間（raw側の保持3日より十分長ければよい）
 DUP_TITLE_SIM = 0.8
@@ -59,8 +64,25 @@ def drop_stale(candidates: list, today: str, max_age_days: int = MAX_AGE_DAYS) -
     return out
 
 
+def known_hints(title: str, known_items: list) -> list:
+    """候補タイトルに、既収録アイテムの店名（括弧を除いて KNOWN_MIN_LEN 文字以上）が
+    含まれていれば、その name・address・period を返す。候補URLはほぼ Googleニュースの
+    中間URLで既収録の sources と照合できないため、店名で見分ける。"""
+    key = normalize_name(strip_outlet(title))
+    hits, seen = [], set()
+    for item in known_items:
+        k = key_name(item["name"])
+        if len(k) < KNOWN_MIN_LEN or k in seen or k not in key:
+            continue
+        seen.add(k)
+        hits.append({"name": item["name"], "address": item["address"], "period": item["period"]})
+        if len(hits) >= KNOWN_MAX:
+            break
+    return hits
+
+
 def select_todo(candidates: list, reviewed_urls: set, today: str,
-                max_age_days: int = MAX_AGE_DAYS) -> list:
+                max_age_days: int = MAX_AGE_DAYS, known_items: list = None) -> list:
     cutoff = (date.fromisoformat(today) - timedelta(days=max_age_days)).isoformat()
     fresh = []
     for c in candidates:
@@ -84,6 +106,7 @@ def select_todo(candidates: list, reviewed_urls: set, today: str,
             kept.append({**c, "_key": key, "also_urls": []})
     for k in kept:
         del k["_key"]
+        k["known"] = known_hints(k["title"], known_items or [])
     return kept
 
 
@@ -99,26 +122,37 @@ def _write(path: str, data) -> None:
 
 def _due_pending(today: str) -> tuple[list, list]:
     """保留のうち再確認期日が来たもの（due）と、残す保留（keep）に分ける。
-    初出から PENDING_MAX_DAYS を過ぎたものは諦めて捨てる。"""
+    初出から PENDING_MAX_DAYS を過ぎたものは諦めて捨てる。
+    閉じた保留（closed_at あり）は todo に出さないが、同じ店が再び保留されたときに
+    初出日と回数を引き継げるよう、掃除の期日までは keep に残す。"""
     give_up = (date.fromisoformat(today) - timedelta(days=PENDING_MAX_DAYS)).isoformat()
     due, keep = [], []
     for e in _load(PENDING_PATH, []):
         if e["first_seen"] < give_up:
             continue
-        (due if e["hold_until"] <= today else keep).append(e)
+        is_due = e["hold_until"] <= today and not e.get("closed_at")
+        (due if is_due else keep).append(e)
     return due, keep
+
+
+def _load_known_items() -> list:
+    items: list = []
+    for p in sorted(Path(INCOMING_DIR).glob("*.json")):
+        items.extend(json.loads(p.read_text(encoding="utf-8")))
+    return items
 
 
 def cmd_todo(today: str) -> int:
     raw = _load(RAW_PATH, [])
     reviewed = _load(REVIEWED_PATH, {})
-    todo = select_todo(raw, set(reviewed), today)
+    todo = select_todo(raw, set(reviewed), today, known_items=_load_known_items())
     due, keep = _due_pending(today)
     # 保留の再確認分は処理済みかどうかに関係なく先頭に出す
     resurfaced = [{
         "source": "pending:再確認", "title": e["title"], "url": e["url"], "also_urls": [],
         "published": "", "published_date": e["first_seen"], "seen_at": e["first_seen"],
-        "summary": f"【保留の再確認】{e['note']}（初出 {e['first_seen']}）",
+        "summary": f"【保留の再確認・{e.get('attempts', 1)}回目】{e['note']}（初出 {e['first_seen']}）",
+        "known": [],
     } for e in due]
     _write(PENDING_PATH, due + keep)
     _write(TODO_PATH, resurfaced + todo)
@@ -127,20 +161,44 @@ def cmd_todo(today: str) -> int:
     return len(todo) + len(due)
 
 
-def cmd_hold(today: str, url: str, title: str, note: str, days: int = 7) -> None:
+def _same_pending(e: dict, url: str, title: str) -> bool:
+    """同じ候補の保留か。URL一致のほか、別の記事URLで保留し直された同じ店も拾う。"""
+    if e["url"] == url:
+        return True
+    a, b = normalize_name(e["title"]), normalize_name(title)
+    return SequenceMatcher(None, a, b).ratio() >= DUP_TITLE_SIM or name_contains(e["title"], title)
+
+
+def cmd_hold(today: str, url: str, title: str, note: str, days: int = 7) -> bool:
     """日付未確定などで今日は採用できない有望候補を保留し、days 日後に再確認させる。
-    既に保留中なら hold_until だけ延ばす（first_seen は引き継ぐ）。"""
+
+    同じ候補（URL一致・タイトル類似）が保留済み・閉じ済みなら、それを引き継ぐ:
+    first_seen は古いほうを保ち、attempts（保留回数）を1増やす。同じ店の重複エントリは1つに束ねる。
+    attempts が PENDING_MAX_ATTEMPTS に達していたら再保留せず打ち切る（False を返す）。"""
     pending = _load(PENDING_PATH, [])
     hold_until = (date.fromisoformat(today) + timedelta(days=days)).isoformat()
-    for e in pending:
-        if e["url"] == url:
-            e.update(title=title, note=note, hold_until=hold_until)
-            break
-    else:
-        pending.append({"url": url, "title": title, "note": note,
-                        "first_seen": today, "hold_until": hold_until})
+    same = [e for e in pending if _same_pending(e, url, title)]
+    if not same:
+        pending.append({"url": url, "title": title, "note": note, "first_seen": today,
+                        "hold_until": hold_until, "attempts": 1})
+        _write(PENDING_PATH, pending)
+        print(f"保留: {title} → {hold_until} に再確認")
+        return True
+    entry = same[0]
+    entry["first_seen"] = min(e["first_seen"] for e in same)
+    attempts = max(e.get("attempts", 1) for e in same)
+    pending = [e for e in pending if e is entry or e not in same]
+    if attempts >= PENDING_MAX_ATTEMPTS:
+        entry.update(attempts=attempts, closed_at=today)
+        _write(PENDING_PATH, pending)
+        print(f"打ち切り: {title}（初出 {entry['first_seen']}・{attempts}回）"
+              " — 再保留しません。進展があれば通常の候補として再登場します")
+        return False
+    entry.update(title=title, note=note, hold_until=hold_until, attempts=attempts + 1)
+    entry.pop("closed_at", None)
     _write(PENDING_PATH, pending)
-    print(f"保留: {title} → {hold_until} に再確認")
+    print(f"保留: {title} → {hold_until} に再確認（{attempts + 1}回目・初出 {entry['first_seen']}）")
+    return True
 
 
 def cmd_mark_reviewed(today: str) -> int:
@@ -152,8 +210,14 @@ def cmd_mark_reviewed(today: str) -> int:
         for u in c.get("also_urls", []):
             reviewed[u] = today
     _write(REVIEWED_PATH, reviewed)
-    # 今日再確認した保留は、再保留（hold で hold_until が未来に更新済み）でなければ閉じる
-    _write(PENDING_PATH, [e for e in _load(PENDING_PATH, []) if e["hold_until"] > today])
+    # 今日再確認した保留は、再保留（hold で hold_until が未来に更新済み）でなければ閉じる。
+    # 削除はしない: 後から同じ店が保留されたときに初出日と回数を引き継ぐため
+    # （60日の掃除は todo 生成時の _due_pending が行う）
+    pending = _load(PENDING_PATH, [])
+    for e in pending:
+        if e["hold_until"] <= today and not e.get("closed_at"):
+            e["closed_at"] = today
+    _write(PENDING_PATH, pending)
     _write(TODO_PATH, [])
     print(f"処理済みURL {len(reviewed)} 件を記録")
     return len(reviewed)

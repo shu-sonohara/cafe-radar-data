@@ -103,3 +103,40 @@ def test_cli_todo_and_append(tmp_path, monkeypatch):
     saved = json.loads((tmp_path / "details.json").read_text(encoding="utf-8"))
     assert saved["a"]["hours"] == "10:00–19:00"
     assert details.cmd_todo(TODAY, limit=5) == 1   # a は確認済みなので b だけ
+
+
+# --- 2026-12 改修 B-5: 再挑戦間隔を種別と開店日で変える ---
+
+def test_unknown_hours_popup_retries_after_7_days_new_cafe_after_30():
+    unknown = {"hours": None, "checked_at": "2026-10-20"}          # 11日前
+    popup = item("p", type_="popup", start="2026-10-01", end="2026-11-30")
+    event = item("e", type_="event", start="2026-10-01", end="2026-11-30")
+    cafe = item("c", start="2026-10-01")
+    assert needs_check(unknown, TODAY, popup) and needs_check(unknown, TODAY, event)
+    assert not needs_check(unknown, TODAY, cafe)
+    assert not needs_check({"hours": None, "checked_at": "2026-10-25"}, TODAY, popup)   # 6日前
+    assert needs_check({"hours": None, "checked_at": "2026-10-01"}, TODAY, cafe)        # 30日前
+
+
+def test_unknown_before_opening_is_rechecked_from_the_day_after_start():
+    checked_before_open = {"hours": None, "checked_at": "2026-10-25"}
+    opens_yesterday = item("a", start="2026-10-30")
+    opens_today = item("b", start="2026-10-31")
+    opened_before_check = item("c", start="2026-10-20")
+    assert needs_check(checked_before_open, TODAY, opens_yesterday)        # 開始日の翌日
+    assert not needs_check(checked_before_open, TODAY, opens_today)        # 当日はまだ
+    assert not needs_check(checked_before_open, TODAY, opened_before_check)  # 開店後に調べて不明 → 通常の30日
+    # 開店後に一度調べ直したら、通常の間隔に戻る
+    assert not needs_check({"hours": None, "checked_at": "2026-10-31"}, "2026-11-05", opens_yesterday)
+
+
+def test_known_hours_recheck_interval_unchanged_for_popups():
+    popup = item("p", type_="popup", start="2026-10-01", end="2027-03-31")
+    assert not needs_check({"hours": "10:00–20:00", "checked_at": "2026-10-01"}, TODAY, popup)
+
+
+def test_select_todo_previous_includes_note():
+    d = {"p": {"hours": None, "closed": None, "source": None,
+               "note": "公式はJS描画で取得不可", "checked_at": "2026-10-20"}}
+    todo = select_todo([item("p", type_="popup", end="2026-11-30")], d, TODAY, limit=5)
+    assert todo[0]["previous"]["note"] == "公式はJS描画で取得不可"
