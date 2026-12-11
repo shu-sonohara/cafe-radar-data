@@ -20,7 +20,8 @@ TODO_PATH = "data/details_todo.json"
 ITEMS_PATH = "docs/data/items.json"
 DEFAULT_LIMIT = 15      # 1日に調べる上限（ルーチンの所要時間に直結する）
 RECHECK_DAYS = 90       # 確認済みでもこれを過ぎたら再確認（営業時間は変わる）
-RETRY_DAYS = 30         # 見つからなかった店の再挑戦
+RETRY_DAYS = 30         # 見つからなかった店（new_cafe）の再挑戦
+RETRY_DAYS_EVENT = 7    # popup / event は期間が短い（中央値29日）ので早めに再挑戦する
 
 
 def _load(path, default):
@@ -38,11 +39,22 @@ def _days(a: str, b: str) -> int:
     return (date.fromisoformat(b) - date.fromisoformat(a)).days
 
 
-def needs_check(detail: dict | None, today: str) -> bool:
+def needs_check(detail: dict | None, today: str, item: dict | None = None) -> bool:
+    """item を渡すと、不明（hours が null）のときの再挑戦を種別と開店日で調整する:
+    - popup / event は RETRY_DAYS_EVENT 日後（new_cafe は RETRY_DAYS 日後）
+    - 開店・開始の前に調べて不明だった店は、開始日の翌日から再確認する"""
     if not detail:
         return True
     age = _days(detail["checked_at"], today)
-    return age >= (RETRY_DAYS if detail.get("hours") is None else RECHECK_DAYS)
+    if detail.get("hours") is not None:
+        return age >= RECHECK_DAYS
+    if item is not None:
+        start = item["period"].get("start")
+        if start and detail["checked_at"] <= start < today:
+            return True
+        if item["type"] in ("popup", "event"):
+            return age >= RETRY_DAYS_EVENT
+    return age >= RETRY_DAYS
 
 
 def priority(item: dict, today: str) -> int:
@@ -73,7 +85,7 @@ def _neg_date(s: str) -> str:
 
 
 def select_todo(items: list[dict], details: dict, today: str, limit: int) -> list[dict]:
-    todo = [i for i in items if needs_check(details.get(i["id"]), today)]
+    todo = [i for i in items if needs_check(details.get(i["id"]), today, i)]
     todo.sort(key=lambda i: _order_key(i, today))
     out = []
     for i in todo[:limit]:
@@ -83,6 +95,7 @@ def select_todo(items: list[dict], details: dict, today: str, limit: int) -> lis
             "address": i["address"], "period": i["period"],
             "sources": i["sources"][:3], "summary": i["summary"][:120],
             "previous": ({"hours": prev.get("hours"), "closed": prev.get("closed"),
+                          "note": prev.get("note", ""),
                           "checked_at": prev["checked_at"]} if prev else None),
         })
     return out
@@ -140,8 +153,8 @@ def cmd_todo(today: str, limit: int) -> int:
     details = _load(DETAILS_PATH, {})
     todo = select_todo(items, details, today, limit)
     _write(TODO_PATH, todo)
-    remaining = sum(1 for i in items if needs_check(details.get(i["id"]), today))
-    print(f"営業時間 未確認 {remaining} 件 → 今日調べる {len(todo)} 件（上限 {limit}）")
+    remaining = sum(1 for i in items if needs_check(details.get(i["id"]), today, i))
+    print(f"営業時間 未確認・再確認待ち {remaining} 件 → 今日調べる {len(todo)} 件（上限 {limit}）")
     return len(todo)
 
 
