@@ -16,6 +16,10 @@ DUP_DIST_M = 5000      # 同名の店が5km以内に2つあれば重複を疑う
 DUP_SIM = 0.85
 
 
+# 対象エリア（2026-12-11 拡大）: 東京都全域 ＋ 横浜市・川崎市全域
+AREA_PREFIXES = ("東京都", "神奈川県横浜市", "神奈川県川崎市")
+
+
 def _issue(item, kind, detail):
     return {"kind": kind, "name": item["name"], "detail": detail}
 
@@ -23,8 +27,8 @@ def _issue(item, kind, detail):
 def find_issues(items: list, today: str) -> list:
     issues = []
     for item in items:
-        if not item["address"].startswith("東京都"):
-            issues.append(_issue(item, "都外", item["address"]))
+        if not item["address"].startswith(AREA_PREFIXES):
+            issues.append(_issue(item, "エリア外", item["address"]))
         if item.get("lat") is None or item.get("lng") is None:
             issues.append(_issue(item, "位置なし", item["address"]))
 

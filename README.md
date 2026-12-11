@@ -1,6 +1,6 @@
 # cafe-radar-data
 
-東京都内の新規オープンカフェ・ポップアップ・催事情報を毎日収集し、
+東京都・横浜市・川崎市の新規オープンカフェ・ポップアップ・催事情報を毎日収集し、
 静的JSONとして配信する収集パイプライン。
 
 配信URL: `https://<owner>.github.io/cafe-radar-data/data/items.json`

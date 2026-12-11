@@ -13,9 +13,16 @@ def _item(**kw):
     return base
 
 
-def test_flags_non_tokyo_address():
-    issues = find_issues([_item(address="神奈川県横浜市1-1")], today="2026-08-21")
-    assert any(i["kind"] == "都外" for i in issues)
+def test_flags_address_outside_area():
+    for addr in ("神奈川県鎌倉市1-1", "千葉県浦安市1-1", "横浜市西区1-1"):
+        issues = find_issues([_item(address=addr)], today="2026-08-21")
+        assert any(i["kind"] == "エリア外" for i in issues), addr
+
+
+def test_accepts_yokohama_and_kawasaki():
+    for addr in ("神奈川県横浜市西区みなとみらい1-1", "神奈川県川崎市中原区小杉町1-1"):
+        issues = find_issues([_item(address=addr)], today="2026-08-21")
+        assert not any(i["kind"] == "エリア外" for i in issues), addr
 
 
 def test_flags_missing_coordinates():
