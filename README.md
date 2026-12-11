@@ -10,16 +10,18 @@
 ```
 ① RSS取得（2時間おき / GitHub Actions）
    PR TIMES + GoogleニュースRSS → キーワード抽出 → 60日超の古い記事を除外
-   → data/raw_candidates.json に蓄積 → 処理済み・同話題を除いた
-   data/candidates_todo.json を生成（src/candidates.py）
+   → data/raw_candidates.json に蓄積
 ② LLM収集・構造化（毎朝 / Claudeスケジュール実行）
+   開始時に `python -m src.candidates todo` で、処理済み・同話題を除いた
+   data/candidates_todo.json を生成（既収録の店名ヒント known 付き）。
+   Actions 側では生成もコミットもしない（2026-12: ルーチンとの push 競合を避けるため）。
    candidates_todo.json だけを見て prompts/structure.md で構造化、
    prompts/collect.md でWeb検索収集。追記は `python -m src.incoming append`
    に一本化（検証・重複除外・整形を担保）。処理済みURLは
    data/reviewed_urls.json に記録（src/candidates.py mark-reviewed）
 ③ 統合・配信（2時間おき / GitHub Actions / run_pipeline.py）
    検証 → 1次重複排除（店名+住所）→ 鮮度判定 → ジオコーディング（国土地理院API）
-   → 2次重複排除（座標50m+店名類似）→ docs/data/items.json
+   → 2次重複排除（座標50m+店名の類似・包含、150m+括弧違いの同名）→ docs/data/items.json
 ```
 
 **なぜ③がActions側なのか**: Claudeルーチンが動くクラウドサンドボックスからは
