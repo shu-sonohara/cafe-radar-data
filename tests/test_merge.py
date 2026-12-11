@@ -76,3 +76,61 @@ def test_same_spot_same_period_new_cafes_do_not_merge_by_period():
     a = _item("Cafe A", 35.6720, 139.7370)
     b = _item("抹茶スタンドB", 35.6720, 139.7370)
     assert len(dedupe_by_location([a, b])) == 2
+
+
+# --- 2026-12 改修 A-1: 配信に残っていた重複5組 ---
+
+def _typed(name, lat, lng, type_="new_cafe"):
+    it = _item(name, lat, lng)
+    it["type"] = type_
+    return it
+
+
+def test_contained_names_at_same_spot_merge():
+    pairs = [
+        ("JM Coffee Ginza Lounge", "JM COFFEE", "new_cafe"),
+        ("07-MODULE Starship Cafe", "07-MODULE", "new_cafe"),
+        ("Paul's Tea Shop A Pop up Café by Paul Smith", "Paul's Tea Shop", "popup"),
+        ("東京ばな奈カフェスタンド", "TOKYO BANANA Cafe Stand（東京ばな奈カフェスタンド）", "new_cafe"),
+    ]
+    for a, b, type_ in pairs:
+        out = dedupe_by_location([_typed(a, 35.67, 139.76, type_), _typed(b, 35.67, 139.76, type_)])
+        assert len(out) == 1, (a, b)
+        assert out[0]["name"] == a          # 先に読み込まれた側が残る
+
+
+def test_same_name_except_parenthetical_merges_within_150m():
+    a = _typed("僕のヒーローアカデミアカフェ WE ARE HERO HOLICS（東京会場）", 35.6600, 139.7000, "popup")
+    b = _typed("僕のヒーローアカデミアカフェ WE ARE HERO HOLICS", 35.66096, 139.7000, "popup")  # 約107m
+    assert 100 < haversine_m(a["lat"], a["lng"], b["lat"], b["lng"]) < 115
+    assert len(dedupe_by_location([a, b])) == 1
+
+
+def test_different_shops_in_same_building_stay_separate():
+    a = _typed("ピエール マルコリーニ 自由が丘店", 35.6075, 139.6690)
+    b = _typed("パティスリーパブロフ 自由が丘店", 35.6075, 139.6690)
+    assert len(dedupe_by_location([a, b])) == 2
+
+
+def test_same_chain_far_apart_stays_separate():
+    a = _typed("PRIME FIVE TULLY'S COFFEE 新宿サザンテラス店", 35.6870, 139.7000)
+    b = _typed("PRIME FIVE TULLY'S COFFEE 広尾店", 35.6500, 139.7220)
+    assert len(dedupe_by_location([a, b])) == 2
+
+
+def test_contained_name_with_different_type_does_not_merge_by_containment():
+    a = _typed("Paul's Tea Shop", 35.67, 139.76, "new_cafe")
+    b = _typed("Paul's Tea Shop A Pop up Café by Paul Smith", 35.67, 139.76, "popup")
+    assert len(dedupe_by_location([a, b])) == 2
+
+
+def test_short_contained_name_does_not_merge():
+    a = _typed("CU", 35.67, 139.76)
+    b = _typed("CUP & CAKE STAND", 35.67, 139.76)
+    assert len(dedupe_by_location([a, b])) == 2
+
+
+def test_same_name_beyond_150m_stays_separate():
+    a = _typed("知るカフェ（本郷）", 35.6600, 139.7000)
+    b = _typed("知るカフェ", 35.6620, 139.7000)  # 約220m。5文字未満でもあり統合しない
+    assert len(dedupe_by_location([a, b])) == 2
