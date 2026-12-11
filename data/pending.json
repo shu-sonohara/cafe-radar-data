@@ -1,5 +1,21 @@
 [
  {
+  "url": "https://news.livedoor.com/article/detail/8041167/",
+  "title": "アラモアナカフェ（墨田区・ハワイアンパンケーキ）",
+  "note": "再確認(2回目)。livedoorの元記事は本文削除済みで開店日・番地は確認不可。ハワイアンパンケーキ専門店で夜も集客を狙う旨の概要のみ確認でき、飲食要素自体は裏付けあり。吾妻橋3-6-15のRetty掲載店が同一か新規開店かは依然不明。",
+  "first_seen": "2026-11-21",
+  "hold_until": "2026-12-19",
+  "attempts": 2
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yRzdCYkZMNWRfOGlMempTQmFvQm53ODIzOE94Z3pDLTJEbzBSZVNNSWpaOWY3Sk1SRkFJbnJJNUIxLWJ6RXg1QXhuNUtja0I4QjlMWA?oc=5",
+  "title": "REC COFFEE 立川 GREEN SPRINGS店",
+  "note": "再確認。住所確定済み(東京都立川市緑町3-1 GREEN SPRINGS 2F)。開業は2027年春予定のまま具体的日付は依然未発表（WebSearchでも新情報なし）。公式X/サイトでの日付確定を待つ。",
+  "first_seen": "2026-12-03",
+  "hold_until": "2026-12-26",
+  "attempts": 2
+ },
+ {
   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2T2gyVVlUNkRsU2I4bXdvQ3AzUUpHdzlaelVCWkljMXlBOE1vR1d2ZTdwUEZzWXE1Ykt6M3NNSC1hMGhfUi1iUGV2NXlVSkdlejJyV3JnZzJmdzdFV2JmQkZBZ2NMWEltWnFIVjdB?oc=5",
   "title": "ペンギンベーカリー高田馬場店",
   "note": "公式サイト・プレスリリースで確認できず（WebSearchでは阪急川西能勢口駅店など別店舗のオープン情報のみヒット）。住所は東京都新宿区高田馬場2丁目1-2 TOHMA高田馬場1F。求人サイトに『12/23 NEW OPEN』の記載もあるが未確定（2026-12-11時点でも公式発表確認できず）",
@@ -26,27 +42,6 @@
   "note": "開設予定は2026年10月（電気通信大学キャンパスC棟1階、約60席、運営エンリッション）。UEC公式サイトのニュース一覧には『電気通信大学キャンパスに「知るカフェ」がオープン』という見出しも表示されたが、日付（9月24日）は別検索では裏付けが取れず、WebFetchの読み取り誤りの可能性があるため未採用。号室・開店日ともに確定情報なし（初出 2026-11-23、再確認 2026-11-30・12-07）",
   "first_seen": "2026-11-30",
   "hold_until": "2026-12-14"
- },
- {
-  "url": "https://news.livedoor.com/article/detail/8041167/",
-  "title": "アラモアナカフェ（墨田区・ハワイアンパンケーキ）",
-  "note": "再確認(2026-12-05)も新装オープンの裏付け取れず。墨田区吾妻橋3-6-15のRetty掲載は10年以上前からの既存店の可能性が高いまま。追加情報なければ次回も確定困難、今後は確度低下として扱う。",
-  "first_seen": "2026-11-21",
-  "hold_until": "2026-12-12"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6UlhFYWttTmh2ZGFsRUtCRklDU25mOEVZSnRhVG5QNHp6QTdaakFaLXRWeUtOOEU3Vk1hbko0ZVNxOHB1M0x3ZjhTSXViYmtXUWVzNHl3U3FGd1NqSnRuN3VHRy1maE1QTEVJbHlHMA?oc=5",
-  "title": "REC COFFEE 立川 GREEN SPRINGS店 / MLESNA TEA TOKYO TACHIKAWA",
-  "note": "立飛ストラテジーラボ発表(2026-12-01)。GREEN SPRINGS(東京都立川市緑町3-1)2Fにレックコーヒー(REC COFFEE 立川 GREEN SPRINGS店)とムレスナティー(MLESNA TEA TOKYO TACHIKAWA)が2027年春オープン予定。具体的なオープン日は未確定(決定次第公式サイト・SNSで発表)。住所はGREEN SPRINGS 2Fまで判明、番地レベルは本体施設と同一。source: https://prtimes.jp/main/html/rd/p/000000200.000099018.html",
-  "first_seen": "2026-12-03",
-  "hold_until": "2027-01-02"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yRzdCYkZMNWRfOGlMempTQmFvQm53ODIzOE94Z3pDLTJEbzBSZVNNSWpaOWY3Sk1SRkFJbnJJNUIxLWJ6RXg1QXhuNUtja0I4QjlMWA?oc=5",
-  "title": "REC COFFEE 立川 GREEN SPRINGS店",
-  "note": "PR TIMESで住所確定(東京都立川市緑町3-1 GREEN SPRINGS 2F)だが開業日は『2027年春』のみで具体的日付未発表。公式サイト・SNSで日付確定を待つ。",
-  "first_seen": "2026-12-05",
-  "hold_until": "2026-12-12"
  },
  {
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS0xtRjluOHotM0ZnNndDcUZmVkROcFV4b2FYMnduY2lBR0JMZ3dKNmlMYTlDQ3o4eGJ4LVVtN2VMUThYdVJuNjU1enNlRDJOTTdvbnNnVklmY1VjQVZFNEs2czhoQ0Ztb25jdE1RTHNpWnJaRjJ4TU1sLXJFRFFIZG5XdzQweFNfb0RVZm5B?oc=5",
@@ -89,5 +84,13 @@
   "note": "2027年春予定で開業日未定（公式: https://prtimes.jp/main/html/rd/p/000000200.000099018.html）。立飛ストラテジーラボのプレスリリースでは詳細は2026年3月頃公開予定とのみ案内。店舗名REC COFFEE立川GREEN SPRINGS店／MLESNA TEA TOKYO TACHIKAWA、住所は東京都立川市緑町3-1 GREEN SPRINGS 2F（具体的開業日は依然未定、2026-12-11時点でも進展なし）",
   "first_seen": "2026-12-11",
   "hold_until": "2026-12-18"
+ },
+ {
+  "url": "https://prtimes.jp/main/html/rd/p/000000005.000195359.html",
+  "title": "Toaster! 元町店",
+  "note": "PR TIMES公式リリースで住所確定(神奈川県横浜市中区山下町88番地 パークホームズ横濱山下町1F)。オープンは「2026年12月」とのみ案内され具体的な日付は未発表。公式SNS/サイトで日付確定を待つ。",
+  "first_seen": "2026-12-12",
+  "hold_until": "2026-12-22",
+  "attempts": 1
  }
 ]

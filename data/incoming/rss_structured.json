@@ -10529,5 +10529,139 @@
   "summary": "JR東京駅1階改札内「グランスタ東京 POP UP GRANSTA GREEN」にて、ちいかわ×東京ばな奈のポップアップストアを開催。限定エコバッグセットやクッキーサンドを販売。",
   "collected_at": "2026-12-11",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ"
+  ],
+  "name": "C.STAND 渋谷神南店",
+  "area": "渋谷",
+  "address": "東京都渋谷区神南1-10-6 Barbizon98 10F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-11",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000000273.000035671.html"
+  ],
+  "summary": "シーシャカフェ＆バー「C.STAND」の渋谷神南店。カフェとバーを兼ね、ドリンクとシーシャを提供。",
+  "collected_at": "2026-12-12",
+  "id": ""
+ },
+ {
+  "type": "event",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "『星の王子さま』フランス刊行80周年記念カフェ（THE SUN & THE MOON）",
+  "area": "六本木",
+  "address": "東京都港区六本木6-10-1 六本木ヒルズ森タワー52F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-11-13",
+   "end": "2027-02-14"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.gamespark.jp/release/prtimes/20261029/324696.html"
+  ],
+  "summary": "東京シティビュー「星の王子さま」展に合わせ、併設カフェTHE SUN & THE MOONでB612のソーダやコラボスイーツなど期間限定メニューを提供。",
+  "collected_at": "2026-12-12",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ"
+  ],
+  "name": "ALCA（アルカ）",
+  "area": "宮前平",
+  "address": "神奈川県川崎市宮前区宮崎6丁目8-25 宮前平ステップス1F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-11-16",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000000001.000194727.html"
+  ],
+  "summary": "宮前平で育った同級生3人が立ち上げた食事カフェ。カンパーニュのサンドイッチやコーヒー、バスクチーズケーキなどを提供。",
+  "collected_at": "2026-12-12",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ",
+   "コーヒー"
+  ],
+  "name": "タリーズコーヒー&TEA 武蔵小杉東急スクエア店",
+  "area": "武蔵小杉",
+  "address": "神奈川県川崎市中原区小杉町3-472 武蔵小杉東急スクエア1F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-30",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://gourmet.watch.impress.co.jp/docs/news/2149721.html"
+  ],
+  "summary": "紅茶メニューを充実させた「&TEA」業態。地元ブルワリーのクラフトビールも限定提供。53席。",
+  "collected_at": "2026-12-12",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー"
+  ],
+  "name": "flour+water 綱島店",
+  "area": "綱島",
+  "address": "神奈川県横浜市港北区綱島東1-8-29（新綱島MICCA内 古民家「OMOYA」）",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-28",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://www.walkerplus.com/article/1451032/"
+  ],
+  "summary": "横浜市認定歴史的建造物の古民家を活用した新商業施設「新綱島MICCA」内のベーカリービストロ。",
+  "collected_at": "2026-12-12",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー"
+  ],
+  "name": "輪餅屋 綱島店",
+  "area": "綱島",
+  "address": "神奈川県横浜市港北区綱島東1丁目（新綱島MICCA内）",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-28",
+   "end": null
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.walkerplus.com/article/1451032/"
+  ],
+  "summary": "新綱島MICCA内の和ベーグル専門店。日本酒角打ちも併設。",
+  "collected_at": "2026-12-12",
+  "id": ""
  }
 ]

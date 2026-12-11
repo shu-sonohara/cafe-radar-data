@@ -196,10 +196,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000041.000080397.html"
  },
  "21d28a7beddc": {
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-12",
   "closed": null,
   "hours": null,
-  "note": "東武百貨店公式サイトに接続不可(503)。過去の同催事は10:00-19:00という報道あり(未確認)",
+  "note": "東武百貨店池袋本店は全体10-20時とされるが、食品・催事フロアは11-22時等情報源間で食い違い、催事自体の時間は確定できず",
   "source": null
  },
  "22984c43c640": {
@@ -231,10 +231,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000002605.000011305.html"
  },
  "29c46d58c3e0": {
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-12",
   "closed": null,
   "hours": null,
-  "note": "PR記事(dtimes.jp/fashion-press.net)に営業時間の記載なし。公式サイト・Xの確認が必要",
+  "note": "予約制(1名715円・1申込4席まで、予約受付は11/26開始)と判明したが、営業時間の記載は依然見当たらない",
   "source": null
  },
  "2aa3d112d5cf": {
@@ -259,10 +259,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000021.000147415.html"
  },
  "2d421d9295fc": {
-  "checked_at": "2026-11-12",
+  "checked_at": "2026-12-12",
   "closed": null,
   "hours": null,
-  "note": "公式に営業時間の記載を確認できず",
+  "note": "公式サイト・SNSが見当たらず、営業時間の記載を確認できず",
   "source": null
  },
  "2e355e36c6e6": {
@@ -511,11 +511,11 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000111.000134306.html"
  },
  "498efc7a63e1": {
-  "checked_at": "2026-11-14",
+  "checked_at": "2026-12-12",
   "closed": null,
-  "hours": null,
-  "note": "PR TIMESに営業時間の記載なし。公式サイト（bananafish-cafe.ltr-online.com）・公式Xで要確認",
-  "source": null
+  "hours": "11:00–22:00（施設に準ずる）",
+  "note": "ルミネエスト新宿のレストランフロア時間を採用。店舗個別の時間は公式サイト未掲載で、変更の可能性あり",
+  "source": "https://media.jreast.co.jp/articles/3134"
  },
  "4aa6df2f8fc2": {
   "checked_at": "2026-11-11",
@@ -805,11 +805,11 @@
   "source": "https://rakuspa.com/rakucafe/"
  },
  "6ab8f5bbb3b5": {
-  "checked_at": "2026-12-08",
-  "closed": null,
-  "hours": null,
-  "note": "PR記事(prtimes)・公式特設サイト(JS)いずれにも営業時間記載なし。",
-  "source": null
+  "checked_at": "2026-12-12",
+  "closed": "1月1日",
+  "hours": "10:00–21:00（施設に準ずる）",
+  "note": "SHIBUYA109渋谷店の施設営業時間を採用。店舗個別の時間は未掲載",
+  "source": "https://www.gotokyo.org/jp/spot/66/index.html"
  },
  "6b136c6a64e8": {
   "checked_at": "2026-12-08",
@@ -1001,10 +1001,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000010.000165013.html"
  },
  "8700fae918d2": {
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-12",
   "closed": null,
   "hours": null,
-  "note": "公式サイト・記事に営業時間の記載なし",
+  "note": "BOX cafe&space公式・グランドスケープ池袋いずれにも営業時間の記載なし",
   "source": null
  },
  "8728b4cd8194": {
@@ -1134,10 +1134,10 @@
   "source": "https://stories.starbucks.co.jp/press/2026/pr2026-0217/"
  },
  "97a2bbf3617f": {
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-12",
   "closed": null,
   "hours": null,
-  "note": "precious.jp記事・表参道ヒルズ公式いずれにも開催時間の明記なし。",
+  "note": "表参道ヒルズ公式・Dior公式いずれにも「Sweet Atelier of Dreams」の営業時間記載を確認できず",
   "source": null
  },
  "994758521d18": {
@@ -1253,11 +1253,11 @@
   "source": "https://bestcalendar.jp/press/166150"
  },
  "a914aeefc7cc": {
-  "checked_at": "2026-11-28",
+  "checked_at": "2026-12-12",
   "closed": null,
-  "hours": null,
-  "note": "PR TIMES記事に営業時間の記載なし。公式サイト(frierencafe2026.ltr-online.com)の確認が必要",
-  "source": null
+  "hours": "11:00–22:00（施設に準ずる）",
+  "note": "ルミネエスト新宿のレストランフロア時間を採用。店舗個別の時間は公式サイト未掲載で、変更の可能性あり",
+  "source": "https://media.jreast.co.jp/articles/3134"
  },
  "ac4d5bff9dcb": {
   "checked_at": "2026-12-04",
@@ -1372,10 +1372,10 @@
   "source": "https://www.ufu-sweets.jp/cafe/260828_moo/"
  },
  "b9e412e59479": {
-  "checked_at": "2026-11-13",
+  "checked_at": "2026-12-12",
   "closed": null,
   "hours": null,
-  "note": "提供時間の記載なし。公式サイト https://www.newotani.co.jp/group/strawberry/ で要確認",
+  "note": "現行回（2026-27年冬）の開催状況・提供時間を確認できず。検索結果は過去回の情報のみ",
   "source": null
  },
  "bab5a79edbdf": {
@@ -1827,10 +1827,10 @@
   "source": "https://bestcalendar.jp/press/163991"
  },
  "fce06f402d19": {
-  "checked_at": "2026-11-20",
+  "checked_at": "2026-12-12",
   "closed": null,
   "hours": null,
-  "note": "本日オープンのため公式サイト・新宿マルイ本館の店舗案内に営業時間の記載が見当たらず",
+  "note": "新宿マルイ公式サイトはアクセス不可(403)。トクバイ・ウォーカープラス等にも店舗個別の営業時間記載なし",
   "source": null
  },
  "fd726a5ca63b": {
