@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10",
+ "updated_at": "2026-12-11",
  "items": [
   {
    "type": "new_cafe",
@@ -246,10 +246,10 @@
    "is_new": false,
    "freshness": 180,
    "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-11",
-    "source": null
+    "text": "9:00–17:00",
+    "closed": "不定休",
+    "checked_at": "2026-12-11",
+    "source": "https://www.timeout.jp/tokyo/ja/レストラン/mame-tokyo"
    }
   },
   {
@@ -4124,7 +4124,7 @@
     "https://www.wwdjapan.com/articles/2532364"
    ],
    "summary": "スワロフスキー銀座2階に期間限定カフェ「Café Swarovski」がオープン。パティシエ江藤英樹氏監修のスイーツやNespressoコーヒー、モクテルなどを提供。予約優先・90分制。",
-   "collected_at": "2026-12-10",
+   "collected_at": "2026-12-11",
    "id": "4baf8b4df55a",
    "is_new": false,
    "freshness": null,
@@ -4940,7 +4940,7 @@
    "collected_at": "2026-11-17",
    "id": "b80ec7b7e503",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "8:00–20:00（金・土・祝前日は21:00まで）",
     "closed": "無休",
@@ -5308,10 +5308,12 @@
    },
    "confidence": "media",
    "sources": [
-    "https://resemom.jp/release/prtimes/20261118/230413.html"
+    "https://resemom.jp/release/prtimes/20261118/230413.html",
+    "https://www.gamespark.jp/release/prtimes/20261118/329159.html",
+    "https://www.walkerplus.com/article/1460361/amp/"
    ],
    "summary": "ちいかわと東京ばな奈のコラボポップアップストア。ちいかわバナナプリンケーキや新作ちいかわクッキーサンド（バナナミルク味）を販売。JR東京駅構内グランスタ東京「POP UP GRANSTA GREEN」にて期間限定出店。",
-   "collected_at": "2026-11-22",
+   "collected_at": "2026-12-11",
    "id": "2e891af1b6e3",
    "is_new": false,
    "freshness": null,
@@ -5375,10 +5377,11 @@
     "https://www.shibukei.com/release/691555/",
     "https://premium.gamepedia.jp/hobby/?p=303314",
     "https://dengekionline.com/article/202611/95412",
-    "https://san-tatsu.jp/pressrelease/485859/"
+    "https://san-tatsu.jp/pressrelease/485859/",
+    "https://animeanime.jp/article/2026/11/29/105183.html"
    ],
    "summary": "TVアニメ『葬送のフリーレン』のテーマカフェ「Winter Journey」が東京・大阪で開催。東京会場はBOX cafe&space ルミネエスト新宿1号店。フリーレン・ヒンメル・フェルン・シュタルクをイメージしたスープや魔導書サンド、再販売のミミックサンドなどを提供。",
-   "collected_at": "2026-12-10",
+   "collected_at": "2026-12-11",
    "id": "a914aeefc7cc",
    "is_new": false,
    "freshness": null,
@@ -5818,8 +5821,8 @@
    "summary": "渋谷で2025年開業した古本屋併設の喫茶店が、建物建て替えを機に上馬へ移転し2026年9月11日に再スタート。弦巻通りに面した大きなガラス窓が特徴。",
    "collected_at": "2026-12-03",
    "id": "1b045b2b5265",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": null,
     "closed": null,
@@ -6909,7 +6912,8 @@
    "confidence": "media",
    "sources": [
     "https://www.haveagood-holiday.com/en/articles/dior-sweet-atelier-of-dreams-omotesando-hills-2026",
-    "https://precious.jp/articles/-/64341"
+    "https://precious.jp/articles/-/64341",
+    "https://www.fashionsnap.com/article/2026-11-24/dior-holiday-popup/"
    ],
    "summary": "ディオールのホリデーポップアップ「Dior Sweet Atelier of Dreams」が表参道ヒルズ本館B3Fで開催。スイーツとテイクアウトカフェを展開し、館内4カ所のQRコードを巡る企画も実施。",
    "collected_at": "2026-12-07",
@@ -6940,10 +6944,11 @@
    "confidence": "media",
    "sources": [
     "https://report.iko-yo.net/articles/36188",
+    "https://news.livedoor.com/article/detail/30301450/",
     "https://zaikei.co.jp/releases/3214326/"
    ],
    "summary": "東武百貨店池袋本店8階催事場で開催。芋・栗・あんこの専門店など44店舗が出店し、焼き芋・ほし芋の食べ比べやイートインメニューも楽しめる。東武限定品は13種。",
-   "collected_at": "2026-12-08",
+   "collected_at": "2026-12-11",
    "id": "21d28a7beddc",
    "is_new": false,
    "freshness": null,
