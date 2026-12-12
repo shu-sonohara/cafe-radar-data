@@ -650,6 +650,13 @@
   "note": "最終入店は閉店1.5時間前",
   "source": "https://www.sweets-paradise.jp/shop/shinjuku/"
  },
+ "586b7e98df9e": {
+  "checked_at": "2026-12-13",
+  "closed": "木曜",
+  "hours": "11:00–17:00",
+  "note": "",
+  "source": "https://prtimes.jp/main/html/rd/p/000000001.000194727.html"
+ },
  "589b6662b7db": {
   "checked_at": "2026-12-03",
   "closed": "施設に準ずる",
@@ -679,10 +686,10 @@
   "source": null
  },
  "5b9f9e70e49a": {
-  "checked_at": "2026-11-13",
+  "checked_at": "2026-12-13",
   "closed": null,
   "hours": null,
-  "note": "公式情報が見つからず。クラウドファンディング関連記事のみで営業時間記載なし",
+  "note": "再確認も公式情報は見つからず。クラウドファンディング関連記事のみで営業時間記載なし（前回と同じ状況）",
   "source": null
  },
  "5c3cb72f4691": {
@@ -714,11 +721,11 @@
   "source": "https://madamefigaro.jp/beauty/261105-kiiks/"
  },
  "5f1f0560b739": {
-  "checked_at": "2026-11-13",
-  "closed": null,
-  "hours": null,
-  "note": "開店8:00・月曜定休との記載はあるが閉店時間が媒体により不定で確定できず。公式SNSで要確認",
-  "source": null
+  "checked_at": "2026-12-13",
+  "closed": "月曜（不定休あり）",
+  "hours": "平日 8:00–19:00 / 土日 17:00まで",
+  "note": "",
+  "source": "https://san-tatsu.jp/articles/528474/"
  },
  "5fe91176ca71": {
   "checked_at": "2026-12-02",
@@ -1119,6 +1126,13 @@
   "note": "2027/1/1は12:00–19:00(最終受付17:00)、1/2-3は11:30–20:00(最終受付18:00)の特別対応",
   "source": "https://prtimes.jp/main/html/rd/p/000000223.000042655.html"
  },
+ "94323a7175d6": {
+  "checked_at": "2026-12-13",
+  "closed": null,
+  "hours": null,
+  "note": "新綱島MICCA開業前の取材記事のみで、確定した営業時間が見つからず。公式Instagramも未特定",
+  "source": null
+ },
  "94d915d5b6d3": {
   "checked_at": "2026-11-12",
   "closed": "月曜",
@@ -1141,10 +1155,10 @@
   "source": null
  },
  "994758521d18": {
-  "checked_at": "2026-11-13",
+  "checked_at": "2026-12-13",
   "closed": null,
   "hours": null,
-  "note": "物販専門ブティック業態。新丸ビル店固有の営業時間が見つからず（銀座店は11–21時だが業態が異なる）",
+  "note": "物販専門ブティック業態。新丸ビル店固有の営業時間は公式サイト（店舗一覧ページのみ案内）でも確認できず",
   "source": null
  },
  "9a25ccc58a3e": {
@@ -1392,6 +1406,13 @@
   "note": "定休日の記載なし",
   "source": "https://prtimes.jp/main/html/rd/p/000000125.000177867.html"
  },
+ "bb9148f091be": {
+  "checked_at": "2026-12-13",
+  "closed": null,
+  "hours": "月–土 7:00–22:00 / 日・祝 7:00–21:00",
+  "note": "",
+  "source": "https://gourmet.watch.impress.co.jp/docs/news/2149721.html"
+ },
  "beb400d6fb5e": {
   "checked_at": "2026-12-08",
   "closed": null,
@@ -1581,6 +1602,13 @@
   "note": "",
   "source": "https://chiikawabakery.jp/"
  },
+ "d709a7665e89": {
+  "checked_at": "2026-12-13",
+  "closed": null,
+  "hours": null,
+  "note": "公式サイト・SNSが見つからず。他のC.STAND店舗（渋谷エリア内の別拠点）の営業時間と混同するおそれがあるため登録を見送り",
+  "source": null
+ },
  "d73a49311945": {
   "checked_at": "2026-11-05",
   "closed": "アクアシティお台場の営業に準ずる",
@@ -1679,6 +1707,13 @@
   "note": "",
   "source": "https://www.enjoytokyo.jp/news/205246/"
  },
+ "e41b133d14d7": {
+  "checked_at": "2026-12-13",
+  "closed": "不定休",
+  "hours": "10:00–22:00（施設に準ずる、最終入館21:30）",
+  "note": "東京シティビュー（六本木ヒルズ展望台）の施設営業時間。併設カフェ単独の時間は未確認",
+  "source": "https://www.walkerplus.com/spot/ar0313s30190/data.html"
+ },
  "e4cce494ee85": {
   "checked_at": "2026-11-10",
   "closed": null,
@@ -1713,6 +1748,13 @@
   "hours": "10:00–19:00（予定）",
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000000057.000059362.html"
+ },
+ "e8df283a18f2": {
+  "checked_at": "2026-12-13",
+  "closed": null,
+  "hours": null,
+  "note": "新綱島MICCA開業前の取材記事のみで、確定した営業時間が見つからず。公式Instagramも未特定",
+  "source": null
  },
  "e93b8aa28a9c": {
   "checked_at": "2026-11-11",
