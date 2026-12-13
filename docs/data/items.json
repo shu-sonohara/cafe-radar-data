@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13",
+ "updated_at": "2026-12-14",
  "items": [
   {
    "type": "new_cafe",
@@ -3155,8 +3155,8 @@
    "summary": "オフィスビル「X-BASE SHIBUYA(クロスベース渋谷)」1階に、中目黒発のベーカリー「トラスパレンテ」の新店舗が2026年9月14日オープン。パンやタルトに加え、御殿場産生ハムのフォカッチャサンドやイートイン限定アヒージョなどカフェメニューも提供。",
    "collected_at": "2026-09-15",
    "id": "518f61ebd4f1",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "8:00–20:00",
     "closed": null,
@@ -3186,8 +3186,8 @@
    "summary": "練馬区の加藤農園が直営する東京産いちご専門のバウムクーヘン&ジェラート工場カフェ。いちごソルベやTokyoフロマージュ・ルージュなどオリジナルジェラート、グルテンフリーのバウムクーヘンを提供。",
    "collected_at": "2026-09-16",
    "id": "362ae31366b0",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "10:00–17:30（L.O.17:00）",
     "closed": "水曜",
@@ -4071,37 +4071,6 @@
     "text": null,
     "closed": null,
     "checked_at": "2026-11-30",
-    "source": null
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
-   "name": "&TEAM CAFE ～THE WOLF BUTLERS～（ルミネエスト新宿店）",
-   "area": "新宿",
-   "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿8階",
-   "lat": 35.691784,
-   "lng": 139.700775,
-   "period": {
-    "start": "2026-11-12",
-    "end": "2026-12-13"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000333.000086964.html"
-   ],
-   "summary": "&TEAMの執事姿メンバーをテーマにした期間限定カフェ。予約制アフタヌーンティーやメンバー選定の紅茶を提供する。",
-   "collected_at": "2026-10-25",
-   "id": "a03e3aab176d",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-12-07",
     "source": null
    }
   },
@@ -5135,39 +5104,6 @@
     "closed": null,
     "checked_at": "2026-11-22",
     "source": "https://prtimes.jp/main/html/rd/p/000000001.000194542.html"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "スイーツ",
-    "コラボカフェ"
-   ],
-   "name": "「ちいかわ」×「東京ばな奈」ポップアップストア",
-   "area": "東京駅",
-   "address": "東京都千代田区丸の内1丁目",
-   "lat": 35.681561,
-   "lng": 139.767197,
-   "period": {
-    "start": "2026-11-24",
-    "end": "2026-12-13"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://resemom.jp/release/prtimes/20261118/230413.html",
-    "https://www.gamespark.jp/release/prtimes/20261118/329159.html",
-    "https://www.walkerplus.com/article/1460361/amp/"
-   ],
-   "summary": "ちいかわと東京ばな奈のコラボポップアップストア。ちいかわバナナプリンケーキや新作ちいかわクッキーサンド（バナナミルク味）を販売。JR東京駅構内グランスタ東京「POP UP GRANSTA GREEN」にて期間限定出店。",
-   "collected_at": "2026-12-11",
-   "id": "2e891af1b6e3",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "月〜土 8:00–22:00／日・祝 8:00–21:00（最終日は20:00閉店）",
-    "closed": null,
-    "checked_at": "2026-11-23",
-    "source": "https://resemom.jp/release/prtimes/20261118/230413.html"
    }
   },
   {
@@ -6797,37 +6733,6 @@
     "closed": null,
     "checked_at": "2026-11-21",
     "source": "https://bestcalendar.jp/press/163991"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
-   "name": "ぽすくまのおきにいり2026〜コラボカフェ〜",
-   "area": "神宮前",
-   "address": "東京都渋谷区神宮前6丁目32番10号 ECO FARM CAFE 632",
-   "lat": 35.668056,
-   "lng": 139.704285,
-   "period": {
-    "start": "2026-12-09",
-    "end": "2026-12-13"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://www.post.japanpost.jp/event/tegami/posukumacafe2026/tokyo/"
-   ],
-   "summary": "日本郵便のキャラクター「ぽすくま」のコラボカフェ。コラボメニュー・グッズ販売は11:00-20:00（フード類LO19:00、最終入場19:30）。",
-   "collected_at": "2026-12-02",
-   "id": "589b6662b7db",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:00–20:00（フードL.O.19:00、最終入場19:30）",
-    "closed": "施設に準ずる",
-    "checked_at": "2026-12-03",
-    "source": "https://www.post.japanpost.jp/event/tegami/posukumacafe2026/tokyo/"
    }
   },
   {
