@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12",
+ "updated_at": "2026-12-13",
  "items": [
   {
    "type": "new_cafe",
@@ -996,7 +996,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-13",
+    "checked_at": "2026-12-13",
     "source": null
    }
   },
@@ -1026,10 +1026,10 @@
    "is_new": false,
    "freshness": 180,
    "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-13",
-    "source": null
+    "text": "平日 8:00–19:00 / 土日 17:00まで",
+    "closed": "月曜（不定休あり）",
+    "checked_at": "2026-12-13",
+    "source": "https://san-tatsu.jp/articles/528474/"
    }
   },
   {
@@ -1059,7 +1059,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-13",
+    "checked_at": "2026-12-13",
     "source": null
    }
   },
@@ -5946,7 +5946,12 @@
    "id": "d709a7665e89",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-13",
+    "source": null
+   }
   },
   {
    "type": "event",
@@ -5972,7 +5977,12 @@
    "id": "e41b133d14d7",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": "10:00–22:00（施設に準ずる、最終入館21:30）",
+    "closed": "不定休",
+    "checked_at": "2026-12-13",
+    "source": "https://www.walkerplus.com/spot/ar0313s30190/data.html"
+   }
   },
   {
    "type": "new_cafe",
@@ -5997,7 +6007,12 @@
    "id": "586b7e98df9e",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": "11:00–17:00",
+    "closed": "木曜",
+    "checked_at": "2026-12-13",
+    "source": "https://prtimes.jp/main/html/rd/p/000000001.000194727.html"
+   }
   },
   {
    "type": "new_cafe",
@@ -6023,7 +6038,12 @@
    "id": "bb9148f091be",
    "is_new": true,
    "freshness": 90,
-   "hours": null
+   "hours": {
+    "text": "月–土 7:00–22:00 / 日・祝 7:00–21:00",
+    "closed": null,
+    "checked_at": "2026-12-13",
+    "source": "https://gourmet.watch.impress.co.jp/docs/news/2149721.html"
+   }
   },
   {
    "type": "new_cafe",
@@ -6048,7 +6068,12 @@
    "id": "94323a7175d6",
    "is_new": true,
    "freshness": 90,
-   "hours": null
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-13",
+    "source": null
+   }
   },
   {
    "type": "new_cafe",
@@ -6073,7 +6098,12 @@
    "id": "e8df283a18f2",
    "is_new": true,
    "freshness": 90,
-   "hours": null
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-13",
+    "source": null
+   }
   },
   {
    "type": "new_cafe",
