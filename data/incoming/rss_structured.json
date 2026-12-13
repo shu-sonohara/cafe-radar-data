@@ -10663,5 +10663,27 @@
   "summary": "新綱島MICCA内の和ベーグル専門店。日本酒角打ちも併設。",
   "collected_at": "2026-12-12",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ"
+  ],
+  "name": "横濱洋食 鷗亭（かもめてい）",
+  "area": "横浜/新港/ハンマーヘッド",
+  "address": "神奈川県横浜市中区新港2-14-1 横浜ハンマーヘッド 2階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-17",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://dime.jp/company_news/detail/?pr=2783980"
+  ],
+  "summary": "横浜市西区のGRACE（カフェ「ユニ・コーヒー・ロースタリー」運営）が、横浜ハンマーヘッド2階に全87席の洋食店を出店。オムライス・ナポリタン等の定番に加え、ランチからカフェ・昼飲みまで使える店として展開。",
+  "collected_at": "2026-12-14",
+  "id": ""
  }
 ]
