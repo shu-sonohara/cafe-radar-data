@@ -56,10 +56,10 @@
   "source": "https://www.fashionsnap.com/article/2026-06-11/bachacoffee-marunouchi/"
  },
  "0789473f4de5": {
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-15",
   "closed": null,
   "hours": null,
-  "note": "heroaca.comは403。collabo-cafe.comの記事に営業時間記載なし。公式特設サイトはJS表示で不可。",
+  "note": "再確認：会場(キュープラザ原宿)の公式営業時間ページが見つからず、テナント情報も開業時の古い記事のみ。heroaca.comは403のまま。",
   "source": null
  },
  "08713f5e5893": {
@@ -126,10 +126,10 @@
   "source": "https://www.quil-fait-bon.com/blogs/news/shinjuku-open-2026"
  },
  "1713d5515ea5": {
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-15",
   "closed": null,
   "hours": null,
-  "note": "walkerplus記事に営業時間記載なし。公式サイト(ltr-online.com)はJS表示で不可。",
+  "note": "再確認：公式サイト(tokyo-solamachi.jp)はWebFetchで403。会場(タワーヤード1F)の営業時間として見つかった情報は2025年12月期間の別ショップの古い掲載で、今期のものか未確認。",
   "source": null
  },
  "194145317edb": {
@@ -447,6 +447,13 @@
   "note": "",
   "source": "https://www.fashion-press.net/news/142442"
  },
+ "420ec4fe9e2a": {
+  "checked_at": "2026-12-15",
+  "closed": null,
+  "hours": null,
+  "note": "記事(dime.jp)に営業時間記載なし、「詳細は順次お知らせ」のみ。会場(横浜ハンマーヘッド2F)の時間は情報源により22時/23時までと食い違い、公式未確認。開店前で未公表。",
+  "source": null
+ },
  "42aa35861914": {
   "checked_at": "2026-11-04",
   "closed": "東京国立博物館の休館日に準ずる",
@@ -574,10 +581,10 @@
   "source": "https://www.sharelounge.jp/store/2144"
  },
  "50cd5e6649c6": {
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-15",
   "closed": null,
   "hours": null,
-  "note": "PR記事(prtimes)に営業時間記載なし。公式サイトはJS表示でWebFetch不可。",
+  "note": "再確認：会場(ルミネエスト新宿)の公式営業時間ページを探したが見つからず、第三者サイトのみで11:00-21:00/22:00と食い違いあり。店舗単独の公式情報は引き続き未確認。",
   "source": null
  },
  "516c2c29d951": {
@@ -819,10 +826,10 @@
   "source": "https://www.gotokyo.org/jp/spot/66/index.html"
  },
  "6b136c6a64e8": {
-  "checked_at": "2026-12-08",
+  "checked_at": "2026-12-15",
   "closed": null,
   "hours": null,
-  "note": "PR記事(gamespark)・公式サイト(motto-cafe.com)いずれにも営業時間記載なし。",
+  "note": "再確認：「motto cafe池袋店」は別業態「肉バル Bar&Grill motto池袋」と混同されやすく、公式の営業時間を確認できず。公式HP・公式Xでの告知待ち。",
   "source": null
  },
  "6c0da5654c92": {
