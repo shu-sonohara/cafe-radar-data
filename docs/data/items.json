@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14",
+ "updated_at": "2026-12-15",
  "items": [
   {
    "type": "new_cafe",
@@ -1655,7 +1655,7 @@
    "collected_at": "2026-08-23",
    "id": "3f474a847da8",
    "is_new": false,
-   "freshness": 180,
+   "freshness": 365,
    "hours": {
     "text": "10:30–21:00（L.O.20:30）",
     "closed": null,
@@ -2707,7 +2707,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-15",
     "source": null
    }
   },
@@ -2995,8 +2995,8 @@
    "summary": "SNSで話題のチョコレート専門店が東京初出店。マシュマロやドライフルーツを使った手づくりチョコレートや、グループ会社のおかきなどを販売。",
    "collected_at": "2026-09-09",
    "id": "7f8361be1752",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "10:30–20:00",
     "closed": null,
@@ -3542,7 +3542,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-15",
     "source": null
    }
   },
@@ -4199,7 +4199,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-15",
     "source": null
    }
   },
@@ -6064,7 +6064,12 @@
    "id": "420ec4fe9e2a",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-15",
+    "source": null
+   }
   },
   {
    "type": "new_cafe",
@@ -6255,8 +6260,8 @@
    "summary": "スコーン＆ミルクティー専門店「BAKERS gonna BAKE」が新宿エリア初出店としてルミネ新宿1 B2Fに9月15日オープン。店舗限定「ハニカムトフィーミルクティー」や舟和とのコラボスコーンを販売。",
    "collected_at": "2026-09-26",
    "id": "6e10e66f4e51",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "10:00–21:00",
     "closed": "施設に準ずる",
@@ -6510,7 +6515,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-15",
     "source": null
    }
   },
