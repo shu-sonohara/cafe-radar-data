@@ -10685,5 +10685,73 @@
   "summary": "横浜市西区のGRACE（カフェ「ユニ・コーヒー・ロースタリー」運営）が、横浜ハンマーヘッド2階に全87席の洋食店を出店。オムライス・ナポリタン等の定番に加え、ランチからカフェ・昼飲みまで使える店として展開。",
   "collected_at": "2026-12-14",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー"
+  ],
+  "name": "flour+water 綱島（新綱島MICCA内OMOYA）",
+  "area": "綱島",
+  "address": "神奈川県横浜市港北区綱島東1-8-29",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-28",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.enjoytokyo.jp/news/205189/",
+   "https://www.walkerplus.com/article/1451032/"
+  ],
+  "summary": "2026年10月28日開業の商業施設「新綱島MICCA」内、横浜市認定歴史的建造物の古民家OMOYAに入るベーカリービストロ。全60席、個室あり。",
+  "collected_at": "2026-12-16",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ"
+  ],
+  "name": "Cafe Roots Routes（東京麹町東急REIホテル）",
+  "area": "麹町",
+  "address": "東京都千代田区二番町2番地 東京グリーンパレス内地下1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2027-02-01",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000004407.000005113.html"
+  ],
+  "summary": "2027年2月1日開業の「東京麹町東急REIホテル」地下1階に同日オープンするカフェレストラン。麹町の発酵メニューとボロネーゼを提供。朝食7〜10時、カフェタイム11:30〜17:00。",
+  "collected_at": "2026-12-16",
+  "id": ""
+ },
+ {
+  "type": "event",
+  "genre": [
+   "カフェ",
+   "スイーツ"
+  ],
+  "name": "ウィンターアフタヌーンティー（BELLUSTAR TOKYO, A Pan Pacific Hotel 45階 Bar Bellustar）",
+  "area": "新宿・歌舞伎町",
+  "address": "東京都新宿区歌舞伎町1-29-1",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-26",
+   "end": "2027-02-28"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000004404.000005113.html"
+  ],
+  "summary": "新宿の高層ホテル45階バーで提供する冬季限定アフタヌーンティー。土日祝限定・1日20食・事前予約制。",
+  "collected_at": "2026-12-16",
+  "id": ""
  }
 ]

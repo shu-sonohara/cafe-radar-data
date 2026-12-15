@@ -294,10 +294,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000002.000183784.html"
  },
  "302f790bdf43": {
-  "checked_at": "2026-12-09",
+  "checked_at": "2026-12-16",
   "closed": null,
   "hours": null,
-  "note": "セレオ八王子公式サイトの1階フロア営業時間未発見",
+  "note": "セレオ八王子公式サイトが見当たらず（cereo.jrcc.co.jpは名前解決不可）。1階フロア営業時間は今回もWebSearchで未発見（MUJI北館4Fの10:00-20:00等、他フロア情報のみ）",
   "source": null
  },
  "313d7ed4df75": {
@@ -406,11 +406,11 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000002.000136860.html"
  },
  "3c26a853d944": {
-  "checked_at": "2026-12-09",
-  "closed": null,
-  "hours": null,
-  "note": "公式サイト(cafe.gge-collabo.com)に接続不可、他の公式情報も未確認",
-  "source": null
+  "checked_at": "2026-12-16",
+  "closed": "無休",
+  "hours": "10:00–23:30",
+  "note": "公式サイト(cafe.gge-collabo.com)は名前解決不可、GiGO公式サイトも該当ページ404のため確認不可。会場であるGiGO秋葉原3号館（建物全体）の営業時間を地域メディア情報から採用（施設に準ずる）",
+  "source": "https://san-tatsu.jp/spots/263921/"
  },
  "3c3c30267fbb": {
   "checked_at": "2026-11-11",
