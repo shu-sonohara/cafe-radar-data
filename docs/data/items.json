@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16",
+ "updated_at": "2026-12-17",
  "items": [
   {
    "type": "new_cafe",
@@ -1963,8 +1963,8 @@
    "summary": "自由が丘駅前の新商業施設「JIYUGAOKA MUSE SQUARE」1階に、ベルギー発ショコラティエ「ピエール マルコリーニ」がカフェ併設店で出店予定。店内36席・店外4席、計40席の規模。",
    "collected_at": "2026-09-02",
    "id": "b25d650a3b11",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "10:00–20:00（カフェL.O.18:30）",
     "closed": "施設に準ずる",
@@ -2381,8 +2381,8 @@
    "summary": "モンブラン発祥の名店「自由が丘 モンブラン」本店が、駅前新商業施設「自由が丘ミューズスクエア」1階に移転オープン。2026年9月17日開業。",
    "collected_at": "2026-09-08",
    "id": "a3b289ccbf1d",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "10:00–18:00",
     "closed": "無休",
@@ -2508,8 +2508,8 @@
    "summary": "東京ばな奈ブランド史上初のカフェスタンド。羽田空港第1ターミナル2階出発ゲートラウンジ（北）16番ゲート前、保安検査後エリアに9月17日オープン。店舗限定「東京ばな奈バー」やソフトクリームを提供。",
    "collected_at": "2026-09-03",
    "id": "529426bf78fa",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "物販 6:00–20:00 / カフェ 7:00–19:00",
     "closed": null,
@@ -2571,8 +2571,8 @@
    "summary": "グリーンショップ「NODERIUM」とカフェ「SØHOLM CAFE」が一体化した新店。自由が丘ミューズスクエア3階に2026年9月17日オープン予定。地元焙煎所JIYUGAOKA ROASTERYの豆を使ったコーヒーを提供。",
    "collected_at": "2026-09-04",
    "id": "1bb7e779d084",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "10:00–20:00",
     "closed": null,
@@ -2601,8 +2601,8 @@
    "summary": "横浜元町発のパウンドケーキ専門店が自由が丘に初出店。自由が丘ミューズスクエア1階に2026年9月17日グランドオープン。",
    "collected_at": "2026-09-04",
    "id": "a534a7118988",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "10:00–20:00",
     "closed": "施設に準ずる",
@@ -2710,8 +2710,8 @@
    "summary": "東京ばな奈ブランド史上初のカフェスタンド。羽田空港第1ターミナル2F出発ゲートラウンジ(北)16番ゲート前に2026年9月17日オープン。注文ごとに作る「東京ばな奈バー」を提供。",
    "collected_at": "2026-11-30",
    "id": "ebff69bf9a94",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "物販 6:00–20:00 / カフェ 7:00–19:00",
     "closed": null,
@@ -3031,8 +3031,8 @@
    "summary": "パン百名店として知られるベーカリーカフェの自由が丘初出店。自家製パンと自家焙煎コーヒーを同時に楽しめる店舗。",
    "collected_at": "2026-10-29",
    "id": "baed51babb92",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "8:00–20:00（初日9/17は9:30開店）",
     "closed": null,
@@ -4382,7 +4382,7 @@
    "collected_at": "2026-11-03",
    "id": "34d825ff3802",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "11:00–22:00（L.O.21:00）",
     "closed": "なし（臨時休業あり）",
@@ -4443,7 +4443,7 @@
    "collected_at": "2026-11-19",
    "id": "2c7493da5e24",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "11:00–21:00",
     "closed": null,
@@ -5006,7 +5006,7 @@
    "collected_at": "2026-11-21",
    "id": "31608f4d8bd6",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "10:00–17:00",
     "closed": null,
@@ -5819,7 +5819,7 @@
    "collected_at": "2026-12-12",
    "id": "586b7e98df9e",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "11:00–17:00",
     "closed": "木曜",
@@ -5972,7 +5972,12 @@
    "id": "16c2a1f13512",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": "朝食 7:00–10:00（L.O.9:30） / カフェタイム 11:30–17:00（L.O.16:30、13:30以降は一部メニュー変更） / ディナーは予約制",
+    "closed": "日曜・祝日はカフェタイムのみ休み（イベント開催時は営業）",
+    "checked_at": "2026-12-17",
+    "source": "https://prtimes.jp/main/html/rd/p/000004407.000005113.html"
+   }
   },
   {
    "type": "event",
@@ -5998,6 +6003,112 @@
    "id": "0b3296f33bc0",
    "is_new": false,
    "freshness": null,
+   "hours": {
+    "text": "土日・祝日のみ 13:30–17:30（最終入店15:30、2時間制、前日18時までの事前予約制）",
+    "closed": "平日は提供なし",
+    "checked_at": "2026-12-17",
+    "source": "https://prtimes.jp/main/html/rd/p/000004404.000005113.html"
+   }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "ベーカリー"
+   ],
+   "name": "flour+water 吉祥寺店",
+   "area": "吉祥寺",
+   "address": "東京都武蔵野市吉祥寺本町2-14-23 WELL SQUARE PLAZA LINKS KICHIJOJI 1階",
+   "lat": 35.706509,
+   "lng": 139.578049,
+   "period": {
+    "start": "2026-12-19",
+    "end": null
+   },
+   "confidence": "media",
+   "sources": [
+    "https://haveagood-holiday.com/en/articles/flour-water-wamochiya-kichijoji-grand-opening-2026"
+   ],
+   "summary": "綱島発の人気ベーカリービストロ「flour+water」の東京初出店。「輪餅屋 吉祥寺店」と同時グランドオープン。",
+   "collected_at": "2026-12-17",
+   "id": "f813b4d03e2f",
+   "is_new": true,
+   "freshness": 30,
+   "hours": null
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "ベーカリー"
+   ],
+   "name": "輪餅屋 吉祥寺店",
+   "area": "吉祥寺",
+   "address": "東京都武蔵野市吉祥寺本町2-14-23 WELL SQUARE PLAZA LINKS KICHIJOJI 1階",
+   "lat": 35.706509,
+   "lng": 139.578049,
+   "period": {
+    "start": "2026-12-19",
+    "end": null
+   },
+   "confidence": "media",
+   "sources": [
+    "https://haveagood-holiday.com/en/articles/flour-water-wamochiya-kichijoji-grand-opening-2026"
+   ],
+   "summary": "オープン2時間完売の和ベーグル専門店「輪餅屋」2号店。「flour+water 吉祥寺店」と同時グランドオープン。",
+   "collected_at": "2026-12-17",
+   "id": "83cb28fc974b",
+   "is_new": true,
+   "freshness": 30,
+   "hours": null
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "ベーカリー"
+   ],
+   "name": "ペンギンベーカリー高田馬場店",
+   "area": "高田馬場",
+   "address": "東京都新宿区高田馬場2-1-2 TOHMA高田馬場",
+   "lat": 35.711662,
+   "lng": 139.709656,
+   "period": {
+    "start": "2026-12-23",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000124.000102430.html"
+   ],
+   "summary": "北海道発の人気ベーカリーチェーン「ペンギンベーカリー」の高田馬場店。",
+   "collected_at": "2026-12-17",
+   "id": "cb5231bfe593",
+   "is_new": true,
+   "freshness": 30,
+   "hours": null
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "カフェ",
+    "コーヒー"
+   ],
+   "name": "カフェ・ベローチェ 伊勢佐木モール店",
+   "area": "伊勢佐木町",
+   "address": "神奈川県横浜市中区伊勢佐木町3-105 WORVE横浜伊勢佐木町1階",
+   "lat": 35.44228,
+   "lng": 139.629318,
+   "period": {
+    "start": "2026-11-25",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://www.oricon.co.jp/pressrelease/3091721/"
+   ],
+   "summary": "商店街の賑わいを感じるテラス席を備えたカフェ・ベローチェの新店舗。",
+   "collected_at": "2026-12-17",
+   "id": "a60e285001f7",
+   "is_new": true,
+   "freshness": 30,
    "hours": null
   },
   {
@@ -6223,8 +6334,8 @@
    "summary": "CCCとスターバックスによる複合型「LOUNGE&CAFE」が自由が丘ミューズスクエア4階に9月17日オープン。SHARE LOUNGE150席・スターバックス50席の計200席を備える新業態。",
    "collected_at": "2026-09-25",
    "id": "505337e9f2b6",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "8:00–22:00",
     "closed": null,
