@@ -76,6 +76,13 @@
   "note": "公式特設サイトに営業時間の記載なし",
   "source": null
  },
+ "0b3296f33bc0": {
+  "checked_at": "2026-12-17",
+  "closed": "平日は提供なし",
+  "hours": "土日・祝日のみ 13:30–17:30（最終入店15:30、2時間制、前日18時までの事前予約制）",
+  "note": "Bar Bellustar自体の営業時間は平日17:00–24:00／土日祝13:30–24:00",
+  "source": "https://prtimes.jp/main/html/rd/p/000004404.000005113.html"
+ },
  "0eb3ed7a81d2": {
   "checked_at": "2026-11-10",
   "closed": "不定休",
@@ -124,6 +131,13 @@
   "hours": "11:00–20:00（L.O.19:30）",
   "note": "定休日は公式サイトに記載なし",
   "source": "https://www.quil-fait-bon.com/blogs/news/shinjuku-open-2026"
+ },
+ "16c2a1f13512": {
+  "checked_at": "2026-12-17",
+  "closed": "日曜・祝日はカフェタイムのみ休み（イベント開催時は営業）",
+  "hours": "朝食 7:00–10:00（L.O.9:30） / カフェタイム 11:30–17:00（L.O.16:30、13:30以降は一部メニュー変更） / ディナーは予約制",
+  "note": "",
+  "source": "https://prtimes.jp/main/html/rd/p/000004407.000005113.html"
  },
  "1713d5515ea5": {
   "checked_at": "2026-12-15",

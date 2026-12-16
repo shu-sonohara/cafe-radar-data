@@ -93,5 +93,13 @@
   "first_seen": "2026-12-12",
   "hold_until": "2026-12-22",
   "attempts": 1
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KTEZWWE1lamg4V055M3BBT05ybWdZWjhVMk4zSkpOcW0teE8yVFQ5RGZSOWFWT0xwbnRjREkxVU1Tb1ppTEJkRmJFUDRDdmtIdUtqNTRGNHFDY0xtN3E5aFpnVWlMWWo5VUdUdGx0NTZpRk9halhoRDBqUVpVOU0?oc=5",
+  "title": "COMPOSE COFFEE（コンポーズコーヒー）新宿店",
+  "note": "韓国大手コーヒーチェーン、12月24日新宿に日本1号店オープンと複数媒体が報道。WebSearchでは正確な住所・店舗名の表記が確認できなかった（新宿のみ判明）。公式サイト・SNSでの住所確認が必要。",
+  "first_seen": "2026-12-17",
+  "hold_until": "2026-12-24",
+  "attempts": 1
  }
 ]

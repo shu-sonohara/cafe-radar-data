@@ -10753,5 +10753,94 @@
   "summary": "新宿の高層ホテル45階バーで提供する冬季限定アフタヌーンティー。土日祝限定・1日20食・事前予約制。",
   "collected_at": "2026-12-16",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー"
+  ],
+  "name": "flour+water 吉祥寺店",
+  "area": "吉祥寺",
+  "address": "東京都武蔵野市吉祥寺本町2-14-23 WELL SQUARE PLAZA LINKS KICHIJOJI 1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-19",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://haveagood-holiday.com/en/articles/flour-water-wamochiya-kichijoji-grand-opening-2026"
+  ],
+  "summary": "綱島発の人気ベーカリービストロ「flour+water」の東京初出店。「輪餅屋 吉祥寺店」と同時グランドオープン。",
+  "collected_at": "2026-12-17",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー"
+  ],
+  "name": "輪餅屋 吉祥寺店",
+  "area": "吉祥寺",
+  "address": "東京都武蔵野市吉祥寺本町2-14-23 WELL SQUARE PLAZA LINKS KICHIJOJI 1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-19",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://haveagood-holiday.com/en/articles/flour-water-wamochiya-kichijoji-grand-opening-2026"
+  ],
+  "summary": "オープン2時間完売の和ベーグル専門店「輪餅屋」2号店。「flour+water 吉祥寺店」と同時グランドオープン。",
+  "collected_at": "2026-12-17",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー"
+  ],
+  "name": "ペンギンベーカリー高田馬場店",
+  "area": "高田馬場",
+  "address": "東京都新宿区高田馬場2-1-2 TOHMA高田馬場",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-23",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000000124.000102430.html"
+  ],
+  "summary": "北海道発の人気ベーカリーチェーン「ペンギンベーカリー」の高田馬場店。",
+  "collected_at": "2026-12-17",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ",
+   "コーヒー"
+  ],
+  "name": "カフェ・ベローチェ 伊勢佐木モール店",
+  "area": "伊勢佐木町",
+  "address": "神奈川県横浜市中区伊勢佐木町3-105 WORVE横浜伊勢佐木町1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-11-25",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://www.oricon.co.jp/pressrelease/3091721/"
+  ],
+  "summary": "商店街の賑わいを感じるテラス席を備えたカフェ・ベローチェの新店舗。",
+  "collected_at": "2026-12-17",
+  "id": ""
  }
 ]
