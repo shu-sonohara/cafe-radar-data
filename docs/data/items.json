@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15",
+ "updated_at": "2026-12-16",
  "items": [
   {
    "type": "new_cafe",
@@ -1124,8 +1124,8 @@
    "summary": "BAKE INC.がコーヒーを「食べる」新業態のコーヒー菓子専門ブランド「A Bite Coffee」を東京駅グランスタ東京地下1階にオープン予定。丸の内改札内エリアのリニューアルに伴い出店する。",
    "collected_at": "2026-08-22",
    "id": "c3ceeac60f6a",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "平日・土曜 8:00–22:00 / 日曜・祝日 8:00–21:00",
     "closed": "施設に準ずる",
@@ -1384,37 +1384,6 @@
     "カフェ",
     "スイーツ"
    ],
-   "name": "THE CITY BAKERY BAR & GRILL 銀座インズ",
-   "area": "銀座",
-   "address": "東京都中央区銀座西2-2先 銀座インズ2 B1階",
-   "lat": 35.673634,
-   "lng": 139.770294,
-   "period": {
-    "start": "2025-12-15",
-    "end": null
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000212.000044858.html"
-   ],
-   "summary": "NY発祥のベーカリー「THE CITY BAKERY」がエリア最大規模となる145坪の店舗を銀座インズ2にオープンし、東京初となるバー＆グリルを併設した。",
-   "collected_at": "2026-08-22",
-   "id": "42eea6c82b22",
-   "is_new": false,
-   "freshness": 365,
-   "hours": {
-    "text": "17:30–23:00（フードL.O.22:00・ドリンクL.O.22:30）",
-    "closed": null,
-    "checked_at": "2026-11-14",
-    "source": "https://prtimes.jp/main/html/rd/p/000000212.000044858.html"
-   }
-  },
-  {
-   "type": "new_cafe",
-   "genre": [
-    "カフェ",
-    "スイーツ"
-   ],
    "name": "MUUN Seoul（ムーンソウル）原宿本店",
    "area": "原宿・神宮前",
    "address": "東京都渋谷区神宮前3丁目29-7",
@@ -1498,7 +1467,7 @@
    "collected_at": "2026-08-22",
    "id": "6c0da5654c92",
    "is_new": false,
-   "freshness": 180,
+   "freshness": 365,
    "hours": {
     "text": "10:00–19:00（L.O.18:30）",
     "closed": "不定休",
@@ -2121,8 +2090,8 @@
    "summary": "世田谷発の洋菓子店「ラ・テール」が手掛けるミルク菓子専門店「Butter Milk Lab.」が東京駅限定ブランドとしてグランスタ東京に2026年9月16日オープン予定。フィナンシェ入りあんバター最中など5品を展開。",
    "collected_at": "2026-08-22",
    "id": "e9ed5ed05d97",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "平日・土曜 8:00–22:00 / 日曜・祝日 8:00–21:00",
     "closed": null,
@@ -2807,8 +2776,8 @@
    "summary": "メリーチョコレートの新ブランド「東京喫茶メリー」がJR東京駅グランスタ東京にオープン。夢の中の喫茶店をイメージしたチョコレート菓子や東京駅限定商品を販売。",
    "collected_at": "2026-09-05",
    "id": "8d09509dd97a",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "10:00–21:00",
     "closed": "施設に準ずる",
@@ -4328,37 +4297,6 @@
    }
   },
   {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
-   "name": "ZO&FRIENDS CAFE HOME&DREAM(渋谷PARCO)",
-   "area": "渋谷",
-   "address": "東京都渋谷区宇田川町15-1 渋谷PARCO 6F",
-   "lat": 35.662212,
-   "lng": 139.699203,
-   "period": {
-    "start": "2026-11-07",
-    "end": "2026-12-15"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000004145.000003639.html"
-   ],
-   "summary": "IPXとG-DRAGONが手がけたキャラクター「ZO&FRIENDS」の期間限定カフェ。「THE GUEST CAFE BY PARCO」として渋谷PARCO 6Fで開催、フード・デザート・ドリンクを提供。",
-   "collected_at": "2026-10-30",
-   "id": "453b323c38a0",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "10:00–21:00（フードL.O.20:00・ドリンクL.O.20:30）",
-    "closed": null,
-    "checked_at": "2026-11-08",
-    "source": "https://prtimes.jp/main/html/rd/p/000004145.000003639.html"
-   }
-  },
-  {
    "type": "new_cafe",
    "genre": [
     "カフェ",
@@ -4478,7 +4416,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-09",
+    "checked_at": "2026-12-16",
     "source": null
    }
   },
@@ -4607,36 +4545,6 @@
     "closed": "1/1（表参道ヒルズ全館休業）",
     "checked_at": "2026-12-09",
     "source": "https://www.omotesandohills.com/information/opening_hour.html"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "カフェ"
-   ],
-   "name": "うちにはバリスタがいる。in 原宿（ネスカフェ原宿）",
-   "area": "原宿",
-   "address": "東京都渋谷区神宮前1-22-8",
-   "lat": 35.672619,
-   "lng": 139.703583,
-   "period": {
-    "start": "2026-11-16",
-    "end": "2026-12-15"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000468.000004158.html"
-   ],
-   "summary": "ネスカフェ原宿にて「ネスカフェ ゴールドブレンド バリスタ」新ブランドのイベント。バリスタ体験でラテ系ドリンクとオリジナルスイーツを提供。営業11:00〜20:00（LO19:00）。",
-   "collected_at": "2026-11-06",
-   "id": "d2c649d58adf",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:00–20:00（L.O.19:00）",
-    "closed": null,
-    "checked_at": "2026-11-08",
-    "source": "https://prtimes.jp/main/html/rd/p/000000468.000004158.html"
    }
   },
   {
@@ -5461,37 +5369,6 @@
    "genre": [
     "スイーツ"
    ],
-   "name": "ホテル椿山荘東京 銀座三越ポップアップストア",
-   "area": "銀座",
-   "address": "東京都中央区銀座4-6-16 銀座三越 本館地下2階 ギンザスイーツパークI",
-   "lat": 35.671577,
-   "lng": 139.765594,
-   "period": {
-    "start": "2026-12-09",
-    "end": "2026-12-15"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://hotel-chinzanso-tokyo.jp/wp/wp-content/uploads/261130__ginzamitsukoshi_final.pdf",
-    "https://ginza.keizai.biz/headline/4538"
-   ],
-   "summary": "ホテル椿山荘東京が銀座三越で2回目のスイーツポップアップを開催。「和栗といちじくのシュトーレン」先行販売や新作生ケーキ5種、看板商品「東京雲海プリン」など。",
-   "collected_at": "2026-12-08",
-   "id": "dadb212b6172",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "10:00–20:00（施設に準ずる）",
-    "closed": "施設に準ずる",
-    "checked_at": "2026-12-02",
-    "source": "https://www.walkerplus.com/spot/ar0313s04594/data.html"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "スイーツ"
-   ],
    "name": "あさぎり牛乳",
    "area": "吉祥寺",
    "address": "東京都武蔵野市吉祥寺南町1-1-24 アトレ吉祥寺 本館1階4番街",
@@ -5997,7 +5874,8 @@
    },
    "confidence": "official",
    "sources": [
-    "https://www.walkerplus.com/article/1451032/"
+    "https://www.walkerplus.com/article/1451032/",
+    "https://www.enjoytokyo.jp/news/205189/"
    ],
    "summary": "横浜市認定歴史的建造物の古民家を活用した新商業施設「新綱島MICCA」内のベーカリービストロ。",
    "collected_at": "2026-12-12",
@@ -6074,6 +5952,57 @@
   {
    "type": "new_cafe",
    "genre": [
+    "カフェ"
+   ],
+   "name": "Cafe Roots Routes（東京麹町東急REIホテル）",
+   "area": "麹町",
+   "address": "東京都千代田区二番町2番地 東京グリーンパレス内地下1階",
+   "lat": 35.68705,
+   "lng": 139.737289,
+   "period": {
+    "start": "2027-02-01",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.jp/main/html/rd/p/000004407.000005113.html"
+   ],
+   "summary": "2027年2月1日開業の「東京麹町東急REIホテル」地下1階に同日オープンするカフェレストラン。麹町の発酵メニューとボロネーゼを提供。朝食7〜10時、カフェタイム11:30〜17:00。",
+   "collected_at": "2026-12-16",
+   "id": "16c2a1f13512",
+   "is_new": true,
+   "freshness": 30,
+   "hours": null
+  },
+  {
+   "type": "event",
+   "genre": [
+    "カフェ",
+    "スイーツ"
+   ],
+   "name": "ウィンターアフタヌーンティー（BELLUSTAR TOKYO, A Pan Pacific Hotel 45階 Bar Bellustar）",
+   "area": "新宿・歌舞伎町",
+   "address": "東京都新宿区歌舞伎町1-29-1",
+   "lat": 35.695492,
+   "lng": 139.700806,
+   "period": {
+    "start": "2026-12-26",
+    "end": "2027-02-28"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.jp/main/html/rd/p/000004404.000005113.html"
+   ],
+   "summary": "新宿の高層ホテル45階バーで提供する冬季限定アフタヌーンティー。土日祝限定・1日20食・事前予約制。",
+   "collected_at": "2026-12-16",
+   "id": "0b3296f33bc0",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
     "ベーカリー",
     "カフェ"
    ],
@@ -6103,8 +6032,8 @@
    "summary": "NY発のベーカリー「THE CITY BAKERY」がJR東京駅丸の内改札内・グランスタ東京にオープン。パンやペイストリー、限定サンドイッチのほか、17時からはアルコールとタパス・バーガー・パスタも提供。",
    "collected_at": "2026-09-24",
    "id": "33347521a16a",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "ベーカリー 月〜土 7:00–22:00・日祝7:00–21:00 / Bar&Grill 月〜土17:00–22:00・日祝17:00–21:00",
     "closed": null,
@@ -6227,8 +6156,8 @@
    "summary": "原宿発の人気ベーカリー「The Little BAKERY Tokyo」がグランスタ東京にオープン。東京駅限定ドーナツ(姉妹店GOOD TOWN DOUGHNUTS)や限定クッキー缶・マカロンを販売。",
    "collected_at": "2026-10-21",
    "id": "cbaae22cf6e4",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "月～土 8:00–22:00 / 日・祝 8:00–21:00（翌日休日の場合は22:00まで）",
     "closed": "無休",
@@ -6421,10 +6350,10 @@
    "is_new": false,
    "freshness": null,
    "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-12-09",
-    "source": null
+    "text": "10:00–23:30",
+    "closed": "無休",
+    "checked_at": "2026-12-16",
+    "source": "https://san-tatsu.jp/spots/263921/"
    }
   },
   {
@@ -6541,8 +6470,8 @@
    "summary": "ショコラティエ田中丸博文氏によるショコラトリー・パティスリー。グランスタ東京の改札内エリアリニューアルで新規オープンし、フランス産洋栗を使ったケーキ「シャタン」などを展開。",
    "collected_at": "2026-10-21",
    "id": "412d7a3c7916",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "月～土 8:00–22:00 / 日・祝 8:00–21:00（翌日休日の場合は22:00まで）",
     "closed": "無休",
@@ -6572,8 +6501,8 @@
    "summary": "バターをテーマにした新スイーツブランド。グランスタ東京の改札内エリアリニューアルで新規オープンし、新食感のどら焼きやバタークッキーを扱う。",
    "collected_at": "2026-10-21",
    "id": "873e8ba89bf7",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "月〜土 8:00–22:00 / 日・祝 8:00–21:00（施設の営業時間に準ずる）",
     "closed": null,
@@ -6850,38 +6779,6 @@
    "summary": "ディオールのホリデーポップアップ「Dior Sweet Atelier of Dreams」が表参道ヒルズ本館B3Fで開催。スイーツとテイクアウトカフェを展開し、館内4カ所のQRコードを巡る企画も実施。",
    "collected_at": "2026-12-07",
    "id": "97a2bbf3617f",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-12-12",
-    "source": null
-   }
-  },
-  {
-   "type": "event",
-   "genre": [
-    "スイーツ"
-   ],
-   "name": "第4回 芋・栗・あんこフェス（東武百貨店池袋本店）",
-   "area": "池袋",
-   "address": "東京都豊島区西池袋1-1-25",
-   "lat": 35.729939,
-   "lng": 139.71051,
-   "period": {
-    "start": "2026-12-09",
-    "end": "2026-12-15"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://report.iko-yo.net/articles/36188",
-    "https://news.livedoor.com/article/detail/30301450/",
-    "https://zaikei.co.jp/releases/3214326/"
-   ],
-   "summary": "東武百貨店池袋本店8階催事場で開催。芋・栗・あんこの専門店など44店舗が出店し、焼き芋・ほし芋の食べ比べやイートインメニューも楽しめる。東武限定品は13種。",
-   "collected_at": "2026-12-11",
-   "id": "21d28a7beddc",
    "is_new": false,
    "freshness": null,
    "hours": {
