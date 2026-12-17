@@ -8216,5 +8216,27 @@
   "summary": "『葬送のフリーレン』冬の世界観をテーマにしたコラボカフェ。人気の“ミミックサンド”などのコラボメニューを提供。大阪は2027年1月17日で終了、新宿は2月7日まで。",
   "collected_at": "2026-12-11",
   "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "Mr. CHEESECAKE YOUR CITY（横浜高島屋）",
+  "area": "横浜",
+  "address": "神奈川県横浜市西区南幸1-6-31 横浜髙島屋 地下1階 Foodies' Port2",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-16",
+   "end": "2026-12-25"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://news.allabout.co.jp/articles/o/87914/"
+  ],
+  "summary": "チーズケーキ専門店「Mr. CHEESECAKE」のクリスマス限定ポップアップ。ピスタチオラズベリー・和栗モンブランなどホリデー限定フレーバーを販売。",
+  "collected_at": "2026-12-18",
+  "id": ""
  }
 ]

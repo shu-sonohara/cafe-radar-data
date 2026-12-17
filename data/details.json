@@ -462,10 +462,10 @@
   "source": "https://www.fashion-press.net/news/142442"
  },
  "420ec4fe9e2a": {
-  "checked_at": "2026-12-15",
+  "checked_at": "2026-12-18",
   "closed": null,
   "hours": null,
-  "note": "記事(dime.jp)に営業時間記載なし、「詳細は順次お知らせ」のみ。会場(横浜ハンマーヘッド2F)の時間は情報源により22時/23時までと食い違い、公式未確認。開店前で未公表。",
+  "note": "公式Instagram(@kamometei_yokohama)はアクセス制限(429)で取得不可。第三者記事(英語/韓国語版)では11:00–23:00、ただし横浜ハンマーヘッド短縮営業のため実質22時閉店との情報があるが未確認のため不採用",
   "source": null
  },
  "42aa35861914": {
@@ -1007,6 +1007,13 @@
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000000352.000048489.html"
  },
+ "83cb28fc974b": {
+  "checked_at": "2026-12-18",
+  "closed": null,
+  "hours": null,
+  "note": "開店前(12/19)で公式未確認。sources の haveagood-holiday.com(海外まとめサイト)に「10:00〜、売り切れ次第閉店」との記載はあるが出典として不採用。公式サイト・SNS見つからず",
+  "source": null
+ },
  "8405be1e520c": {
   "checked_at": "2026-12-10",
   "closed": null,
@@ -1266,6 +1273,13 @@
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000000078.000028845.html"
  },
+ "a60e285001f7": {
+  "checked_at": "2026-12-18",
+  "closed": null,
+  "hours": "7:00–22:00",
+  "note": "",
+  "source": "https://www.oricon.co.jp/pressrelease/3091721/"
+ },
  "a6fb8f213afb": {
   "checked_at": "2026-11-12",
   "closed": null,
@@ -1517,6 +1531,13 @@
   "hours": null,
   "note": "プレスリリースに開店時刻（8:00）のみ記載、閉店時刻・定休日は不明",
   "source": null
+ },
+ "cb5231bfe593": {
+  "checked_at": "2026-12-18",
+  "closed": "無休",
+  "hours": "10:00–19:00",
+  "note": "当日分のパンが無くなり次第終了",
+  "source": "https://prtimes.jp/main/html/rd/p/000000124.000102430.html"
  },
  "cb82f50009e6": {
   "checked_at": "2026-11-13",
@@ -1860,6 +1881,13 @@
   "hours": "7:30–21:00",
   "note": "定休日の記載なし",
   "source": "https://prtimes.jp/main/html/rd/p/000000068.000132572.html"
+ },
+ "f813b4d03e2f": {
+  "checked_at": "2026-12-18",
+  "closed": null,
+  "hours": null,
+  "note": "開店前(12/19)で公式未確認。sources の haveagood-holiday.com(海外まとめサイト)に「ブランチ10:00–15:30/ディナー16:00–23:00」との記載はあるが出典として不採用。公式サイト・SNS見つからず",
+  "source": null
  },
  "f81757267d69": {
   "checked_at": "2026-11-07",

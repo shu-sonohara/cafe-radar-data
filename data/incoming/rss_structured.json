@@ -10842,5 +10842,49 @@
   "summary": "商店街の賑わいを感じるテラス席を備えたカフェ・ベローチェの新店舗。",
   "collected_at": "2026-12-17",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "RE:CHEESE TOKYO（銀座店）",
+  "area": "銀座",
+  "address": "東京都中央区銀座7-6-12 第5ポールスタービル1F G室",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-11-22",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://dime.jp/company_news/detail/?pr=2782382"
+  ],
+  "summary": "日本のチーズをスイーツに仕立てる専門店「RE:CHEESE TOKYO」の1号店が銀座にオープン。手作りクッキー「余韻」、フリーズドライチーズのクラッカー「宵」、9種アソート「結」などを販売。",
+  "collected_at": "2026-12-18",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "PISTA&TOKYO（エキュート品川店）",
+  "area": "品川",
+  "address": "東京都港区高輪3-26-27 エキュート品川 プレミアムセレクト",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-26",
+   "end": "2027-01-03"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.jp/main/html/rd/p/000001518.000013125.html"
+  ],
+  "summary": "ピスタチオスイーツ専門店「PISTA&TOKYO」がエキュート品川に期間限定出店。",
+  "collected_at": "2026-12-18",
+  "id": ""
  }
 ]

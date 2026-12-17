@@ -1,5 +1,13 @@
 [
  {
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPZW9IQUVSM3d2ZVVVRVNHNk01MTNPYTc4b2tUOWE0UEZfNkZpbHpmcjhNUXBfVTVfQXJsLWRNbmlfdVJua01NSFE3THZrc1IzOHYyTE9GbjBKZGtfdWxhM2lkdHlaVk1UeFE?oc=5",
+  "title": "GREEN SPRINGSカフェ2店舗(REC COFFEE/MLESNA TEA)",
+  "note": "保留の再確認・2回目。公式(prtimes)でも依然2027年春予定・開業日未定のまま（新情報なし）。店舗名REC COFFEE立川GREEN SPRINGS店／MLESNA TEA TOKYO TACHIKAWA、施設はJR立川駅北口GREEN SPRINGS（番地未確認）。飲食要素は確認済みのため再保留。",
+  "first_seen": "2026-12-11",
+  "hold_until": "2026-12-25",
+  "attempts": 2
+ },
+ {
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13N3hrV2pTM2M3UWxCTGgyUmRXRWxEalBmTVU1VjN4WXdaQkFDMDdhcnVGVENCWDJlWThhZ0hxcEtpU3VLUHBtTnRlNUZDMnNLcTFCQVZHWlRtREZFaVo4?oc=5",
   "title": "おでカフェ（富士町）",
   "note": "再確認（2026-12-08）も不可：WebSearchで西東京市富士町の求人情報以外に『おでカフェ』の情報源が見つからない。公式SNS・開店発表を待つ。（初出 2026-10-27）",
@@ -78,13 +86,6 @@
   "first_seen": "2026-12-10",
   "hold_until": "2026-12-23",
   "attempts": 2
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPZW9IQUVSM3d2ZVVVRVNHNk01MTNPYTc4b2tUOWE0UEZfNkZpbHpmcjhNUXBfVTVfQXJsLWRNbmlfdVJua01NSFE3THZrc1IzOHYyTE9GbjBKZGtfdWxhM2lkdHlaVk1UeFE?oc=5",
-  "title": "GREEN SPRINGS カフェ2店舗(REC COFFEE/MLESNA TEA)",
-  "note": "2027年春予定で開業日未定（公式: https://prtimes.jp/main/html/rd/p/000000200.000099018.html）。立飛ストラテジーラボのプレスリリースでは詳細は2026年3月頃公開予定とのみ案内。店舗名REC COFFEE立川GREEN SPRINGS店／MLESNA TEA TOKYO TACHIKAWA、住所は東京都立川市緑町3-1 GREEN SPRINGS 2F（具体的開業日は依然未定、2026-12-11時点でも進展なし）",
-  "first_seen": "2026-12-11",
-  "hold_until": "2026-12-18"
  },
  {
   "url": "https://prtimes.jp/main/html/rd/p/000000005.000195359.html",
