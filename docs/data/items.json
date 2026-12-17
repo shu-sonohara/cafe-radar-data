@@ -5945,7 +5945,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-15",
+    "checked_at": "2026-12-18",
     "source": null
    }
   },
@@ -6033,7 +6033,12 @@
    "id": "f813b4d03e2f",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-18",
+    "source": null
+   }
   },
   {
    "type": "new_cafe",
@@ -6058,7 +6063,12 @@
    "id": "83cb28fc974b",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-18",
+    "source": null
+   }
   },
   {
    "type": "new_cafe",
@@ -6083,7 +6093,12 @@
    "id": "cb5231bfe593",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": "10:00–19:00",
+    "closed": "無休",
+    "checked_at": "2026-12-18",
+    "source": "https://prtimes.jp/main/html/rd/p/000000124.000102430.html"
+   }
   },
   {
    "type": "new_cafe",
@@ -6109,6 +6124,61 @@
    "id": "a60e285001f7",
    "is_new": true,
    "freshness": 30,
+   "hours": {
+    "text": "7:00–22:00",
+    "closed": null,
+    "checked_at": "2026-12-18",
+    "source": "https://www.oricon.co.jp/pressrelease/3091721/"
+   }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "RE:CHEESE TOKYO（銀座店）",
+   "area": "銀座",
+   "address": "東京都中央区銀座7-6-12 第5ポールスタービル1F G室",
+   "lat": 35.6693,
+   "lng": 139.761246,
+   "period": {
+    "start": "2026-11-22",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://dime.jp/company_news/detail/?pr=2782382"
+   ],
+   "summary": "日本のチーズをスイーツに仕立てる専門店「RE:CHEESE TOKYO」の1号店が銀座にオープン。手作りクッキー「余韻」、フリーズドライチーズのクラッカー「宵」、9種アソート「結」などを販売。",
+   "collected_at": "2026-12-18",
+   "id": "4a524ae3df56",
+   "is_new": true,
+   "freshness": 30,
+   "hours": null
+  },
+  {
+   "type": "popup",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "PISTA&TOKYO（エキュート品川店）",
+   "area": "品川",
+   "address": "東京都港区高輪3-26-27 エキュート品川 プレミアムセレクト",
+   "lat": 35.629002,
+   "lng": 139.737823,
+   "period": {
+    "start": "2026-12-26",
+    "end": "2027-01-03"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.jp/main/html/rd/p/000001518.000013125.html"
+   ],
+   "summary": "ピスタチオスイーツ専門店「PISTA&TOKYO」がエキュート品川に期間限定出店。",
+   "collected_at": "2026-12-18",
+   "id": "e7e80f391e41",
+   "is_new": false,
+   "freshness": null,
    "hours": null
   },
   {
@@ -6928,6 +6998,31 @@
     "checked_at": "2026-12-10",
     "source": "https://bestcalendar.jp/press/165088"
    }
+  },
+  {
+   "type": "popup",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "Mr. CHEESECAKE YOUR CITY（横浜高島屋）",
+   "area": "横浜",
+   "address": "神奈川県横浜市西区南幸1-6-31 横浜髙島屋 地下1階 Foodies' Port2",
+   "lat": 35.466022,
+   "lng": 139.620453,
+   "period": {
+    "start": "2026-12-16",
+    "end": "2026-12-25"
+   },
+   "confidence": "media",
+   "sources": [
+    "https://news.allabout.co.jp/articles/o/87914/"
+   ],
+   "summary": "チーズケーキ専門店「Mr. CHEESECAKE」のクリスマス限定ポップアップ。ピスタチオラズベリー・和栗モンブランなどホリデー限定フレーバーを販売。",
+   "collected_at": "2026-12-18",
+   "id": "c80066ee10d0",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
   }
  ]
 }
