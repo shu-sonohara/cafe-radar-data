@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17",
+ "updated_at": "2026-12-18",
  "items": [
   {
    "type": "new_cafe",
@@ -2190,8 +2190,8 @@
    "summary": "スウェーデン・ストックホルム発のスペシャルティコーヒーブランド「Drop Coffee Roasters」が日本初出店となる旗艦店を中野マルイ2階に2026年9月18日オープン予定。51席で北欧の「フィーカ」文化を提案する。",
    "collected_at": "2026-08-27",
    "id": "8ccf1de144b5",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "8:00–22:00",
     "closed": "1/1〜1/3",
@@ -2872,8 +2872,8 @@
    "summary": "神戸屋のベーカリースタンド「THE STAND BY KOBEYA」が東武池袋駅改札内にオープン。約30種類のパンとドリンクをクイックに提供。",
    "collected_at": "2026-09-05",
    "id": "f7228663f3e0",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "7:30–21:00",
     "closed": null,
@@ -4224,8 +4224,8 @@
    "summary": "ギフトショップとカフェを併設した新店舗。1階のビストロ「Le fiL」と同時オープンし、料理や食卓にfutoセレクトの商品を一部使用。JR目白駅から徒歩3分。",
    "collected_at": "2026-10-29",
    "id": "a2d2e489c5ba",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "11:00–18:00",
     "closed": "月曜（祝日時は営業、翌火曜休）",
