@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18",
+ "updated_at": "2026-12-19",
  "items": [
   {
    "type": "new_cafe",
@@ -3468,8 +3468,8 @@
    "summary": "ドッグラン施設「THE DOG PARK TOYOSU」内に、約26,000通りにカスタマイズできる抹茶ドリンク専門カフェがオープン。犬同伴での店内利用が可能。",
    "collected_at": "2026-09-29",
    "id": "2e355e36c6e6",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "10:00–18:30（ドッグランイベント時は変動あり）",
     "closed": "不定休",
