@@ -245,10 +245,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000002605.000011305.html"
  },
  "29c46d58c3e0": {
-  "checked_at": "2026-12-12",
+  "checked_at": "2026-12-19",
   "closed": null,
   "hours": null,
-  "note": "予約制(1名715円・1申込4席まで、予約受付は11/26開始)と判明したが、営業時間の記載は依然見当たらない",
+  "note": "GEMS渋谷公式サイトの現況確認不可、BOX cafe&space公式にも店舗別営業時間の記載なし（3回目の確認）",
   "source": null
  },
  "2aa3d112d5cf": {
@@ -537,6 +537,13 @@
   "hours": "11:00–22:00（施設に準ずる）",
   "note": "ルミネエスト新宿のレストランフロア時間を採用。店舗個別の時間は公式サイト未掲載で、変更の可能性あり",
   "source": "https://media.jreast.co.jp/articles/3134"
+ },
+ "4a524ae3df56": {
+  "checked_at": "2026-12-19",
+  "closed": "不定休",
+  "hours": "平日 11:00–20:00 / 土日祝 11:00–18:00",
+  "note": "",
+  "source": "https://prtimes.com/main/html/rd/p/000000002.000192135.html"
  },
  "4aa6df2f8fc2": {
   "checked_at": "2026-11-11",
@@ -1036,10 +1043,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000010.000165013.html"
  },
  "8700fae918d2": {
-  "checked_at": "2026-12-12",
+  "checked_at": "2026-12-19",
   "closed": null,
   "hours": null,
-  "note": "BOX cafe&space公式・グランドスケープ池袋いずれにも営業時間の記載なし",
+  "note": "グランドスケープ池袋（旧キュープラザ池袋）公式に営業時間記載なし、BOX cafe&space公式にも記載なし（3回目の確認）",
   "source": null
  },
  "8728b4cd8194": {
@@ -1176,11 +1183,11 @@
   "source": "https://stories.starbucks.co.jp/press/2026/pr2026-0217/"
  },
  "97a2bbf3617f": {
-  "checked_at": "2026-12-12",
-  "closed": null,
-  "hours": null,
-  "note": "表参道ヒルズ公式・Dior公式いずれにも「Sweet Atelier of Dreams」の営業時間記載を確認できず",
-  "source": null
+  "checked_at": "2026-12-19",
+  "closed": "不定休",
+  "hours": "11:00–20:00（表参道ヒルズ本館ショップ・カフェ時間に準ずる）",
+  "note": "Dior公式特設サイト・記事いずれにも単独の営業時間記載なし。表参道ヒルズ本館の標準時間を参考値として登録（3回目の確認）",
+  "source": "https://omotesando.or.jp/shop/61/"
  },
  "994758521d18": {
   "checked_at": "2026-12-13",
@@ -1421,11 +1428,11 @@
   "source": "https://www.ufu-sweets.jp/cafe/260828_moo/"
  },
  "b9e412e59479": {
-  "checked_at": "2026-12-12",
+  "checked_at": "2026-12-19",
   "closed": null,
-  "hours": null,
-  "note": "現行回（2026-27年冬）の開催状況・提供時間を確認できず。検索結果は過去回の情報のみ",
-  "source": null
+  "hours": "11:30–18:00（スーパースイーツビュッフェ11:30～／アフタヌーンティー15:00–18:00 L.O.17:30、ガーデンラウンジに準ずる）",
+  "note": "12/17・19・20・24・25はナイトラウンジ休止等の臨時変更あり",
+  "source": "https://www.newotani.co.jp/tokyo/restaurant/gardenlounge/"
  },
  "bab5a79edbdf": {
   "checked_at": "2026-12-01",
@@ -1517,6 +1524,13 @@
   "hours": "スタンド 11:00–20:00 / カフェ 11:00–22:00（L.O.21:00）",
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000002570.000011498.html"
+ },
+ "c80066ee10d0": {
+  "checked_at": "2026-12-19",
+  "closed": null,
+  "hours": null,
+  "note": "横浜高島屋公式サイト(takashimaya.co.jp)は503エラーで取得不可（bot対策とみられる）。催事記事にも営業時間の記載なし",
+  "source": null
  },
  "ca3abf3e7a57": {
   "checked_at": "2026-11-29",
@@ -1783,6 +1797,13 @@
   "hours": "平日9:30–20:30 / 土日祝9:00–20:30",
   "note": "施設(東京ギフトパレット)の営業時間に準ずる可能性あり",
   "source": "https://prtimes.jp/main/html/rd/p/000000435.000007024.html"
+ },
+ "e7e80f391e41": {
+  "checked_at": "2026-12-19",
+  "closed": null,
+  "hours": "月～土 8:00–22:00 / 日・祝 8:00–20:30",
+  "note": "公式サイトに「プレミアムセレクト」区画個別の時間記載はなく、スイーツ区分の時間を参考値として登録",
+  "source": "https://www.ecute.jp/shinagawa"
  },
  "e855005453ad": {
   "checked_at": "2026-11-10",

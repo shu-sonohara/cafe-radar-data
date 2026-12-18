@@ -1,5 +1,14 @@
 [
  {
+  "url": "https://news.livedoor.com/article/detail/8041167/",
+  "title": "アラモアナカフェ（墨田区・ハワイアンパンケーキ）",
+  "note": "再確認(2回目)。livedoorの元記事は本文削除済みで開店日・番地は確認不可。ハワイアンパンケーキ専門店で夜も集客を狙う旨の概要のみ確認でき、飲食要素自体は裏付けあり。吾妻橋3-6-15のRetty掲載店が同一か新規開店かは依然不明。",
+  "first_seen": "2026-11-21",
+  "hold_until": "2026-12-19",
+  "attempts": 2,
+  "closed_at": "2026-12-19"
+ },
+ {
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPZW9IQUVSM3d2ZVVVRVNHNk01MTNPYTc4b2tUOWE0UEZfNkZpbHpmcjhNUXBfVTVfQXJsLWRNbmlfdVJua01NSFE3THZrc1IzOHYyTE9GbjBKZGtfdWxhM2lkdHlaVk1UeFE?oc=5",
   "title": "GREEN SPRINGSカフェ2店舗(REC COFFEE/MLESNA TEA)",
   "note": "保留の再確認・2回目。公式(prtimes)でも依然2027年春予定・開業日未定のまま（新情報なし）。店舗名REC COFFEE立川GREEN SPRINGS店／MLESNA TEA TOKYO TACHIKAWA、施設はJR立川駅北口GREEN SPRINGS（番地未確認）。飲食要素は確認済みのため再保留。",
@@ -61,14 +70,6 @@
   "note": "再確認2回目: WebSearchで住所・出店の有無とも依然未確認（運営会社・公式店舗一覧に高田馬場店の記載が見当たらない）。他店舗同様の食パン・ベーカリー業態と推測されるが一次情報なし。",
   "first_seen": "2026-12-04",
   "hold_until": "2026-12-20",
-  "attempts": 2
- },
- {
-  "url": "https://news.livedoor.com/article/detail/8041167/",
-  "title": "アラモアナカフェ（墨田区・ハワイアンパンケーキ）",
-  "note": "再確認(2回目)。livedoorの元記事は本文削除済みで開店日・番地は確認不可。ハワイアンパンケーキ専門店で夜も集客を狙う旨の概要のみ確認でき、飲食要素自体は裏付けあり。吾妻橋3-6-15のRetty掲載店が同一か新規開店かは依然不明。",
-  "first_seen": "2026-11-21",
-  "hold_until": "2026-12-19",
   "attempts": 2
  },
  {

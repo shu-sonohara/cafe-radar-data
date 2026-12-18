@@ -10886,5 +10886,95 @@
   "summary": "ピスタチオスイーツ専門店「PISTA&TOKYO」がエキュート品川に期間限定出店。",
   "collected_at": "2026-12-18",
   "id": ""
+ },
+ {
+  "type": "event",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "薬屋のひとりごとテーマカフェ（BOX cafe&space グランドスケープ池袋店）",
+  "area": "池袋",
+  "address": "東京都豊島区東池袋1-30-3 B1F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-11",
+   "end": "2027-01-17"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://animeanime.jp/article/2026/12/10/105503.html"
+  ],
+  "summary": "劇場版『薬屋のひとりごと 亡妃の秘宝』公開記念の期間限定テーマカフェ。包子プレートや杏仁デザートなどオリジナルメニューを提供。",
+  "collected_at": "2026-12-19",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "コーヒー"
+  ],
+  "name": "コンポーズコーヒー新宿本店",
+  "area": "歌舞伎町・東新宿",
+  "address": "東京都新宿区歌舞伎町2-19-10",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-24",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://travel.watch.impress.co.jp/docs/news/2165992.html",
+   "https://www.walkerplus.com/article/1468137/"
+  ],
+  "summary": "韓国の大手コーヒーチェーン「COMPOSE COFFEE」の日本1号店。24時間営業予定。",
+  "collected_at": "2026-12-19",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "クレープショップ（キッザニア東京）",
+  "area": "豊洲",
+  "address": "東京都江東区豊洲2-4-9 アーバンドック ららぽーと豊洲1 ノースポート3F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-11",
+   "end": "2026-12-24"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://prtimes.com/main/html/rd/p/000000451.000078157.html"
+  ],
+  "summary": "こどもの職業・社会体験施設「キッザニア東京」内の期間限定パビリオン。トッピングを選んでオリジナルクレープを作る体験。",
+  "collected_at": "2026-12-19",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ"
+  ],
+  "name": "LULL SHIBUYA（ラル）",
+  "area": "渋谷・南平台",
+  "address": "東京都渋谷区南平台町13-1 サトウビル1F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-15",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.com/main/html/rd/p/000000001.000196912.html"
+  ],
+  "summary": "11時から22時まで通しで過ごせるカフェ＆ナチュラルワインバー。株式会社セルが運営する飲食店ブランド「Zell」の新店。",
+  "collected_at": "2026-12-19",
+  "id": ""
  }
 ]
