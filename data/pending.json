@@ -1,5 +1,14 @@
 [
  {
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HTE9tbFdLRGdoWGZUamlpaTB2N1ZfUGI3bDhMY0hRQndTa3FjckdoazNEZFhDLVhVMlBtd2ZENlc3THhwZlc3VVBBaUVMRXdCa3VzX041YTZ4NGRsZTdR?oc=5",
+  "title": "ペンギンベーカリー高田馬場店",
+  "note": "再確認2回目: WebSearchで住所・出店の有無とも依然未確認（運営会社・公式店舗一覧に高田馬場店の記載が見当たらない）。他店舗同様の食パン・ベーカリー業態と推測されるが一次情報なし。",
+  "first_seen": "2026-12-04",
+  "hold_until": "2026-12-20",
+  "attempts": 2,
+  "closed_at": "2026-12-20"
+ },
+ {
   "url": "https://news.livedoor.com/article/detail/8041167/",
   "title": "アラモアナカフェ（墨田区・ハワイアンパンケーキ）",
   "note": "再確認(2回目)。livedoorの元記事は本文削除済みで開店日・番地は確認不可。ハワイアンパンケーキ専門店で夜も集客を狙う旨の概要のみ確認でき、飲食要素自体は裏付けあり。吾妻橋3-6-15のRetty掲載店が同一か新規開店かは依然不明。",
@@ -63,14 +72,6 @@
   "first_seen": "2026-12-06",
   "hold_until": "2026-12-13",
   "closed_at": "2026-12-13"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HTE9tbFdLRGdoWGZUamlpaTB2N1ZfUGI3bDhMY0hRQndTa3FjckdoazNEZFhDLVhVMlBtd2ZENlc3THhwZlc3VVBBaUVMRXdCa3VzX041YTZ4NGRsZTdR?oc=5",
-  "title": "ペンギンベーカリー高田馬場店",
-  "note": "再確認2回目: WebSearchで住所・出店の有無とも依然未確認（運営会社・公式店舗一覧に高田馬場店の記載が見当たらない）。他店舗同様の食パン・ベーカリー業態と推測されるが一次情報なし。",
-  "first_seen": "2026-12-04",
-  "hold_until": "2026-12-20",
-  "attempts": 2
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yRzdCYkZMNWRfOGlMempTQmFvQm53ODIzOE94Z3pDLTJEbzBSZVNNSWpaOWY3Sk1SRkFJbnJJNUIxLWJ6RXg1QXhuNUtja0I4QjlMWA?oc=5",

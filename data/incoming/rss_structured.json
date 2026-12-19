@@ -10976,5 +10976,50 @@
   "summary": "11時から22時まで通しで過ごせるカフェ＆ナチュラルワインバー。株式会社セルが運営する飲食店ブランド「Zell」の新店。",
   "collected_at": "2026-12-19",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "名探偵コナンダイナー",
+  "area": "渋谷",
+  "address": "東京都渋谷区渋谷3-21-3 渋谷ストリーム4階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-11-26",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.walkerplus.com/article/1453462/"
+  ],
+  "summary": "TVアニメ「名探偵コナン」放送30周年記念の常設テーマダイナー。渋谷ストリーム内、面積約222平米。コナン・蘭・新一イメージの限定メニューとグッズを提供。",
+  "collected_at": "2026-12-20",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ"
+  ],
+  "name": "イー・エー・グラン グランツリー武蔵小杉店",
+  "area": "武蔵小杉",
+  "address": "神奈川県川崎市中原区新丸子東3-1135-1 グランツリー武蔵小杉 1F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-11-16",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://www.zaikei.co.jp/releases/3717760/"
+  ],
+  "summary": "バリスタが淹れるコーヒーと、旬の食材を使ったサンドイッチ・季節のショートケーキを提供するカフェ。運営は株式会社ピー・エス・コープ。",
+  "collected_at": "2026-12-20",
+  "id": ""
  }
 ]

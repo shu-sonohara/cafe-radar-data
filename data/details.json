@@ -1015,10 +1015,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000352.000048489.html"
  },
  "83cb28fc974b": {
-  "checked_at": "2026-12-18",
+  "checked_at": "2026-12-20",
   "closed": null,
   "hours": null,
-  "note": "開店前(12/19)で公式未確認。sources の haveagood-holiday.com(海外まとめサイト)に「10:00〜、売り切れ次第閉店」との記載はあるが出典として不採用。公式サイト・SNS見つからず",
+  "note": "再確認: 開店後(12/19)だが公式サイト・SNSが特定できず営業時間未確認。flour+waterと同一物件・同時オープン",
   "source": null
  },
  "8405be1e520c": {
@@ -1050,10 +1050,10 @@
   "source": null
  },
  "8728b4cd8194": {
-  "checked_at": "2026-12-06",
+  "checked_at": "2026-12-20",
   "closed": null,
   "hours": null,
-  "note": "記事・検索で営業時間の記載を確認できず（公式SNSも未特定）。オープンは12/19のため近日情報公開の可能性あり",
+  "note": "再確認: 公式Instagram/Threadsが特定できず、営業時間の記載を確認できず（オープンイベントの告知記事のみ）",
   "source": null
  },
  "873e8ba89bf7": {
@@ -1083,6 +1083,13 @@
   "hours": "10:00–18:00",
   "note": "会場（reload ENTRANCE HALL）の開催時間を記載",
   "source": "https://prtimes.jp/main/html/rd/p/000000231.000048770.html"
+ },
+ "8bbb22560859": {
+  "checked_at": "2026-12-20",
+  "closed": null,
+  "hours": "24時間営業",
+  "note": "",
+  "source": "https://travel.watch.impress.co.jp/docs/news/2165992.html"
  },
  "8c197d933bfd": {
   "checked_at": "2026-11-13",
@@ -1413,6 +1420,13 @@
   "note": "貸切タイム(5枠制)あり。営業日は一般入店・貸切それぞれ特定日のみ",
   "source": "https://prtimes.jp/main/html/rd/p/000003900.000013972.html"
  },
+ "b7e768cc900d": {
+  "checked_at": "2026-12-20",
+  "closed": null,
+  "hours": null,
+  "note": "公式はJS描画で取得不可",
+  "source": null
+ },
  "b80ec7b7e503": {
   "checked_at": "2026-11-12",
   "closed": "無休",
@@ -1672,6 +1686,13 @@
   "note": "",
   "source": "https://collabo-cafe.com/events/collabo/kawa-ii-uso-cafe-ro-star-odaiba-2026/"
  },
+ "d809f0040a1f": {
+  "checked_at": "2026-12-20",
+  "closed": "不定休（施設に準ずる）",
+  "hours": "第1部 9:00–15:00 / 第2部 16:00–21:00（キッザニア東京に準ずる、入替制）",
+  "note": "会場であるキッザニア東京全体の営業時間。ポップアップ単体の時間は非公表",
+  "source": "https://www.walkerplus.com/spot/ar0313s03708/data.html"
+ },
  "d88654f63004": {
   "checked_at": "2026-11-12",
   "closed": null,
@@ -1904,10 +1925,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000068.000132572.html"
  },
  "f813b4d03e2f": {
-  "checked_at": "2026-12-18",
+  "checked_at": "2026-12-20",
   "closed": null,
   "hours": null,
-  "note": "開店前(12/19)で公式未確認。sources の haveagood-holiday.com(海外まとめサイト)に「ブランチ10:00–15:30/ディナー16:00–23:00」との記載はあるが出典として不採用。公式サイト・SNS見つからず",
+  "note": "再確認: 開店後(12/19)だが公式サイト・SNSが特定できず営業時間未確認。Tabelog等の掲載型サイトのみ該当、不採用",
   "source": null
  },
  "f81757267d69": {
@@ -1923,6 +1944,13 @@
   "hours": "10:00–20:00",
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000000005.000151268.html"
+ },
+ "f907ee11d5f0": {
+  "checked_at": "2026-12-20",
+  "closed": "無休",
+  "hours": "11:00–22:00（L.O. 料理21:00／ドリンク21:30）",
+  "note": "年末年始(12/30–1/3)のみ休業",
+  "source": "https://prtimes.com/main/html/rd/p/000000001.000196912.html"
  },
  "fb07f6021250": {
   "checked_at": "2026-11-09",
