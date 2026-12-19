@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19",
+ "updated_at": "2026-12-20",
  "items": [
   {
    "type": "new_cafe",
@@ -5728,7 +5728,7 @@
    "collected_at": "2026-12-10",
    "id": "9321f4055aca",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "10:00–22:00",
     "closed": null,
