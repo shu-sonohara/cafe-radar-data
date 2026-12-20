@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20",
+ "updated_at": "2026-12-21",
  "items": [
   {
    "type": "new_cafe",
@@ -2646,41 +2646,6 @@
    }
   },
   {
-   "type": "popup",
-   "genre": [
-    "コラボカフェ",
-    "カフェ"
-   ],
-   "name": "Ringo Jam Café（Pacific DRIVE-IN ルミネエスト新宿店）",
-   "area": "新宿",
-   "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿8F",
-   "lat": 35.691784,
-   "lng": 139.700775,
-   "period": {
-    "start": "2026-10-30",
-    "end": "2026-12-20"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://news.yahoo.co.jp/articles/29685e2ca69792c05efddddb681039340b446c9b",
-    "https://mrsgreenapple.com/feature/ringojamshow2026",
-    "https://prtimes.jp/main/html/rd/p/000000321.000086964.html",
-    "https://natalie.mu/music/news/687935",
-    "https://news.mynavi.jp/article/20260904-4914991/"
-   ],
-   "summary": "Mrs. GREEN APPLEのコラボカフェ「Ringo Jam Café」。Pacific DRIVE-IN ルミネエスト新宿店にて2026年10月30日〜12月20日開催。",
-   "collected_at": "2026-11-04",
-   "id": "50cd5e6649c6",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-12-15",
-    "source": null
-   }
-  },
-  {
    "type": "new_cafe",
    "genre": [
     "カフェ",
@@ -3475,44 +3440,6 @@
     "closed": "不定休",
     "checked_at": "2026-11-02",
     "source": "https://toyosu.tokyo/cafe/matcha-times-toyosu-report/"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
-   "name": "僕のヒーローアカデミアカフェ WE ARE HERO HOLICS（東京会場）",
-   "area": "原宿",
-   "address": "東京都渋谷区神宮前6丁目28番6号",
-   "lat": 35.666981,
-   "lng": 139.704132,
-   "period": {
-    "start": "2026-10-16",
-    "end": "2026-12-20"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://www.zaikei.co.jp/releases/3635493/",
-    "https://heroaca.com/news/28602/",
-    "https://collabo-cafe.com/events/collabo/heroaca-cafe-we-are-hero-holics-box-cafe-2026/",
-    "https://www.enjoytokyo.jp/event/2087138/",
-    "https://prtimes.jp/main/html/rd/p/000000329.000086964.html",
-    "https://san-tatsu.jp/pressrelease/557781/",
-    "https://premium.gamepedia.jp/hobby/archives/263549",
-    "https://dengekionline.com/article/202609/89487"
-   ],
-   "summary": "アニメ『僕のヒーローアカデミア』のコラボカフェが原宿のBOX cafe&spaceキュープラザ原宿3Fで開催。デクや爆豪をイメージしたメニューやオリジナルグッズを展開。",
-   "collected_at": "2026-11-21",
-   "id": "0789473f4de5",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-12-15",
-    "source": null
    }
   },
   {
@@ -4910,7 +4837,7 @@
    "collected_at": "2026-11-19",
    "id": "fce06f402d19",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": null,
     "closed": null,
@@ -5456,37 +5383,6 @@
     "closed": null,
     "checked_at": "2026-12-04",
     "source": null
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
-   "name": "インスパイアードカフェ（『アベンジャーズ／ドゥームズデイ』公開記念）",
-   "area": "渋谷",
-   "address": "東京都渋谷区道玄坂1-12-2 渋谷エクセルホテル東急（渋谷マークシティ イースト棟）5階 ラウンジ「エスタシオン カフェ」",
-   "lat": 35.658218,
-   "lng": 139.698624,
-   "period": {
-    "start": "2026-12-04",
-    "end": "2026-12-20"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000004392.000005113.html"
-   ],
-   "summary": "映画『アベンジャーズ／ドゥームズデイ』公開記念の期間限定カフェ。スイーツプレート1種・ドリンク5種を提供し、対象メニュー注文で非売品限定グッズの抽選キャンペーンも実施。",
-   "collected_at": "2026-12-04",
-   "id": "627af507e884",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:30–22:00（L.O.21:30）／ラウンジ営業は9:00–22:00（L.O.21:30）",
-    "closed": "施設に準ずる",
-    "checked_at": "2026-12-05",
-    "source": "https://prtimes.jp/main/html/rd/p/000004392.000005113.html"
    }
   },
   {
