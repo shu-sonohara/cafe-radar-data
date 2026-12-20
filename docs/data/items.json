@@ -5982,10 +5982,11 @@
    },
    "confidence": "official",
    "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000124.000102430.html"
+    "https://prtimes.jp/main/html/rd/p/000000124.000102430.html",
+    "https://bestcalendar.jp/press/174064"
    ],
    "summary": "北海道発の人気ベーカリーチェーン「ペンギンベーカリー」の高田馬場店。",
-   "collected_at": "2026-12-17",
+   "collected_at": "2026-12-21",
    "id": "cb5231bfe593",
    "is_new": true,
    "freshness": 30,
@@ -6233,7 +6234,12 @@
    "id": "f1c80df2a369",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": "11:00–22:00",
+    "closed": "不定休",
+    "checked_at": "2026-12-21",
+    "source": "https://www.walkerplus.com/article/1453462/"
+   }
   },
   {
    "type": "new_cafe",
@@ -6258,7 +6264,12 @@
    "id": "0b21b76f28c6",
    "is_new": true,
    "freshness": 90,
-   "hours": null
+   "hours": {
+    "text": "10:00–21:00",
+    "closed": null,
+    "checked_at": "2026-12-21",
+    "source": "https://www.zaikei.co.jp/releases/3717760/"
+   }
   },
   {
    "type": "new_cafe",
