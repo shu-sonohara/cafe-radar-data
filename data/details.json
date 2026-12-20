@@ -76,6 +76,13 @@
   "note": "公式特設サイトに営業時間の記載なし",
   "source": null
  },
+ "0b21b76f28c6": {
+  "checked_at": "2026-12-21",
+  "closed": null,
+  "hours": "10:00–21:00",
+  "note": "定休日の記載なし",
+  "source": "https://www.zaikei.co.jp/releases/3717760/"
+ },
  "0b3296f33bc0": {
   "checked_at": "2026-12-17",
   "closed": "平日は提供なし",
@@ -1874,6 +1881,13 @@
   "hours": "物販 6:00–20:00 / カフェ 7:00–19:00",
   "note": "定休日の記載なし",
   "source": "https://prtimes.jp/main/html/rd/p/000000325.000067976.html"
+ },
+ "f1c80df2a369": {
+  "checked_at": "2026-12-21",
+  "closed": "不定休",
+  "hours": "11:00–22:00",
+  "note": "当面は事前予約制",
+  "source": "https://www.walkerplus.com/article/1453462/"
  },
  "f28796973bba": {
   "checked_at": "2026-11-01",

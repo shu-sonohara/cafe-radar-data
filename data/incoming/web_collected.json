@@ -8238,5 +8238,27 @@
   "summary": "チーズケーキ専門店「Mr. CHEESECAKE」のクリスマス限定ポップアップ。ピスタチオラズベリー・和栗モンブランなどホリデー限定フレーバーを販売。",
   "collected_at": "2026-12-18",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "ベーカリー"
+  ],
+  "name": "ペンギンベーカリー高田馬場店",
+  "area": "高田馬場",
+  "address": "東京都新宿区高田馬場2-1-2 TOHMA高田馬場",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-23",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://bestcalendar.jp/press/174064"
+  ],
+  "summary": "北海道発のベーカリーチェーン「ペンギンベーカリー」が高田馬場に出店。北海道産小麦を使った約70種類のパンを販売。",
+  "collected_at": "2026-12-21",
+  "id": ""
  }
 ]

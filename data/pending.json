@@ -1,5 +1,13 @@
 [
  {
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKQW5VdFRtSWw2bXJsS1NqaFV6Vm1ab0V0dEk5blFleEN5ZllhaHR6UGVtdXJfd001U0FZV1oxWkJtYUJvN3JMaGdMTGxEdGNYLWpMZkhUd09kOXFVekc0Rko0NVd5Y05TSlZNUHdmTQ?oc=5",
+  "title": "知るカフェ 電気通信大学店（仮称）",
+  "note": "【保留の再確認・3回目】PR TIMES原文（2026-08-04付）を再確認したが新情報なし。開設予定は引き続き2026年10月（電気通信大学キャンパスC棟1階、約60席、運営エンリッション）。実際の開店日・号室とも確定情報なし（初出 2026-11-23、再確認 2026-11-30・12-07・12-14・12-21）",
+  "first_seen": "2026-11-30",
+  "hold_until": "2026-12-28",
+  "attempts": 3
+ },
+ {
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HTE9tbFdLRGdoWGZUamlpaTB2N1ZfUGI3bDhMY0hRQndTa3FjckdoazNEZFhDLVhVMlBtd2ZENlc3THhwZlc3VVBBaUVMRXdCa3VzX041YTZ4NGRsZTdR?oc=5",
   "title": "ペンギンベーカリー高田馬場店",
   "note": "再確認2回目: WebSearchで住所・出店の有無とも依然未確認（運営会社・公式店舗一覧に高田馬場店の記載が見当たらない）。他店舗同様の食パン・ベーカリー業態と推測されるが一次情報なし。",
@@ -40,14 +48,6 @@
   "first_seen": "2026-11-24",
   "hold_until": "2026-12-15",
   "closed_at": "2026-12-15"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKQW5VdFRtSWw2bXJsS1NqaFV6Vm1ab0V0dEk5blFleEN5ZllhaHR6UGVtdXJfd001U0FZV1oxWkJtYUJvN3JMaGdMTGxEdGNYLWpMZkhUd09kOXFVekc0Rko0NVd5Y05TSlZNUHdmTQ?oc=5",
-  "title": "知るカフェ 電気通信大学店（仮称）",
-  "note": "開設予定は2026年10月（電気通信大学キャンパスC棟1階、約60席、運営エンリッション）。UEC公式ニュース一覧には『電気通信大学キャンパスに「知るカフェ」がオープン』という見出し（日付9月24日）が引き続き表示されるが、別検索では9月24日の裏付けが取れず、PR TIMES配信文は10月予定のまま。号室・実際の開店日とも確定情報なし（初出 2026-11-23、再確認 2026-11-30・12-07・12-14）",
-  "first_seen": "2026-11-30",
-  "hold_until": "2026-12-21",
-  "attempts": 2
  },
  {
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS0xtRjluOHotM0ZnNndDcUZmVkROcFV4b2FYMnduY2lBR0JMZ3dKNmlMYTlDQ3o4eGJ4LVVtN2VMUThYdVJuNjU1enNlRDJOTTdvbnNnVklmY1VjQVZFNEs2czhoQ0Ztb25jdE1RTHNpWnJaRjJ4TU1sLXJFRFFIZG5XdzQweFNfb0RVZm5B?oc=5",
@@ -103,6 +103,14 @@
   "note": "韓国大手コーヒーチェーン、12月24日新宿に日本1号店オープンと複数媒体が報道。WebSearchでは正確な住所・店舗名の表記が確認できなかった（新宿のみ判明）。公式サイト・SNSでの住所確認が必要。",
   "first_seen": "2026-12-17",
   "hold_until": "2026-12-24",
+  "attempts": 1
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wNThVcE5wNWZFa0swQnRUb3FVXzZkN0NRLW5idkJfTkZOTWRWN2NEd2x1M05DcmduaF90Z1NpbFhBU2hBTTBFb1hXRS1DNzZzN3dFakhpYkxfSEFGR2N5NmhkTDBOQ3E0VW1Z?oc=5",
+  "title": "GREEN SPRINGS 新規カフェ2店舗（2027年春予定）",
+  "note": "立飛ストラテジーラボ運営のGREEN SPRINGS（JR立川駅北口）で2027年春に新規ショップ複数が順次オープン予定とのPR TIMES配信（12/1付）。類似の前回リニューアル（2026年春）では詳細公開が3月頃だったため、今回も店舗名・住所は現時点で未公表とみられる。店舗名・住所とも確認できず",
+  "first_seen": "2026-12-21",
+  "hold_until": "2026-12-28",
   "attempts": 1
  }
 ]
