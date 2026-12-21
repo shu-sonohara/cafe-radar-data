@@ -147,11 +147,11 @@
   "source": "https://prtimes.jp/main/html/rd/p/000004407.000005113.html"
  },
  "1713d5515ea5": {
-  "checked_at": "2026-12-15",
+  "checked_at": "2026-12-22",
   "closed": null,
-  "hours": null,
-  "note": "再確認：公式サイト(tokyo-solamachi.jp)はWebFetchで403。会場(タワーヤード1F)の営業時間として見つかった情報は2025年12月期間の別ショップの古い掲載で、今期のものか未確認。",
-  "source": null
+  "hours": "10:00–21:00（施設に準ずる）",
+  "note": "",
+  "source": "https://www.tokyo-solamachi.jp/floor/"
  },
  "194145317edb": {
   "checked_at": "2026-11-19",
@@ -854,11 +854,11 @@
   "source": "https://www.gotokyo.org/jp/spot/66/index.html"
  },
  "6b136c6a64e8": {
-  "checked_at": "2026-12-15",
+  "checked_at": "2026-12-22",
   "closed": null,
-  "hours": null,
-  "note": "再確認：「motto cafe池袋店」は別業態「肉バル Bar&Grill motto池袋」と混同されやすく、公式の営業時間を確認できず。公式HP・公式Xでの告知待ち。",
-  "source": null
+  "hours": "店内利用 11:00–19:40（5枠入替制、最終枠18:20–19:40）／テイクアウト 12:10–20:00",
+  "note": "状況により日程・営業時間が変更/臨時休業の可能性あり",
+  "source": "https://horimiya.motto-cafe.com/tokyo"
  },
  "6c0da5654c92": {
   "checked_at": "2026-11-14",
@@ -1554,11 +1554,11 @@
   "source": null
  },
  "ca3abf3e7a57": {
-  "checked_at": "2026-11-29",
-  "closed": null,
-  "hours": null,
-  "note": "2026年12月21日開店前のため営業時間未公表。公式サイト・SNSにも記載なし",
-  "source": null
+  "checked_at": "2026-12-22",
+  "closed": "火曜",
+  "hours": "11:00–18:00",
+  "note": "",
+  "source": "https://www.fashionsnap.com/article/2026-12-18/sacai-cafe-s"
  },
  "ca48666cdd93": {
   "checked_at": "2026-11-30",

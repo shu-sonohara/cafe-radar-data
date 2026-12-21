@@ -11021,5 +11021,96 @@
   "summary": "バリスタが淹れるコーヒーと、旬の食材を使ったサンドイッチ・季節のショートケーキを提供するカフェ。運営は株式会社ピー・エス・コープ。",
   "collected_at": "2026-12-20",
   "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "mojojojo cafe",
+  "area": "新宿",
+  "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿8階 BOX cafe&space ルミネエスト新宿2号店",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2027-01-21",
+   "end": "2027-02-21"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.com/main/html/rd/p/000000344.000086964.html"
+  ],
+  "summary": "ぬいぐるみ作家・尾崎歩美さんのブランド「mojojojo」初のテーマカフェ。ネコ柄オムライスやぬいぐるみ顔のドーナツ、オリジナルグッズを販売。",
+  "collected_at": "2026-12-22",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ",
+   "パンケーキ"
+  ],
+  "name": "Eggs 'n Things 東京ソラマチ店",
+  "area": "押上",
+  "address": "東京都墨田区押上1-1-2 東京ソラマチ イーストヤード1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-22",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.com/main/html/rd/p/000000337.000012385.html"
+  ],
+  "summary": "ハワイ発ブレックファーストレストランの東京ソラマチ店。9:00〜22:00(L.O.21:00)営業。パンケーキ・エッグベネディクト・ロコモコ等を提供。",
+  "collected_at": "2026-12-22",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ",
+   "スイーツ"
+  ],
+  "name": "MILK TEA SERVICE HARAJUKU",
+  "area": "原宿",
+  "address": "東京都渋谷区神宮前3-25-15",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-22",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.fashionsnap.com/article/2026-12-07/beams-milk-tea-service-open/"
+  ],
+  "summary": "ミルクティー専門店「ミルクティーサービス」のブランド初単独店舗。ソフトクリームや焼き菓子も提供。10:00〜19:00。",
+  "collected_at": "2026-12-22",
+  "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "コーヒー"
+  ],
+  "name": "ドトールコーヒーショップ武蔵小杉店",
+  "area": "武蔵小杉",
+  "address": "神奈川県川崎市中原区小杉町3-264-3",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-11-18",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://musashikosugi.blog.shinobi.jp/Entry/7452"
+  ],
+  "summary": "セントア武蔵小杉とユニオンビルにまたがる構造の新店舗。約9年ぶりに武蔵小杉に「ドトール」が復活。",
+  "collected_at": "2026-12-22",
+  "id": ""
  }
 ]

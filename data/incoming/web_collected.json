@@ -8260,5 +8260,27 @@
   "summary": "北海道発のベーカリーチェーン「ペンギンベーカリー」が高田馬場に出店。北海道産小麦を使った約70種類のパンを販売。",
   "collected_at": "2026-12-21",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "コーヒー"
+  ],
+  "name": "タリーズコーヒー &TEA 武蔵小杉東急スクエア店",
+  "area": "武蔵小杉",
+  "address": "神奈川県川崎市中原区小杉町3-472 武蔵小杉東急スクエア1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-10-30",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://gourmet.watch.impress.co.jp/docs/news/2149721.html"
+  ],
+  "summary": "紅茶メニューを強化した「&TEA」業態の50店舗目。53席。川崎市中原区のクラフトビールも限定販売。",
+  "collected_at": "2026-12-22",
+  "id": ""
  }
 ]
