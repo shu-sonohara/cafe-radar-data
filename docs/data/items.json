@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22",
+ "updated_at": "2026-12-23",
  "items": [
   {
    "type": "new_cafe",
@@ -2869,7 +2869,7 @@
    "collected_at": "2026-09-06",
    "id": "490044f3a2c9",
    "is_new": false,
-   "freshness": 180,
+   "freshness": 365,
    "hours": {
     "text": "平日 9:00–17:00 / 休日 9:00–18:00",
     "closed": "不定休",
@@ -3213,8 +3213,8 @@
    "summary": "北海道発の焼きたてベーカリーが品川区に初出店。戸越銀座商店街の「八百久」跡地に9月23日オープン、北海道産小麦100%のパンを約80種類販売。",
    "collected_at": "2026-09-18",
    "id": "0f1a0d13b903",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "10:00–19:00（売り切れ次第終了）",
     "closed": "無休",
@@ -4744,7 +4744,7 @@
    "collected_at": "2026-11-17",
    "id": "47cc6dd8919a",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "平日 12:00–19:00 / 土日祝 10:00–20:00",
     "closed": null,
@@ -6019,7 +6019,7 @@
    "collected_at": "2026-12-18",
    "id": "4a524ae3df56",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "平日 11:00–20:00 / 土日祝 11:00–18:00",
     "closed": "不定休",
