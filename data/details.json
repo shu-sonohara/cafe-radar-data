@@ -237,6 +237,13 @@
   "note": "定休日は未確認",
   "source": "https://prtimes.jp/main/html/rd/p/000000184.000085701.html"
  },
+ "2855dbbea2eb": {
+  "checked_at": "2026-12-23",
+  "closed": "施設に準ずる",
+  "hours": "9:00–22:00（L.O.21:00）",
+  "note": "",
+  "source": "https://prtimes.com/main/html/rd/p/000000337.000012385.html"
+ },
  "28e6734863fa": {
   "checked_at": "2026-11-06",
   "closed": null,
@@ -315,10 +322,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000002.000183784.html"
  },
  "302f790bdf43": {
-  "checked_at": "2026-12-16",
+  "checked_at": "2026-12-23",
   "closed": null,
   "hours": null,
-  "note": "セレオ八王子公式サイトが見当たらず（cereo.jrcc.co.jpは名前解決不可）。1階フロア営業時間は今回もWebSearchで未発見（MUJI北館4Fの10:00-20:00等、他フロア情報のみ）",
+  "note": "セレオ八王子公式サイトが見当たらず（再確認でも同様）。1階フロア営業時間はWebSearchで未発見",
   "source": null
  },
  "313d7ed4df75": {
@@ -1651,6 +1658,13 @@
   "note": "",
   "source": "https://bestcalendar.jp/press/144161"
  },
+ "d42ae35caf7c": {
+  "checked_at": "2026-12-23",
+  "closed": null,
+  "hours": null,
+  "note": "公式店舗検索・求人情報で該当店の営業時間記載を確認できず",
+  "source": null
+ },
  "d491ccd37984": {
   "checked_at": "2026-11-06",
   "closed": null,
@@ -1742,6 +1756,13 @@
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000000016.000139902.html"
  },
+ "db686111aaeb": {
+  "checked_at": "2026-12-23",
+  "closed": null,
+  "hours": "10:00–19:00",
+  "note": "",
+  "source": "https://www.fashionsnap.com/article/2026-12-07/beams-milk-tea-service-open/"
+ },
  "dd5cae1d34be": {
   "checked_at": "2026-11-01",
   "closed": "無休",
@@ -1804,6 +1825,13 @@
   "hours": "9:00–20:00（L.O.19:30・変動あり）",
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000000061.000071067.html"
+ },
+ "e4d2d78670a9": {
+  "checked_at": "2026-12-23",
+  "closed": null,
+  "hours": null,
+  "note": "公式サイト(mojojojocafe.ltr-online.com)はJS描画で取得不可。プレスリリースにも記載なし",
+  "source": null
  },
  "e586a7a6d33a": {
   "checked_at": "2026-12-14",

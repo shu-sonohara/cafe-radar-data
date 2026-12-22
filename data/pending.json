@@ -1,5 +1,13 @@
 [
  {
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuQjVuaXdJWi01MmZsRFdvWi1VQWw0YmFwVGVDaWhqZWY4eER3enQyT2Z3elhrQXYxMFl1NFVIQl9aOGRORHhaaXZHLUZpVU5KQng1dGtMRdIBU0FVX3lxTE1Vb3JkSTY0ckxiblpVdWZwa0MtQ0xGejRQNEFjVE9aaVdYQkZ5V2dfTDV3UHltUmp0YUNWTXFqb2JlQ1hzeW9HN2JEamp1TGpraFpN?oc=5",
+  "title": "ザ・コーヒー 新宿御苑前",
+  "note": "【保留の再確認・3回目】日本1号店、2027年2月予定のまま。詳しい住所・開店日・店舗形態は未発表（enjoytokyo.jp再確認済み、新情報なし）",
+  "first_seen": "2026-12-10",
+  "hold_until": "2026-12-30",
+  "attempts": 3
+ },
+ {
   "url": "https://prtimes.jp/main/html/rd/p/000000005.000195359.html",
   "title": "Toaster! 元町店",
   "note": "【保留の再確認・2回目】PR TIMES再確認も新情報なし。住所確定(神奈川県横浜市中区山下町88番地 パークホームズ横濱山下町1F)、オープンは「2026年12月」のみで具体的日付未発表。WebSearchでも公式SNS等の新情報見つからず。（初出 2026-12-12）",
@@ -90,14 +98,6 @@
   "attempts": 2
  },
  {
-  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuQjVuaXdJWi01MmZsRFdvWi1VQWw0YmFwVGVDaWhqZWY4eER3enQyT2Z3elhrQXYxMFl1NFVIQl9aOGRORHhaaXZHLUZpVU5KQng1dGtMRdIBU0FVX3lxTE1Vb3JkSTY0ckxiblpVdWZwa0MtQ0xGejRQNEFjVE9aaVdYQkZ5V2dfTDV3UHltUmp0YUNWTXFqb2JlQ1hzeW9HN2JEamp1TGpraFpN?oc=5",
-  "title": "ザ・コーヒー 新宿御苑前",
-  "note": "日本1号店、2027年2月予定とだけ発表。詳しい住所・開店日・店舗形態は後日発表予定（enjoytokyo.jp記事確認済み）",
-  "first_seen": "2026-12-10",
-  "hold_until": "2026-12-23",
-  "attempts": 2
- },
- {
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KTEZWWE1lamg4V055M3BBT05ybWdZWjhVMk4zSkpOcW0teE8yVFQ5RGZSOWFWT0xwbnRjREkxVU1Tb1ppTEJkRmJFUDRDdmtIdUtqNTRGNHFDY0xtN3E5aFpnVWlMWWo5VUdUdGx0NTZpRk9halhoRDBqUVpVOU0?oc=5",
   "title": "COMPOSE COFFEE（コンポーズコーヒー）新宿店",
   "note": "韓国大手コーヒーチェーン、12月24日新宿に日本1号店オープンと複数媒体が報道。WebSearchでは正確な住所・店舗名の表記が確認できなかった（新宿のみ判明）。公式サイト・SNSでの住所確認が必要。",
@@ -111,6 +111,14 @@
   "note": "立飛ストラテジーラボ運営のGREEN SPRINGS（JR立川駅北口）で2027年春に新規ショップ複数が順次オープン予定とのPR TIMES配信（12/1付）。類似の前回リニューアル（2026年春）では詳細公開が3月頃だったため、今回も店舗名・住所は現時点で未公表とみられる。店舗名・住所とも確認できず",
   "first_seen": "2026-12-21",
   "hold_until": "2026-12-28",
+  "attempts": 1
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvM2dXOHlBS2pHVk9TTWNLS1RoQ1hRVnhLQ1U2UGxrMG1fMlA1NVprSVBTQ1ZEOGl3cThKckk5NVR0UkRHeUl4eFF2MXFUUzdmWEx0WXJXemZTdjF0QzFBTHJZVnhGaGlhdXZF?oc=5",
+  "title": "カフェ ラ・ボエム 吉祥寺",
+  "note": "住所確認済み（東京都武蔵野市吉祥寺本町2丁目14-27 T'S BRIGHTIA 吉祥寺2、運営:株式会社グローバルダイニング）。開業時期は『2027年3月』予定のみで具体的な開店日が未発表（gourmetpress.net確認）",
+  "first_seen": "2026-12-23",
+  "hold_until": "2026-12-30",
   "attempts": 1
  }
 ]

@@ -11112,5 +11112,28 @@
   "summary": "セントア武蔵小杉とユニオンビルにまたがる構造の新店舗。約9年ぶりに武蔵小杉に「ドトール」が復活。",
   "collected_at": "2026-12-22",
   "id": ""
+ },
+ {
+  "type": "event",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "SHIBUYA109 × Stray Kids WINTER CAFE STAND",
+  "area": "渋谷",
+  "address": "東京都渋谷区道玄坂2-29-1 SHIBUYA109渋谷店8F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2027-01-02",
+   "end": "2027-01-24"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://www.wwdjapan.com/articles/2577959"
+  ],
+  "summary": "SHIBUYA109渋谷店8階に、Stray Kidsとのコラボカフェ「WINTER CAFE STAND」が期間限定オープン。限定メニューは後日発表。",
+  "collected_at": "2026-12-23",
+  "id": ""
  }
 ]
