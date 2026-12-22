@@ -4093,10 +4093,10 @@
    "is_new": false,
    "freshness": null,
    "hours": {
-    "text": null,
+    "text": "10:00–21:00（施設に準ずる）",
     "closed": null,
-    "checked_at": "2026-12-15",
-    "source": null
+    "checked_at": "2026-12-22",
+    "source": "https://www.tokyo-solamachi.jp/floor/"
    }
   },
   {
@@ -5223,10 +5223,10 @@
    "is_new": true,
    "freshness": 30,
    "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-29",
-    "source": null
+    "text": "11:00–18:00",
+    "closed": "火曜",
+    "checked_at": "2026-12-22",
+    "source": "https://www.fashionsnap.com/article/2026-12-18/sacai-cafe-s"
    }
   },
   {
@@ -5712,7 +5712,7 @@
     "https://gourmet.watch.impress.co.jp/docs/news/2149721.html"
    ],
    "summary": "紅茶メニューを充実させた「&TEA」業態。地元ブルワリーのクラフトビールも限定提供。53席。",
-   "collected_at": "2026-12-12",
+   "collected_at": "2026-12-22",
    "id": "bb9148f091be",
    "is_new": true,
    "freshness": 90,
@@ -6241,6 +6241,109 @@
    }
   },
   {
+   "type": "popup",
+   "genre": [
+    "カフェ",
+    "コラボカフェ"
+   ],
+   "name": "mojojojo cafe",
+   "area": "新宿",
+   "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿8階 BOX cafe&space ルミネエスト新宿2号店",
+   "lat": 35.691784,
+   "lng": 139.700775,
+   "period": {
+    "start": "2027-01-21",
+    "end": "2027-02-21"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.com/main/html/rd/p/000000344.000086964.html"
+   ],
+   "summary": "ぬいぐるみ作家・尾崎歩美さんのブランド「mojojojo」初のテーマカフェ。ネコ柄オムライスやぬいぐるみ顔のドーナツ、オリジナルグッズを販売。",
+   "collected_at": "2026-12-22",
+   "id": "e4d2d78670a9",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "カフェ",
+    "パンケーキ"
+   ],
+   "name": "Eggs 'n Things 東京ソラマチ店",
+   "area": "押上",
+   "address": "東京都墨田区押上1-1-2 東京ソラマチ イーストヤード1階",
+   "lat": 35.710083,
+   "lng": 139.808609,
+   "period": {
+    "start": "2026-12-22",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.com/main/html/rd/p/000000337.000012385.html"
+   ],
+   "summary": "ハワイ発ブレックファーストレストランの東京ソラマチ店。9:00〜22:00(L.O.21:00)営業。パンケーキ・エッグベネディクト・ロコモコ等を提供。",
+   "collected_at": "2026-12-22",
+   "id": "2855dbbea2eb",
+   "is_new": true,
+   "freshness": 30,
+   "hours": null
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "カフェ",
+    "スイーツ"
+   ],
+   "name": "MILK TEA SERVICE HARAJUKU",
+   "area": "原宿",
+   "address": "東京都渋谷区神宮前3-25-15",
+   "lat": 35.671688,
+   "lng": 139.708008,
+   "period": {
+    "start": "2026-12-22",
+    "end": null
+   },
+   "confidence": "media",
+   "sources": [
+    "https://www.fashionsnap.com/article/2026-12-07/beams-milk-tea-service-open/"
+   ],
+   "summary": "ミルクティー専門店「ミルクティーサービス」のブランド初単独店舗。ソフトクリームや焼き菓子も提供。10:00〜19:00。",
+   "collected_at": "2026-12-22",
+   "id": "db686111aaeb",
+   "is_new": true,
+   "freshness": 30,
+   "hours": null
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "コーヒー"
+   ],
+   "name": "ドトールコーヒーショップ武蔵小杉店",
+   "area": "武蔵小杉",
+   "address": "神奈川県川崎市中原区小杉町3-264-3",
+   "lat": 35.57597,
+   "lng": 139.656281,
+   "period": {
+    "start": "2026-11-18",
+    "end": null
+   },
+   "confidence": "media",
+   "sources": [
+    "https://musashikosugi.blog.shinobi.jp/Entry/7452"
+   ],
+   "summary": "セントア武蔵小杉とユニオンビルにまたがる構造の新店舗。約9年ぶりに武蔵小杉に「ドトール」が復活。",
+   "collected_at": "2026-12-22",
+   "id": "d42ae35caf7c",
+   "is_new": true,
+   "freshness": 90,
+   "hours": null
+  },
+  {
    "type": "new_cafe",
    "genre": [
     "ベーカリー",
@@ -6682,10 +6785,10 @@
    "is_new": false,
    "freshness": null,
    "hours": {
-    "text": null,
+    "text": "店内利用 11:00–19:40（5枠入替制、最終枠18:20–19:40）／テイクアウト 12:10–20:00",
     "closed": null,
-    "checked_at": "2026-12-15",
-    "source": null
+    "checked_at": "2026-12-22",
+    "source": "https://horimiya.motto-cafe.com/tokyo"
    }
   },
   {
