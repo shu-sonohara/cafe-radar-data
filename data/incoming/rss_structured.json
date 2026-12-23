@@ -11135,5 +11135,28 @@
   "summary": "SHIBUYA109渋谷店8階に、Stray Kidsとのコラボカフェ「WINTER CAFE STAND」が期間限定オープン。限定メニューは後日発表。",
   "collected_at": "2026-12-23",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "季ららHarajuku",
+  "area": "原宿",
+  "address": "東京都渋谷区神宮前1-16-3 ルセーヌ館1F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-27",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.com/main/html/rd/p/000000002.000195998.html",
+   "https://bestcalendar.jp/press/174812"
+  ],
+  "summary": "横浜・関内発のクレープ食べ放題専門店「季らら」が原宿に出店。全26種類の生地・具材から選べるクレープを120分食べ放題で楽しめる。12月24〜26日プレオープン、12月27日グランドオープン。",
+  "collected_at": "2026-12-24",
+  "id": ""
  }
 ]

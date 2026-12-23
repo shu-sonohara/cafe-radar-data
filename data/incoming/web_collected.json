@@ -8305,5 +8305,49 @@
   "summary": "キャラクター「ちいかわ」のベーカリー常設店。大丸東京店地下1階に初出店、店舗限定パンセットやグッズを販売。10時〜20時。",
   "collected_at": "2026-12-23",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "コーヒー"
+  ],
+  "name": "プロント珈琲庭園 nonowa国立WEST店",
+  "area": "国立",
+  "address": "東京都国立市北1-14-17 nonowa国立WEST",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-15",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://www.ryutsuu.biz/store/s111612.html"
+  ],
+  "summary": "プロントがフルサービス型の新業態「珈琲庭園」を国立駅nonowa口直結のnonowa国立WESTにオープン。49席（テーブル42・カウンター7）。",
+  "collected_at": "2026-12-24",
+  "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "POP IN SAND（横浜赤レンガ倉庫）",
+  "area": "横浜",
+  "address": "神奈川県横浜市中区新港1-1 横浜赤レンガ倉庫2号館1階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-12-14",
+   "end": "2027-01-11"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://www.enjoytokyo.jp/event/2096813/"
+  ],
+  "summary": "横浜バニラの新ブランド「POP IN SAND」が神奈川初のポップアップストアを開催。ハローキティとのコラボ商品も販売。",
+  "collected_at": "2026-12-24",
+  "id": ""
  }
 ]
