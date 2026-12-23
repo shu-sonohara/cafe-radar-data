@@ -4343,7 +4343,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-16",
+    "checked_at": "2026-12-23",
     "source": null
    }
   },
@@ -5184,7 +5184,8 @@
     "https://chiikawabakery.jp/",
     "https://www.fashion-press.net/news/153963",
     "https://www.walkerplus.com/article/1462850/",
-    "https://gourmet.watch.impress.co.jp/docs/news/2160414.html"
+    "https://gourmet.watch.impress.co.jp/docs/news/2160414.html",
+    "https://matcha-jp.com/jp/28015"
    ],
    "summary": "東京駅直結の大丸東京店地下1階に「ちいかわベーカリー mini」が初出店。ちいかわ・ハチワレ・うさぎの顔パン3種セットやオリジナルグッズを展開する。",
    "collected_at": "2026-12-10",
@@ -6264,7 +6265,12 @@
    "id": "e4d2d78670a9",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-23",
+    "source": null
+   }
   },
   {
    "type": "new_cafe",
@@ -6290,7 +6296,12 @@
    "id": "2855dbbea2eb",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": "9:00–22:00（L.O.21:00）",
+    "closed": "施設に準ずる",
+    "checked_at": "2026-12-23",
+    "source": "https://prtimes.com/main/html/rd/p/000000337.000012385.html"
+   }
   },
   {
    "type": "new_cafe",
@@ -6316,7 +6327,12 @@
    "id": "db686111aaeb",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": "10:00–19:00",
+    "closed": null,
+    "checked_at": "2026-12-23",
+    "source": "https://www.fashionsnap.com/article/2026-12-07/beams-milk-tea-service-open/"
+   }
   },
   {
    "type": "new_cafe",
@@ -6341,6 +6357,37 @@
    "id": "d42ae35caf7c",
    "is_new": true,
    "freshness": 90,
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-23",
+    "source": null
+   }
+  },
+  {
+   "type": "event",
+   "genre": [
+    "カフェ",
+    "コラボカフェ"
+   ],
+   "name": "SHIBUYA109 × Stray Kids WINTER CAFE STAND",
+   "area": "渋谷",
+   "address": "東京都渋谷区道玄坂2-29-1 SHIBUYA109渋谷店8F",
+   "lat": 35.659466,
+   "lng": 139.698898,
+   "period": {
+    "start": "2027-01-02",
+    "end": "2027-01-24"
+   },
+   "confidence": "media",
+   "sources": [
+    "https://www.wwdjapan.com/articles/2577959"
+   ],
+   "summary": "SHIBUYA109渋谷店8階に、Stray Kidsとのコラボカフェ「WINTER CAFE STAND」が期間限定オープン。限定メニューは後日発表。",
+   "collected_at": "2026-12-23",
+   "id": "003e71af4c58",
+   "is_new": false,
+   "freshness": null,
    "hours": null
   },
   {
