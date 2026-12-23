@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23",
+ "updated_at": "2026-12-24",
  "items": [
   {
    "type": "new_cafe",
@@ -1413,38 +1413,6 @@
   {
    "type": "new_cafe",
    "genre": [
-    "カフェ",
-    "スイーツ",
-    "パンケーキ"
-   ],
-   "name": "DIGS（ディグス）",
-   "area": "新宿",
-   "address": "東京都新宿区新宿4-1-7",
-   "lat": 35.688671,
-   "lng": 139.702438,
-   "period": {
-    "start": "2025-12-23",
-    "end": null
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000002318.000011498.html"
-   ],
-   "summary": "ベイクルーズが食とカルチャーの新拠点ビル「DIGS」を新宿にオープン。1階にブーランジェリー「BOUL'ANGE」、2階にブランチカフェ「FLIPPER'S」、3階に新業態レストランが入居する複合施設。",
-   "collected_at": "2026-08-22",
-   "id": "7a25886d4900",
-   "is_new": false,
-   "freshness": 365,
-   "hours": {
-    "text": "BOUL'ANGE 8:00–20:00 / FLIPPER'S 9:00–20:00（L.O.19:00）",
-    "closed": null,
-    "checked_at": "2026-11-14",
-    "source": "https://prtimes.jp/main/html/rd/p/000002318.000011498.html"
-   }
-  },
-  {
-   "type": "new_cafe",
-   "genre": [
     "スイーツ",
     "カフェ"
    ],
@@ -2258,37 +2226,6 @@
     "closed": null,
     "checked_at": "2026-12-04",
     "source": null
-   }
-  },
-  {
-   "type": "new_cafe",
-   "genre": [
-    "パンケーキ",
-    "カフェ"
-   ],
-   "name": "FLIPPER'S 新宿店",
-   "area": "新宿",
-   "address": "東京都新宿区新宿4-1-7 DIGS 2階",
-   "lat": 35.688671,
-   "lng": 139.702438,
-   "period": {
-    "start": "2025-12-23",
-    "end": null
-   },
-   "confidence": "media",
-   "sources": [
-    "https://www.enjoytokyo.jp/news/204614/"
-   ],
-   "summary": "“奇跡のパンケーキ”で人気の「フリッパーズ」が、食の新拠点「DIGS」2階に新宿店を2025年12月23日オープン。個室を備えたゆったりとした空間が特徴。",
-   "collected_at": "2026-08-29",
-   "id": "d976ad4c617a",
-   "is_new": false,
-   "freshness": 365,
-   "hours": {
-    "text": "9:00–20:00（L.O.18:30）",
-    "closed": null,
-    "checked_at": "2026-12-10",
-    "source": "https://www.digs-shinjuku.com/"
    }
   },
   {
