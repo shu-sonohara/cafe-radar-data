@@ -4829,11 +4829,12 @@
     "start": "2026-12-15",
     "end": null
    },
-   "confidence": "media",
+   "confidence": "official",
    "sources": [
     "https://www.watch.impress.co.jp/docs/news/2156663.html",
     "https://www.haveagood-holiday.com/ko/articles/pronto-coffee-garden-nonowa-kunitachi-opening",
-    "https://www.haveagood-holiday.com/en/articles/pronto-coffee-garden-nonowa-kunitachi-opening"
+    "https://www.haveagood-holiday.com/en/articles/pronto-coffee-garden-nonowa-kunitachi-opening",
+    "https://www.ryutsuu.biz/store/s111612.html"
    ],
    "summary": "プロントの新業態「珈琲庭園」1号店。注文ごとに豆を挽くフルサービス型で、JR国立駅直結のnonowa国立WESTに12月15日オープン。",
    "collected_at": "2026-12-02",
@@ -6325,6 +6326,37 @@
    "id": "003e71af4c58",
    "is_new": false,
    "freshness": null,
+   "hours": {
+    "text": "10:00–21:00（施設に準ずる）",
+    "closed": "施設に準ずる（1月1日休館）",
+    "checked_at": "2026-12-24",
+    "source": "https://www.gotokyo.org/jp/spot/66/index.html"
+   }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "季ららHarajuku",
+   "area": "原宿",
+   "address": "東京都渋谷区神宮前1-16-3 ルセーヌ館1F",
+   "lat": 35.67136,
+   "lng": 139.704224,
+   "period": {
+    "start": "2026-12-27",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.com/main/html/rd/p/000000002.000195998.html",
+    "https://bestcalendar.jp/press/174812"
+   ],
+   "summary": "横浜・関内発のクレープ食べ放題専門店「季らら」が原宿に出店。全26種類の生地・具材から選べるクレープを120分食べ放題で楽しめる。12月24〜26日プレオープン、12月27日グランドオープン。",
+   "collected_at": "2026-12-24",
+   "id": "df4c62a15dea",
+   "is_new": true,
+   "freshness": 30,
    "hours": null
   },
   {
@@ -7174,6 +7206,31 @@
     "checked_at": "2026-12-19",
     "source": null
    }
+  },
+  {
+   "type": "popup",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "POP IN SAND（横浜赤レンガ倉庫）",
+   "area": "横浜",
+   "address": "神奈川県横浜市中区新港1-1 横浜赤レンガ倉庫2号館1階",
+   "lat": 35.451965,
+   "lng": 139.643311,
+   "period": {
+    "start": "2026-12-14",
+    "end": "2027-01-11"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://www.enjoytokyo.jp/event/2096813/"
+   ],
+   "summary": "横浜バニラの新ブランド「POP IN SAND」が神奈川初のポップアップストアを開催。ハローキティとのコラボ商品も販売。",
+   "collected_at": "2026-12-24",
+   "id": "7f7797ec9c14",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
   }
  ]
 }
