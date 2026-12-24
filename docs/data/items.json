@@ -6327,6 +6327,37 @@
    "id": "df4c62a15dea",
    "is_new": true,
    "freshness": 30,
+   "hours": {
+    "text": "10:30–22:00",
+    "closed": null,
+    "checked_at": "2026-12-25",
+    "source": "https://bestcalendar.jp/press/174812"
+   }
+  },
+  {
+   "type": "popup",
+   "genre": [
+    "カフェ",
+    "コラボカフェ"
+   ],
+   "name": "「ディズニー マリー」OH MY CAFE（BOX cafe&space GEMS渋谷店）",
+   "area": "渋谷",
+   "address": "東京都渋谷区渋谷3丁目27-11 GEMS渋谷3階",
+   "lat": 35.655605,
+   "lng": 139.704498,
+   "period": {
+    "start": "2027-01-15",
+    "end": "2027-02-28"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://www.zaikei.co.jp/releases/3781830/"
+   ],
+   "summary": "ディズニー映画『おしゃれキャット』のマリーをテーマにしたコラボカフェがBOX cafe&space GEMS渋谷店にて2027年1月15日〜2月28日開催。パリのお屋敷をイメージしたピンク基調のメニュー・グッズを展開（大阪・愛知でも同時開催）。",
+   "collected_at": "2026-12-25",
+   "id": "aca08ab183e9",
+   "is_new": false,
+   "freshness": null,
    "hours": null
   },
   {
@@ -7200,7 +7231,12 @@
    "id": "7f7797ec9c14",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": "11:00–20:00（施設に準ずる）",
+    "closed": null,
+    "checked_at": "2026-12-25",
+    "source": "https://www.yokohama-akarenga.jp/"
+   }
   }
  ]
 }
