@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24",
+ "updated_at": "2026-12-25",
  "items": [
   {
    "type": "new_cafe",
@@ -3247,8 +3247,8 @@
    "summary": "レトロフューチャーな宇宙船をイメージしたカルチャーカフェ「07-MODULE」が中野駅南改札より徒歩5分の場所に2026年9月25日グランドオープン。カフェ・バー利用のほか推し活やコラボカフェ、ポップアップ利用にも対応する。",
    "collected_at": "2026-09-20",
    "id": "e987631f146f",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "10:00–23:00（日〜木22:00）",
     "closed": null,
@@ -6056,36 +6056,6 @@
     "closed": null,
     "checked_at": "2026-12-20",
     "source": "https://travel.watch.impress.co.jp/docs/news/2165992.html"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "スイーツ"
-   ],
-   "name": "クレープショップ（キッザニア東京）",
-   "area": "豊洲",
-   "address": "東京都江東区豊洲2-4-9 アーバンドック ららぽーと豊洲1 ノースポート3F",
-   "lat": 35.6563,
-   "lng": 139.792923,
-   "period": {
-    "start": "2026-12-11",
-    "end": "2026-12-24"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://prtimes.com/main/html/rd/p/000000451.000078157.html"
-   ],
-   "summary": "こどもの職業・社会体験施設「キッザニア東京」内の期間限定パビリオン。トッピングを選んでオリジナルクレープを作る体験。",
-   "collected_at": "2026-12-19",
-   "id": "d809f0040a1f",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "第1部 9:00–15:00 / 第2部 16:00–21:00（キッザニア東京に準ずる、入替制）",
-    "closed": "不定休（施設に準ずる）",
-    "checked_at": "2026-12-20",
-    "source": "https://www.walkerplus.com/spot/ar0313s03708/data.html"
    }
   },
   {
