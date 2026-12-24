@@ -1014,6 +1014,13 @@
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000000008.000188003.html"
  },
+ "7f7797ec9c14": {
+  "checked_at": "2026-12-25",
+  "closed": null,
+  "hours": "11:00–20:00（施設に準ずる）",
+  "note": "",
+  "source": "https://www.yokohama-akarenga.jp/"
+ },
  "7f8361be1752": {
   "checked_at": "2026-11-03",
   "closed": null,
@@ -1783,6 +1790,13 @@
   "hours": null,
   "note": "アニメイトカフェスタンド池袋4号店の現行営業時間が確認できず",
   "source": null
+ },
+ "df4c62a15dea": {
+  "checked_at": "2026-12-25",
+  "closed": null,
+  "hours": "10:30–22:00",
+  "note": "",
+  "source": "https://bestcalendar.jp/press/174812"
  },
  "dfcf120c3df5": {
   "checked_at": "2026-11-12",
