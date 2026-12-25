@@ -4937,7 +4937,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "source": null
    }
   },
@@ -5220,7 +5220,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-19",
+    "checked_at": "2026-12-26",
     "source": null
    }
   },
@@ -6097,10 +6097,11 @@
    },
    "confidence": "official",
    "sources": [
-    "https://prtimes.com/main/html/rd/p/000000344.000086964.html"
+    "https://prtimes.com/main/html/rd/p/000000344.000086964.html",
+    "https://www.haveagood-holiday.com/en/articles/mojojojo-cafe-shinjuku-lumine-est-2027"
    ],
    "summary": "ぬいぐるみ作家・尾崎歩美さんのブランド「mojojojo」初のテーマカフェ。ネコ柄オムライスやぬいぐるみ顔のドーナツ、オリジナルグッズを販売。",
-   "collected_at": "2026-12-22",
+   "collected_at": "2026-12-26",
    "id": "e4d2d78670a9",
    "is_new": false,
    "freshness": null,
@@ -6287,6 +6288,62 @@
    "summary": "ディズニー映画『おしゃれキャット』のマリーをテーマにしたコラボカフェがBOX cafe&space GEMS渋谷店にて2027年1月15日〜2月28日開催。パリのお屋敷をイメージしたピンク基調のメニュー・グッズを展開（大阪・愛知でも同時開催）。",
    "collected_at": "2026-12-25",
    "id": "aca08ab183e9",
+   "is_new": false,
+   "freshness": null,
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-26",
+    "source": null
+   }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "ベーカリー"
+   ],
+   "name": "THE NEXTT BAKERY",
+   "area": "立川",
+   "address": "東京都立川市曙町2-40-15 THE NEXTT HOTEL 1F",
+   "lat": 35.701672,
+   "lng": 139.413696,
+   "period": {
+    "start": "2027-03-01",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.com/main/html/rd/p/000000020.000117815.html"
+   ],
+   "summary": "立飛ホスピタリティマネジメントが運営する「THE NEXTT HOTEL」1階に、株式会社MOTHERSが運営するベーカリー「THE NEXTT BAKERY」が2027年3月1日開業。営業時間6:30〜19:00、57席。",
+   "collected_at": "2026-12-26",
+   "id": "4469bc3634fd",
+   "is_new": true,
+   "freshness": 30,
+   "hours": null
+  },
+  {
+   "type": "popup",
+   "genre": [
+    "カフェ",
+    "コラボカフェ"
+   ],
+   "name": "ユーリ!!! on ICE -VICTOR'S TABLE-",
+   "area": "銀座",
+   "address": "東京都中央区銀座2丁目3-6 銀座並木通りビル3階",
+   "lat": 35.674278,
+   "lng": 139.766144,
+   "period": {
+    "start": "2027-01-08",
+    "end": "2027-02-01"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.com/main/html/rd/p/000000347.000086964.html"
+   ],
+   "summary": "「THE SCENE TABLE GINZA」にて『ユーリ!!! on ICE』テーマカフェ「VICTOR'S TABLE」が2027年1月8日〜2月1日開催。ヴィクトルの軌跡をテーマにしたメニューを提供。",
+   "collected_at": "2026-12-26",
+   "id": "35daa7ce7584",
    "is_new": false,
    "freshness": null,
    "hours": null
