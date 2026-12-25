@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25",
+ "updated_at": "2026-12-26",
  "items": [
   {
    "type": "new_cafe",
@@ -2377,8 +2377,7 @@
    "confidence": "official",
    "sources": [
     "https://prtimes.jp/main/html/rd/p/000000454.000036259.html",
-    "https://toyosu.tokyo/cafe/odaiba-r-o-star-seaside-terrace-open-info/",
-    "https://www.bondish.co.jp/post/charactercafe-rilakkuma"
+    "https://toyosu.tokyo/cafe/odaiba-r-o-star-seaside-terrace-open-info/"
    ],
    "summary": "東京湾を望むカフェ&バー。自家焙煎コーヒーやサンドイッチ、彩り豊かなワンプレートランチを提供。お台場海浜公園・自由の女神像・レインボーブリッジを望む大きな窓が特徴。",
    "collected_at": "2026-09-02",
@@ -3778,43 +3777,6 @@
    }
   },
   {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "スイーツ",
-    "コラボカフェ"
-   ],
-   "name": "Café Swarovski",
-   "area": "銀座",
-   "address": "東京都中央区銀座8丁目9-15 ジュエルボックス銀座2階",
-   "lat": 35.667984,
-   "lng": 139.761826,
-   "period": {
-    "start": "2026-10-28",
-    "end": "2026-12-25"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000141.000007029.html",
-    "https://matcha-jp.com/jp/27854",
-    "https://www.swarovski.com/en-JP/s-cafe-swarovski-ginza",
-    "https://www.wwdjapan.com/?p=2532364",
-    "https://co-trip.jp/article/738563",
-    "https://www.wwdjapan.com/articles/2532364"
-   ],
-   "summary": "スワロフスキー銀座2階に期間限定カフェ「Café Swarovski」がオープン。パティシエ江藤英樹氏監修のスイーツやNespressoコーヒー、モクテルなどを提供。予約優先・90分制。",
-   "collected_at": "2026-12-11",
-   "id": "4baf8b4df55a",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:00–20:00（フードL.O.19:00・ドリンクL.O.19:30）",
-    "closed": "期間中無休",
-    "checked_at": "2026-11-08",
-    "source": "https://prtimes.jp/main/html/rd/p/000000141.000007029.html"
-   }
-  },
-  {
    "type": "new_cafe",
    "genre": [
     "カフェ"
@@ -4626,37 +4588,6 @@
     "closed": null,
     "checked_at": "2026-12-12",
     "source": "https://media.jreast.co.jp/articles/3134"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "カフェ"
-   ],
-   "name": "東京シティビュー カフェスタンド",
-   "area": "六本木",
-   "address": "東京都港区六本木6-10-1",
-   "lat": 35.660206,
-   "lng": 139.729202,
-   "period": {
-    "start": "2026-11-13",
-    "end": "2026-12-25"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://art-view.roppongihills.com/jp/cafe-restaurant/news/2026/11/9147/",
-    "https://tcv.roppongihills.com/jp/"
-   ],
-   "summary": "六本木ヒルズ森タワー52階・東京シティビュー スカイギャラリー3に期間限定カフェスタンドがオープン（運営：ソルト・コンソーシアム株式会社）。クリスマス限定ドリンク「サンタの贈り物 ストロベリー&抹茶オレ」「クリスマスインアレッド」（各820円）、12月1日〜31日限定「ホリデーマカロン」（700円）を提供。",
-   "collected_at": "2026-11-14",
-   "id": "843d00c4c50a",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "10:30–22:00（L.O.21:30）",
-    "closed": null,
-    "checked_at": "2026-11-15",
-    "source": "https://art-view.roppongihills.com/jp/cafe-restaurant/news/2026/11/9147/"
    }
   },
   {
@@ -5928,7 +5859,7 @@
    "collected_at": "2026-12-17",
    "id": "a60e285001f7",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "7:00–22:00",
     "closed": null,
@@ -6871,36 +6802,6 @@
    }
   },
   {
-   "type": "event",
-   "genre": [
-    "スイーツ"
-   ],
-   "name": "絵本の中のクリスマスマーケット in 東京スカイツリータウン",
-   "area": "押上/東京スカイツリータウン",
-   "address": "東京都墨田区押上1-1-2 東京スカイツリータウン 4階スカイアリーナ",
-   "lat": 35.710083,
-   "lng": 139.808609,
-   "period": {
-    "start": "2026-11-05",
-    "end": "2026-12-25"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://www.enjoytokyo.jp/event/2000823/"
-   ],
-   "summary": "絵本をテーマにしたヨーロッパ式クリスマスマーケット。全長約4メートルの巨大シュトレンの入刀式や、バウムクーヘン・デザートピザ・グリューワイン等を提供。営業時間11:00〜22:00(L.O.21:00)、入場無料。",
-   "collected_at": "2026-11-05",
-   "id": "6878c5a3290c",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:00–22:00（L.O.21:00）",
-    "closed": null,
-    "checked_at": "2026-11-08",
-    "source": "https://www.enjoytokyo.jp/event/2000823/"
-   }
-  },
-  {
    "type": "new_cafe",
    "genre": [
     "スイーツ"
@@ -6935,67 +6836,6 @@
    "genre": [
     "スイーツ"
    ],
-   "name": "東武百貨店 池袋店 Christmas Market2026",
-   "area": "池袋",
-   "address": "東京都豊島区西池袋1-1-25 東武百貨店池袋店 8階スカイデッキ広場",
-   "lat": 35.729939,
-   "lng": 139.71051,
-   "period": {
-    "start": "2026-11-07",
-    "end": "2026-12-25"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://aumo.jp/articles/5614489"
-   ],
-   "summary": "東武百貨店池袋店8階屋上「スカイデッキ広場」で開催するクリスマスマーケット（11/7〜12/25）。フード＆ドリンクブース6店（スイーツブース含む）、BBQプランやスモア作り体験あり、予約不要。",
-   "collected_at": "2026-11-19",
-   "id": "d564187b1583",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:00–21:00（フードL.O.20:00・ドリンクL.O.20:30）",
-    "closed": null,
-    "checked_at": "2026-11-11",
-    "source": "https://aumo.jp/articles/5614489"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "コラボカフェ",
-    "カフェ"
-   ],
-   "name": "『夢色パティシエール』×あっとほぉーむカフェ",
-   "area": "秋葉原",
-   "address": "東京都千代田区外神田1-7-6 AKIBAカルチャーズZONE 5階",
-   "lat": 35.699642,
-   "lng": 139.770294,
-   "period": {
-    "start": "2026-11-20",
-    "end": "2026-12-25"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://bestcalendar.jp/press/162722"
-   ],
-   "summary": "「夢色パティシエール」とあっとほぉーむカフェ秋葉原店のコラボカフェ。フードまたはデザート注文でステッカー、ドリンク注文でコースターが1枚ずつ付く(全4種ランダム)。",
-   "collected_at": "2026-11-11",
-   "id": "8864596dd7e2",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "平日11:00–22:00 / 土日祝10:00–22:00",
-    "closed": null,
-    "checked_at": "2026-11-12",
-    "source": "https://www.timeout.jp/tokyo/ja/レストラン/athomecafe-akibacultureszoneten"
-   }
-  },
-  {
-   "type": "event",
-   "genre": [
-    "スイーツ"
-   ],
    "name": "フェスティブアフタヌーンティー（ヒルトン東京お台場 Captain's Bar&Lounge）",
    "area": "お台場",
    "address": "東京都港区台場1丁目9-1 ヒルトン東京お台場3階",
@@ -7021,37 +6861,6 @@
     "closed": null,
     "checked_at": "2026-11-13",
     "source": "https://bestcalendar.jp/press/159925"
-   }
-  },
-  {
-   "type": "event",
-   "genre": [
-    "スイーツ"
-   ],
-   "name": "東京クリスマスマーケット2026 新豊洲",
-   "area": "新豊洲",
-   "address": "東京都江東区豊洲6-4",
-   "lat": 35.647259,
-   "lng": 139.785629,
-   "period": {
-    "start": "2026-11-20",
-    "end": "2026-12-25"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://bestcalendar.jp/press/163991",
-    "https://report.iko-yo.net/articles/33678"
-   ],
-   "summary": "湾岸エリア初開催のクリスマスマーケット。ゆりかもめ新豊洲駅から徒歩2分。高さ約14mのクリスマスピラミッドが目印。プレッツェル・グリューワイン・チュロスなどのグルメブースが出店。",
-   "collected_at": "2026-11-20",
-   "id": "fc9021e06b0e",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:00–21:30（初日11/20のみ16:00–21:30、最終入場20:30・L.O.21:00）",
-    "closed": null,
-    "checked_at": "2026-11-21",
-    "source": "https://bestcalendar.jp/press/163991"
    }
   },
   {
@@ -7176,36 +6985,6 @@
     "closed": null,
     "checked_at": "2026-12-10",
     "source": "https://bestcalendar.jp/press/165088"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "スイーツ"
-   ],
-   "name": "Mr. CHEESECAKE YOUR CITY（横浜高島屋）",
-   "area": "横浜",
-   "address": "神奈川県横浜市西区南幸1-6-31 横浜髙島屋 地下1階 Foodies' Port2",
-   "lat": 35.466022,
-   "lng": 139.620453,
-   "period": {
-    "start": "2026-12-16",
-    "end": "2026-12-25"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://news.allabout.co.jp/articles/o/87914/"
-   ],
-   "summary": "チーズケーキ専門店「Mr. CHEESECAKE」のクリスマス限定ポップアップ。ピスタチオラズベリー・和栗モンブランなどホリデー限定フレーバーを販売。",
-   "collected_at": "2026-12-18",
-   "id": "c80066ee10d0",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-12-19",
-    "source": null
    }
   },
   {
