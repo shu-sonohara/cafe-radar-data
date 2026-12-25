@@ -266,10 +266,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000002605.000011305.html"
  },
  "29c46d58c3e0": {
-  "checked_at": "2026-12-19",
+  "checked_at": "2026-12-26",
   "closed": null,
   "hours": null,
-  "note": "GEMS渋谷公式サイトの現況確認不可、BOX cafe&space公式にも店舗別営業時間の記載なし（3回目の確認）",
+  "note": "4回目の確認。GEMS渋谷公式（gems-shibuya.comはブログ形式で施設情報なし）・BOX cafe&space公式とも店舗別営業時間の記載なし。Time Out Tokyo等の非公式サイトの施設営業時間は出典として不採用",
   "source": null
  },
  "2aa3d112d5cf": {
@@ -1071,10 +1071,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000010.000165013.html"
  },
  "8700fae918d2": {
-  "checked_at": "2026-12-19",
+  "checked_at": "2026-12-26",
   "closed": null,
   "hours": null,
-  "note": "グランドスケープ池袋（旧キュープラザ池袋）公式に営業時間記載なし、BOX cafe&space公式にも記載なし（3回目の確認）",
+  "note": "4回目の確認。グランドスケープ池袋の公式サイトが見つからず、施設営業時間は媒体間で食い違う（11-23時 or 店舗毎に21-23時閉店）ため不採用。BOX cafe&space公式にも店舗別記載なし",
   "source": null
  },
  "8728b4cd8194": {
@@ -1363,6 +1363,13 @@
   "hours": "平日 7:00–21:00 / 土日祝 8:00–18:00",
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000002269.000002734.html"
+ },
+ "aca08ab183e9": {
+  "checked_at": "2026-12-26",
+  "closed": null,
+  "hours": null,
+  "note": "開店前（2027-01-15開始）で未公表。公式サイト(ohmycafe.jp)・特設サイト(cat2027-ohmycafe.ltr-online.com)はJS描画で詳細取得不可",
+  "source": null
  },
  "ae9a3357c619": {
   "checked_at": "2026-12-11",

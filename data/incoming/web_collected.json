@@ -8349,5 +8349,28 @@
   "summary": "横浜バニラの新ブランド「POP IN SAND」が神奈川初のポップアップストアを開催。ハローキティとのコラボ商品も販売。",
   "collected_at": "2026-12-24",
   "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "mojojojo cafe（ルミネエスト新宿）",
+  "area": "新宿",
+  "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿8階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2027-01-21",
+   "end": "2027-02-21"
+  },
+  "confidence": "unverified",
+  "sources": [
+   "https://www.haveagood-holiday.com/en/articles/mojojojo-cafe-shinjuku-lumine-est-2027"
+  ],
+  "summary": "ぬいぐるみブランド「mojojojo」初のカフェが「BOX cafe&space ルミネエスト新宿2号店」にて2027年1月21日〜2月21日開催。レトロアメリカン風メニューを提供。",
+  "collected_at": "2026-12-26",
+  "id": ""
  }
 ]
