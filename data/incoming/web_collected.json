@@ -8372,5 +8372,29 @@
   "summary": "ぬいぐるみブランド「mojojojo」初のカフェが「BOX cafe&space ルミネエスト新宿2号店」にて2027年1月21日〜2月21日開催。レトロアメリカン風メニューを提供。",
   "collected_at": "2026-12-26",
   "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "ディズニー「マリー」OH MY CAFE 渋谷",
+  "area": "渋谷",
+  "address": "東京都渋谷区渋谷3丁目27-11 GEMS渋谷3階 BOX cafe&space",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2027-01-15",
+   "end": "2027-02-28"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://premium.gamepedia.jp/hobby/archives/322300",
+   "https://bestcalendar.jp/press/176069"
+  ],
+  "summary": "『おしゃれキャット』のマリーをテーマにした期間限定コラボカフェ。事前予約制で、来店特典としてホログラムマルチケース(全3種)がランダムで1枚もらえる。",
+  "collected_at": "2026-12-27",
+  "id": ""
  }
 ]
