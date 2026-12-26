@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26",
+ "updated_at": "2026-12-27",
  "items": [
   {
    "type": "new_cafe",
@@ -4426,7 +4426,7 @@
    "collected_at": "2026-11-08",
    "id": "2f276fab2c3d",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "月〜金 7:30–22:00 / 土 8:00–22:00 / 日・祝 8:00–21:00",
     "closed": null,
@@ -6042,7 +6042,7 @@
    "collected_at": "2026-12-20",
    "id": "f1c80df2a369",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "11:00–22:00",
     "closed": "不定休",
