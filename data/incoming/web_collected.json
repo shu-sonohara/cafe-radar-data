@@ -8396,5 +8396,28 @@
   "summary": "『おしゃれキャット』のマリーをテーマにした期間限定コラボカフェ。事前予約制で、来店特典としてホログラムマルチケース(全3種)がランダムで1枚もらえる。",
   "collected_at": "2026-12-27",
   "id": ""
+ },
+ {
+  "type": "event",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "mojojojo cafe 新宿",
+  "area": "新宿",
+  "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿8階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2027-01-21",
+   "end": "2027-02-21"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://bestcalendar.jp/press/175436"
+  ],
+  "summary": "ぬいぐるみ作家・尾崎歩美氏のブランドによる初のテーマカフェ。BOX cafe&space ルミネエスト新宿2号店で開催、予約制。",
+  "collected_at": "2026-12-28",
+  "id": ""
  }
 ]

@@ -11226,5 +11226,28 @@
   "summary": "「THE SCENE TABLE GINZA」にて『ユーリ!!! on ICE』テーマカフェ「VICTOR'S TABLE」が2027年1月8日〜2月1日開催。ヴィクトルの軌跡をテーマにしたメニューを提供。",
   "collected_at": "2026-12-26",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "コーヒー"
+  ],
+  "name": "スターバックス コーヒー 横浜海の公園店",
+  "area": "海の公園・金沢区",
+  "address": "神奈川県横浜市金沢区海の公園10",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-08-10",
+   "end": null
+  },
+  "confidence": "media",
+  "sources": [
+   "https://matcha-jp.com/jp/27479",
+   "https://co-trip.jp/article/740147"
+  ],
+  "summary": "国の登録有形文化財「旧長濱検疫所一号停留所」内にオープンしたスターバックス。2026年8月10日開業、26席。明治期の洋館を活用した店舗。",
+  "collected_at": "2026-12-28",
+  "id": ""
  }
 ]
