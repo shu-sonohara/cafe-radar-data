@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27",
+ "updated_at": "2026-12-28",
  "items": [
   {
    "type": "new_cafe",
@@ -3193,37 +3193,6 @@
    }
   },
   {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
-   "name": "Zu々コラボカフェ",
-   "area": "神保町",
-   "address": "東京都千代田区神田小川町3-10 駿台中根ビル3F（ギャラリー月面ひみつ基地）",
-   "lat": 35.696098,
-   "lng": 139.761169,
-   "period": {
-    "start": "2026-10-06",
-    "end": "2026-12-27"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000003900.000013972.html"
-   ],
-   "summary": "舞台ユニット「Zu々」の過去公演を振り返るコラボカフェ「Zu々コラボカフェ」が神保町のギャラリー月面ひみつ基地で10月6日〜12月27日開催。",
-   "collected_at": "2026-09-19",
-   "id": "b7df7c90cba2",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "Cafeタイム14:00–18:00 / Barタイム19:00–23:00（15歳未満不可）",
-    "closed": null,
-    "checked_at": "2026-11-08",
-    "source": "https://prtimes.jp/main/html/rd/p/000003900.000013972.html"
-   }
-  },
-  {
    "type": "new_cafe",
    "genre": [
     "カフェ"
@@ -4884,37 +4853,6 @@
     "カフェ",
     "コラボカフェ"
    ],
-   "name": "Paul's Tea Shop A Pop up Café by Paul Smith",
-   "area": "表参道",
-   "address": "東京都渋谷区神宮前4-6-8 LOTUS 2F",
-   "lat": 35.668438,
-   "lng": 139.712128,
-   "period": {
-    "start": "2026-12-01",
-    "end": null
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000039.000064119.html"
-   ],
-   "summary": "ポール・スミスが日本初のポップアップカフェ「Paul's Tea Shop」を表参道LOTUS 2階にオープン。福岡のベーカリー「パンストック」とのコラボサンドイッチやアフタヌーンティーを提供。営業時間11:00〜21:00。",
-   "collected_at": "2026-11-27",
-   "id": "9181c14e8a50",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:00–21:00",
-    "closed": null,
-    "checked_at": "2026-11-28",
-    "source": "https://prtimes.jp/main/html/rd/p/000000039.000064119.html"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
    "name": "「ストレンジャー・シングス 未知の世界」10周年記念CAFE（東京会場）",
    "area": "渋谷駅",
    "address": "東京都渋谷区渋谷3丁目27-11 GEMS渋谷3階",
@@ -5066,6 +5004,37 @@
     "closed": "元旦・1月2日を除き無休",
     "checked_at": "2026-11-29",
     "source": "https://chiikawabakery.jp/"
+   }
+  },
+  {
+   "type": "popup",
+   "genre": [
+    "カフェ",
+    "コラボカフェ"
+   ],
+   "name": "Paul's Tea Shop",
+   "area": "表参道",
+   "address": "東京都渋谷区神宮前4-6-8 LOTUS 2F",
+   "lat": 35.668438,
+   "lng": 139.712128,
+   "period": {
+    "start": "2026-12-01",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000039.000064119.html"
+   ],
+   "summary": "ポール・スミス日本初のポップアップカフェ。英国の伝統的なティールームをモダンに表現し、福岡のベーカリー「パンストック」とのコラボでサンドイッチやアフタヌーンティーを提供する。",
+   "collected_at": "2026-11-28",
+   "id": "90a1d325d7f1",
+   "is_new": false,
+   "freshness": null,
+   "hours": {
+    "text": "11:00–21:00",
+    "closed": null,
+    "checked_at": "2026-11-29",
+    "source": "https://prtimes.jp/main/html/rd/p/000000039.000064119.html"
    }
   },
   {
@@ -6779,36 +6748,6 @@
    }
   },
   {
-   "type": "popup",
-   "genre": [
-    "コラボカフェ"
-   ],
-   "name": "ホリミヤCAFE 片桐高校文化祭",
-   "area": "池袋",
-   "address": "東京都豊島区東池袋1丁目3-2 前島ビル",
-   "lat": 35.730286,
-   "lng": 139.713333,
-   "period": {
-    "start": "2026-10-14",
-    "end": "2026-12-27"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://www.gamespark.jp/release/prtimes/20260916/314877.html"
-   ],
-   "summary": "アニメ『ホリミヤ』とのコラボカフェ。motto cafe池袋店で前半（10/14〜11/20）・後半（11/21〜12/27）の2部制で開催、限定メニュー・グッズを展開。",
-   "collected_at": "2026-10-12",
-   "id": "6b136c6a64e8",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "店内利用 11:00–19:40（5枠入替制、最終枠18:20–19:40）／テイクアウト 12:10–20:00",
-    "closed": null,
-    "checked_at": "2026-12-22",
-    "source": "https://horimiya.motto-cafe.com/tokyo"
-   }
-  },
-  {
    "type": "new_cafe",
    "genre": [
     "スイーツ"
@@ -6991,39 +6930,6 @@
     "closed": null,
     "checked_at": "2026-12-07",
     "source": "https://bestcalendar.jp/press/166150"
-   }
-  },
-  {
-   "type": "popup",
-   "genre": [
-    "スイーツ",
-    "コラボカフェ"
-   ],
-   "name": "Dior Sweet Atelier of Dreams",
-   "area": "表参道",
-   "address": "東京都渋谷区神宮前4-12-10 表参道ヒルズ本館B3F Space O",
-   "lat": 35.667229,
-   "lng": 139.708557,
-   "period": {
-    "start": "2026-12-11",
-    "end": "2026-12-27"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://www.haveagood-holiday.com/en/articles/dior-sweet-atelier-of-dreams-omotesando-hills-2026",
-    "https://precious.jp/articles/-/64341",
-    "https://www.fashionsnap.com/article/2026-11-24/dior-holiday-popup/"
-   ],
-   "summary": "ディオールのホリデーポップアップ「Dior Sweet Atelier of Dreams」が表参道ヒルズ本館B3Fで開催。スイーツとテイクアウトカフェを展開し、館内4カ所のQRコードを巡る企画も実施。",
-   "collected_at": "2026-12-07",
-   "id": "97a2bbf3617f",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:00–20:00（表参道ヒルズ本館ショップ・カフェ時間に準ずる）",
-    "closed": "不定休",
-    "checked_at": "2026-12-19",
-    "source": "https://omotesando.or.jp/shop/61/"
    }
   },
   {
