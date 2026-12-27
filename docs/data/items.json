@@ -6067,7 +6067,8 @@
    "confidence": "official",
    "sources": [
     "https://prtimes.com/main/html/rd/p/000000344.000086964.html",
-    "https://www.haveagood-holiday.com/en/articles/mojojojo-cafe-shinjuku-lumine-est-2027"
+    "https://www.haveagood-holiday.com/en/articles/mojojojo-cafe-shinjuku-lumine-est-2027",
+    "https://bestcalendar.jp/press/175436"
    ],
    "summary": "ぬいぐるみ作家・尾崎歩美さんのブランド「mojojojo」初のテーマカフェ。ネコ柄オムライスやぬいぐるみ顔のドーナツ、オリジナルグッズを販売。",
    "collected_at": "2026-12-26",
@@ -6328,6 +6329,32 @@
     "checked_at": "2026-12-27",
     "source": "https://prtimes.com/main/html/rd/p/000000347.000086964.html"
    }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "コーヒー"
+   ],
+   "name": "スターバックス コーヒー 横浜海の公園店",
+   "area": "海の公園・金沢区",
+   "address": "神奈川県横浜市金沢区海の公園10",
+   "lat": 35.340237,
+   "lng": 139.636703,
+   "period": {
+    "start": "2026-08-10",
+    "end": null
+   },
+   "confidence": "media",
+   "sources": [
+    "https://matcha-jp.com/jp/27479",
+    "https://co-trip.jp/article/740147"
+   ],
+   "summary": "国の登録有形文化財「旧長濱検疫所一号停留所」内にオープンしたスターバックス。2026年8月10日開業、26席。明治期の洋館を活用した店舗。",
+   "collected_at": "2026-12-28",
+   "id": "0b6018daea54",
+   "is_new": false,
+   "freshness": 180,
+   "hours": null
   },
   {
    "type": "new_cafe",
