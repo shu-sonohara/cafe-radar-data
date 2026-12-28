@@ -97,6 +97,13 @@
   "note": "Bar Bellustar自体の営業時間は平日17:00–24:00／土日祝13:30–24:00",
   "source": "https://prtimes.jp/main/html/rd/p/000004404.000005113.html"
  },
+ "0b6018daea54": {
+  "checked_at": "2026-12-29",
+  "closed": null,
+  "hours": "5〜10月 8:00–21:00 / 11〜4月 8:00–19:00",
+  "note": "定休日の記載なし。季節により営業時間が変わる店舗",
+  "source": "https://matcha-jp.com/jp/27479"
+ },
  "0eb3ed7a81d2": {
   "checked_at": "2026-11-10",
   "closed": "不定休",

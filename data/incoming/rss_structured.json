@@ -11249,5 +11249,137 @@
   "summary": "国の登録有形文化財「旧長濱検疫所一号停留所」内にオープンしたスターバックス。2026年8月10日開業、26席。明治期の洋館を活用した店舗。",
   "collected_at": "2026-12-28",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "カフェ"
+  ],
+  "name": "Toaster! 元町店",
+  "area": "元町・中華街",
+  "address": "神奈川県横浜市中区山下町88番地 パークホームズ横濱山下町1F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2027-01-09",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.com/main/html/rd/p/000000005.000195359.html"
+  ],
+  "summary": "横浜元町にモーニング・ランチ・ティータイムを提供するカフェ「Toaster!」の新店舗がオープン予定。プレスリリース本文は「2027年1月」オープンとし、店舗概要欄の日付（曜日と整合）から1月9日(土)と判断。",
+  "collected_at": "2026-12-29",
+  "id": ""
+ },
+ {
+  "type": "event",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "PISTA&TOKYO（東武百貨店 池袋本店）",
+  "area": "池袋",
+  "address": "東京都豊島区西池袋1-1-25 東武百貨店 池袋本店 8階催事場",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2027-01-27",
+   "end": "2027-02-14"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.com/main/html/rd/p/000001507.000013125.html"
+  ],
+  "summary": "ピスタチオスイーツ専門店「PISTA&TOKYO」のバレンタイン催事。東武百貨店池袋本店8階催事場にて期間限定出店。",
+  "collected_at": "2026-12-29",
+  "id": ""
+ },
+ {
+  "type": "event",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "小樽洋菓子舗ルタオ（有楽町マルイ）",
+  "area": "有楽町",
+  "address": "東京都千代田区有楽町2-7-1 有楽町マルイ 1階 カレンダリウム",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2027-01-27",
+   "end": "2027-02-14"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.com/main/html/rd/p/000001506.000013125.html"
+  ],
+  "summary": "「小樽洋菓子舗ルタオ」の2027年バレンタイン期間限定ショップ。有楽町マルイ1階カレンダリウムにて新作チョコレート等を販売。",
+  "collected_at": "2026-12-29",
+  "id": ""
+ },
+ {
+  "type": "event",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "小樽洋菓子舗ルタオ（東京ソラマチ）",
+  "area": "押上",
+  "address": "東京都墨田区押上1-1-2 東京スカイツリータウン 東京ソラマチ 地下3階12番地特設会場",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2027-02-01",
+   "end": "2027-02-14"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.com/main/html/rd/p/000001506.000013125.html"
+  ],
+  "summary": "「小樽洋菓子舗ルタオ」の2027年バレンタイン期間限定ショップ。東京ソラマチ地下3階特設会場にて新作チョコレート等を販売。",
+  "collected_at": "2026-12-29",
+  "id": ""
+ },
+ {
+  "type": "event",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "小樽洋菓子舗ルタオ（横浜髙島屋）",
+  "area": "横浜",
+  "address": "神奈川県横浜市西区南幸1-6-31 横浜髙島屋 8階催事場",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2027-01-21",
+   "end": "2027-02-14"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.com/main/html/rd/p/000001506.000013125.html"
+  ],
+  "summary": "「小樽洋菓子舗ルタオ」の2027年バレンタイン期間限定ショップ。横浜髙島屋8階催事場にて新作チョコレート等を販売。",
+  "collected_at": "2026-12-29",
+  "id": ""
+ },
+ {
+  "type": "event",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "小樽洋菓子舗ルタオ（グランツリー武蔵小杉）",
+  "area": "武蔵小杉",
+  "address": "神奈川県川崎市中原区新丸子東3-1135-1 グランツリー武蔵小杉 1階 アクアドロップ",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2027-01-29",
+   "end": "2027-02-23"
+  },
+  "confidence": "official",
+  "sources": [
+   "https://prtimes.com/main/html/rd/p/000001506.000013125.html"
+  ],
+  "summary": "「小樽洋菓子舗ルタオ」の2027年バレンタイン期間限定ショップ。グランツリー武蔵小杉1階アクアドロップにて新作チョコレート等を販売。",
+  "collected_at": "2026-12-29",
+  "id": ""
  }
 ]
