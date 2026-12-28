@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28",
+ "updated_at": "2026-12-29",
  "items": [
   {
    "type": "new_cafe",
@@ -3400,7 +3400,7 @@
    "collected_at": "2026-10-03",
    "id": "166d6fd2b75b",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "11:00–20:00（L.O.19:30）",
     "closed": null,
@@ -4489,7 +4489,7 @@
    "collected_at": "2026-11-11",
    "id": "d88654f63004",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "11:00–23:00",
     "closed": null,
@@ -5007,37 +5007,6 @@
    }
   },
   {
-   "type": "popup",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
-   "name": "Paul's Tea Shop",
-   "area": "表参道",
-   "address": "東京都渋谷区神宮前4-6-8 LOTUS 2F",
-   "lat": 35.668438,
-   "lng": 139.712128,
-   "period": {
-    "start": "2026-12-01",
-    "end": null
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000039.000064119.html"
-   ],
-   "summary": "ポール・スミス日本初のポップアップカフェ。英国の伝統的なティールームをモダンに表現し、福岡のベーカリー「パンストック」とのコラボでサンドイッチやアフタヌーンティーを提供する。",
-   "collected_at": "2026-11-28",
-   "id": "90a1d325d7f1",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:00–21:00",
-    "closed": null,
-    "checked_at": "2026-11-29",
-    "source": "https://prtimes.jp/main/html/rd/p/000000039.000064119.html"
-   }
-  },
-  {
    "type": "new_cafe",
    "genre": [
     "カフェ",
@@ -5091,7 +5060,7 @@
    "collected_at": "2026-11-29",
    "id": "04160ef807e1",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "11:00–17:00（完全予約制、11:00/13:00/15:00の90分入替制）",
     "closed": "水曜",
@@ -6951,7 +6920,7 @@
    "collected_at": "2026-12-10",
    "id": "a8b984dfd8bc",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "7:00–22:00",
     "closed": null,
