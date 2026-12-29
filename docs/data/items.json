@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29",
+ "updated_at": "2026-12-30",
  "items": [
   {
    "type": "new_cafe",
@@ -3681,7 +3681,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-30",
     "source": null
    }
   },
@@ -3771,7 +3771,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-30",
     "source": null
    }
   },
@@ -3834,7 +3834,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-11-30",
+    "checked_at": "2026-12-30",
     "source": null
    }
   },
@@ -4209,10 +4209,10 @@
    "is_new": false,
    "freshness": null,
    "hours": {
-    "text": null,
+    "text": "10:00–20:00（施設に準ずる、1F食品フロア。成城石井等一部店舗は9:00–23:00）",
     "closed": null,
-    "checked_at": "2026-12-23",
-    "source": null
+    "checked_at": "2026-12-30",
+    "source": "https://www.jrccd.co.jp/celeo/access/hachioji/"
    }
   },
   {
@@ -5091,7 +5091,7 @@
    "collected_at": "2026-11-29",
    "id": "fe7d50bbd2e4",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "8:00–翌5:00",
     "closed": null,
@@ -5344,38 +5344,6 @@
     "closed": null,
     "checked_at": "2026-12-10",
     "source": "https://prtimes.jp/main/html/rd/p/000000291.000044858.html"
-   }
-  },
-  {
-   "type": "event",
-   "genre": [
-    "スイーツ",
-    "コーヒー",
-    "コラボカフェ"
-   ],
-   "name": "Hugh Morgan × renag coffee コラボ催事(日本橋三越本店)",
-   "area": "日本橋",
-   "address": "東京都中央区日本橋室町1-4-1 日本橋三越本店 新館地下2階",
-   "lat": 35.685177,
-   "lng": 139.77298,
-   "period": {
-    "start": "2026-12-16",
-    "end": "2026-12-29"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.jp/main/html/rd/p/000000025.000149457.html"
-   ],
-   "summary": "高級バニラ専門店「Hugh Morgan」とスペシャルティコーヒー「renag coffee」が日本橋三越本店で初コラボ催事を開催。",
-   "collected_at": "2026-12-09",
-   "id": "4ad7c5a2d3bf",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "10:00–19:30",
-    "closed": "施設に準ずる",
-    "checked_at": "2026-12-10",
-    "source": "https://prtimes.jp/main/html/rd/p/000000025.000149457.html"
    }
   },
   {
@@ -6047,7 +6015,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-23",
+    "checked_at": "2026-12-30",
     "source": null
    }
   },
@@ -6353,7 +6321,12 @@
    "id": "247482912200",
    "is_new": true,
    "freshness": 30,
-   "hours": null
+   "hours": {
+    "text": "8:00–11:00（モーニング）/ 11:00–15:00（ランチ）/ 15:00–18:00（ティータイム）",
+    "closed": null,
+    "checked_at": "2026-12-30",
+    "source": "https://prtimes.com/main/html/rd/p/000000005.000195359.html"
+   }
   },
   {
    "type": "event",
@@ -6378,7 +6351,12 @@
    "id": "d2bf14d0cba7",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": "10:00–20:00（施設に準ずる、フロアにより19:00まで）",
+    "closed": "不定休",
+    "checked_at": "2026-12-30",
+    "source": "https://www.gotokyo.org/jp/spot/452/index.html"
+   }
   },
   {
    "type": "event",
@@ -6403,7 +6381,12 @@
    "id": "40b31424b43e",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": "11:00–20:00（施設に準ずる）",
+    "closed": "不定休",
+    "checked_at": "2026-12-30",
+    "source": "https://visit-chiyoda.tokyo/app/spot/detail/870"
+   }
   },
   {
    "type": "event",
@@ -6428,7 +6411,12 @@
    "id": "3cebc324ab1e",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": "10:00–21:00（施設に準ずる、6・7・30・31階の飲食フロアは11:00–23:00）",
+    "closed": "不定休",
+    "checked_at": "2026-12-30",
+    "source": "https://tokyo-solamachi.jp/shop/"
+   }
   },
   {
    "type": "event",
@@ -6453,7 +6441,12 @@
    "id": "f0957f026f2c",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-30",
+    "source": null
+   }
   },
   {
    "type": "event",
@@ -6478,6 +6471,37 @@
    "id": "b4329c07c818",
    "is_new": false,
    "freshness": null,
+   "hours": {
+    "text": null,
+    "closed": null,
+    "checked_at": "2026-12-30",
+    "source": null
+   }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "ベーカリー",
+    "カフェ"
+   ],
+   "name": "ジョンナンミミョンガ 原宿店",
+   "area": "原宿",
+   "address": "東京都渋谷区神宮前6-31-21 東急プラザ原宿「ハラカド」1・6F",
+   "lat": 35.668522,
+   "lng": 139.704971,
+   "period": {
+    "start": "2026-07-30",
+    "end": null
+   },
+   "confidence": "media",
+   "sources": [
+    "https://www.enjoytokyo.jp/news/205082/"
+   ],
+   "summary": "韓国発、野菜や果物をモチーフにしたスイーツパンのブランドの日本初常設店。1階でパン販売、6階「ジョンナンミテラス」でカフェメニューを提供。",
+   "collected_at": "2026-12-30",
+   "id": "b7194b671170",
+   "is_new": false,
+   "freshness": 180,
    "hours": null
   },
   {
@@ -6892,10 +6916,10 @@
    "is_new": true,
    "freshness": 90,
    "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-11-30",
-    "source": null
+    "text": "10:00–21:00（施設に準ずる、6・7・30・31階の飲食フロアは11:00–23:00）",
+    "closed": "不定休",
+    "checked_at": "2026-12-30",
+    "source": "https://tokyo-solamachi.jp/shop/"
    }
   },
   {
@@ -7166,7 +7190,12 @@
    "id": "a08ce02b3717",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": "平日11:00–20:00（L.O.19:30）/ 土日祝10:00–20:00（L.O.19:30）",
+    "closed": null,
+    "checked_at": "2026-12-30",
+    "source": "https://www.janu.com/janu-tokyo/?p=8685"
+   }
   },
   {
    "type": "event",
@@ -7191,7 +7220,12 @@
    "id": "793884a1d535",
    "is_new": false,
    "freshness": null,
-   "hours": null
+   "hours": {
+    "text": "平日12:00–15:00 / 土日祝11:30–17:30（120分入れ替え制）",
+    "closed": null,
+    "checked_at": "2026-12-30",
+    "source": "https://www.tablecheck.com/ja/princehotels-sunshinecity-palette/reserve"
+   }
   }
  ]
 }
