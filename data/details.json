@@ -14,10 +14,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000005.000174669.html"
  },
  "026ba09fe972": {
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-30",
   "closed": null,
   "hours": null,
-  "note": "未オープン（2027年1月20日予定）。現時点では公式Xのみ案内で営業時間の記載なし",
+  "note": "開店前で未公表。プレスリリースに営業時間記載なし、今後は公式X（@genshincafejp）で発表予定（前回から変化なし）",
   "source": null
  },
  "04160ef807e1": {
@@ -244,6 +244,13 @@
   "note": "",
   "source": "https://tabizine.jp/article/682694/"
  },
+ "247482912200": {
+  "checked_at": "2026-12-30",
+  "closed": null,
+  "hours": "8:00–11:00（モーニング）/ 11:00–15:00（ランチ）/ 15:00–18:00（ティータイム）",
+  "note": "プレスリリースに記載の時間帯。定休日の記載なし",
+  "source": "https://prtimes.com/main/html/rd/p/000000005.000195359.html"
+ },
  "25b4b07d6da7": {
   "checked_at": "2026-10-31",
   "closed": null,
@@ -336,11 +343,11 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000002.000183784.html"
  },
  "302f790bdf43": {
-  "checked_at": "2026-12-23",
+  "checked_at": "2026-12-30",
   "closed": null,
-  "hours": null,
-  "note": "セレオ八王子公式サイトが見当たらず（再確認でも同様）。1階フロア営業時間はWebSearchで未発見",
-  "source": null
+  "hours": "10:00–20:00（施設に準ずる、1F食品フロア。成城石井等一部店舗は9:00–23:00）",
+  "note": "あさぎり牛乳単体の時間は未確認のためセレオ八王子公式の1Fフロア時間を記載",
+  "source": "https://www.jrccd.co.jp/celeo/access/hachioji/"
  },
  "313d7ed4df75": {
   "checked_at": "2026-11-19",
@@ -475,12 +482,26 @@
   "note": "",
   "source": "https://www.haveagood-holiday.com/en/articles/hitosumi-coffee-stand-kitashinagawa-opening"
  },
+ "3cebc324ab1e": {
+  "checked_at": "2026-12-30",
+  "closed": "不定休",
+  "hours": "10:00–21:00（施設に準ずる、6・7・30・31階の飲食フロアは11:00–23:00）",
+  "note": "特設会場(地下3階)固有の時間は未確認のため施設全体の時間を記載",
+  "source": "https://tokyo-solamachi.jp/shop/"
+ },
  "3f474a847da8": {
   "checked_at": "2026-11-10",
   "closed": null,
   "hours": "10:30–21:00（L.O.20:30）",
   "note": "完全予約制",
   "source": "https://www.famitsu.com/article/202605/74383"
+ },
+ "40b31424b43e": {
+  "checked_at": "2026-12-30",
+  "closed": "不定休",
+  "hours": "11:00–20:00（施設に準ずる）",
+  "note": "公式サイト(0101.co.jp)は接続不可(403)のため千代田区公式観光サイトを使用",
+  "source": "https://visit-chiyoda.tokyo/app/spot/detail/870"
  },
  "412d7a3c7916": {
   "checked_at": "2026-12-03",
@@ -1000,6 +1021,13 @@
   "note": "",
   "source": "https://bestcalendar.jp/press/159086"
  },
+ "793884a1d535": {
+  "checked_at": "2026-12-30",
+  "closed": null,
+  "hours": "平日12:00–15:00 / 土日祝11:30–17:30（120分入れ替え制）",
+  "note": "スイーツブッフェの実施時間帯（通常営業時間とは別）",
+  "source": "https://www.tablecheck.com/ja/princehotels-sunshinecity-palette/reserve"
+ },
  "794b1255f5c9": {
   "checked_at": "2026-11-05",
   "closed": null,
@@ -1197,11 +1225,11 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000039.000064119.html"
  },
  "92a2830925b1": {
-  "checked_at": "2026-11-30",
-  "closed": null,
-  "hours": null,
-  "note": "東京ソラマチ全体は10:00–21:00（一部店舗除く、不定休）だが当該店固有の時間は未確認",
-  "source": null
+  "checked_at": "2026-12-30",
+  "closed": "不定休",
+  "hours": "10:00–21:00（施設に準ずる、6・7・30・31階の飲食フロアは11:00–23:00）",
+  "note": "ゴンチャ単体の営業時間は公式サイト・検索で確認できず、東京ソラマチ公式の施設全体の時間を記載",
+  "source": "https://tokyo-solamachi.jp/shop/"
  },
  "9321f4055aca": {
   "checked_at": "2026-11-19",
@@ -1301,6 +1329,13 @@
   "note": "公式サイト・プレスリリースに営業時間の記載なし",
   "source": null
  },
+ "a08ce02b3717": {
+  "checked_at": "2026-12-30",
+  "closed": null,
+  "hours": "平日11:00–20:00（L.O.19:30）/ 土日祝10:00–20:00（L.O.19:30）",
+  "note": "",
+  "source": "https://www.janu.com/janu-tokyo/?p=8685"
+ },
  "a2d2e489c5ba": {
   "checked_at": "2026-11-02",
   "closed": "月曜（祝日時は営業、翌火曜休）",
@@ -1316,10 +1351,10 @@
   "source": "https://www.mont-blanc.jp/view/page/access"
  },
  "a430ba42a4d8": {
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-30",
   "closed": null,
   "hours": null,
-  "note": "プレスリリースに営業時間の記載なし。学園広報・運営会社への問い合わせ先のみ案内",
+  "note": "知るカフェ公式サイトに成蹊大学店の個別ページなし。学園広報・プレスリリースにも記載なし（前回から変化なし）",
   "source": null
  },
  "a534a7118988": {
@@ -1440,6 +1475,13 @@
   "hours": "12:00–14:00 / 12:30–14:30 / 14:30–16:30 / 15:00–17:00（2時間制）",
   "note": "完全予約制・入替制アフタヌーンティー",
   "source": "https://bestcalendar.jp/press/159925"
+ },
+ "b4329c07c818": {
+  "checked_at": "2026-12-30",
+  "closed": null,
+  "hours": null,
+  "note": "施設公式サイト(grandtree.jp)が検索でヒットせず、テナント個別情報のみで会場固有の時間は未確認",
+  "source": null
  },
  "b44fdd0e7c6e": {
   "checked_at": "2026-11-11",
@@ -1610,10 +1652,10 @@
   "source": "https://www.fashionsnap.com/article/2026-12-18/sacai-cafe-s"
  },
  "ca48666cdd93": {
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-30",
   "closed": null,
   "hours": null,
-  "note": "プレスリリースに開店時刻（8:00）のみ記載、閉店時刻・定休日は不明",
+  "note": "公式サイト・公式SNSともに営業時間の記載見つからず（前回から変化なし）",
   "source": null
  },
  "cb5231bfe593": {
@@ -1678,6 +1720,13 @@
   "hours": null,
   "note": "公式サイト・公式SNS未確認(メディア報道のみ8:00-21:00だが出典が公式でないため不採用)",
   "source": null
+ },
+ "d2bf14d0cba7": {
+  "checked_at": "2026-12-30",
+  "closed": "不定休",
+  "hours": "10:00–20:00（施設に準ずる、フロアにより19:00まで）",
+  "note": "公式サイト(tobu-dept.jp)は接続不可(503)のため東京都観光公式情報を使用。催事場(8階)固有の時間は未確認",
+  "source": "https://www.gotokyo.org/jp/spot/452/index.html"
  },
  "d2c649d58adf": {
   "checked_at": "2026-11-08",
@@ -1876,10 +1925,10 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000061.000071067.html"
  },
  "e4d2d78670a9": {
-  "checked_at": "2026-12-23",
+  "checked_at": "2026-12-30",
   "closed": null,
   "hours": null,
-  "note": "公式サイト(mojojojocafe.ltr-online.com)はJS描画で取得不可。プレスリリースにも記載なし",
+  "note": "公式サイト(mojojojocafe.ltr-online.com)はJS描画で取得不可（前回から変化なし）。運営会社・ルミネエスト新宿公式でも個別時間は確認できず",
   "source": null
  },
  "e586a7a6d33a": {
@@ -1958,6 +2007,13 @@
   "hours": "物販 6:00–20:00 / カフェ 7:00–19:00",
   "note": "定休日の記載なし",
   "source": "https://prtimes.jp/main/html/rd/p/000000325.000067976.html"
+ },
+ "f0957f026f2c": {
+  "checked_at": "2026-12-30",
+  "closed": null,
+  "hours": null,
+  "note": "公式サイト(takashimaya.co.jp)に接続できず(503、複数ページで再試行済み)。他媒体に本館10:00-20:00等の情報はあるが掲載時期不明のため見送り",
+  "source": null
  },
  "f1c80df2a369": {
   "checked_at": "2026-12-21",

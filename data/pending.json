@@ -1,5 +1,13 @@
 [
  {
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuQjVuaXdJWi01MmZsRFdvWi1VQWw0YmFwVGVDaWhqZWY4eER3enQyT2Z3elhrQXYxMFl1NFVIQl9aOGRORHhaaXZHLUZpVU5KQng1dGtMRdIBU0FVX3lxTE1Vb3JkSTY0ckxiblpVdWZwa0MtQ0xGejRQNEFjVE9aaVdYQkZ5V2dfTDV3UHltUmp0YUNWTXFqb2JlQ1hzeW9HN2JEamp1TGpraFpN?oc=5",
+  "title": "ザ・コーヒー 新宿御苑前",
+  "note": "【保留の再確認・4回目】日本1号店、2027年2月予定のまま。WebSearchでも詳しい住所・開店日未発表（複数記事が同じ時期を挙げるのみ）",
+  "first_seen": "2026-12-10",
+  "hold_until": "2027-01-13",
+  "attempts": 4
+ },
+ {
   "url": "https://prtimes.jp/main/html/rd/p/000000005.000195359.html",
   "title": "Toaster! 元町店",
   "note": "【保留の再確認・2回目】PR TIMES再確認も新情報なし。住所確定(神奈川県横浜市中区山下町88番地 パークホームズ横濱山下町1F)、オープンは「2026年12月」のみで具体的日付未発表。WebSearchでも公式SNS等の新情報見つからず。（初出 2026-12-12）",
@@ -48,14 +56,6 @@
   "hold_until": "2026-12-24",
   "attempts": 1,
   "closed_at": "2026-12-24"
- },
- {
-  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuQjVuaXdJWi01MmZsRFdvWi1VQWw0YmFwVGVDaWhqZWY4eER3enQyT2Z3elhrQXYxMFl1NFVIQl9aOGRORHhaaXZHLUZpVU5KQng1dGtMRdIBU0FVX3lxTE1Vb3JkSTY0ckxiblpVdWZwa0MtQ0xGejRQNEFjVE9aaVdYQkZ5V2dfTDV3UHltUmp0YUNWTXFqb2JlQ1hzeW9HN2JEamp1TGpraFpN?oc=5",
-  "title": "ザ・コーヒー 新宿御苑前",
-  "note": "【保留の再確認・3回目】日本1号店、2027年2月予定のまま。詳しい住所・開店日・店舗形態は未発表（enjoytokyo.jp再確認済み、新情報なし）",
-  "first_seen": "2026-12-10",
-  "hold_until": "2026-12-30",
-  "attempts": 3
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HTE9tbFdLRGdoWGZUamlpaTB2N1ZfUGI3bDhMY0hRQndTa3FjckdoazNEZFhDLVhVMlBtd2ZENlc3THhwZlc3VVBBaUVMRXdCa3VzX041YTZ4NGRsZTdR?oc=5",
