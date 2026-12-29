@@ -6323,6 +6323,161 @@
    "id": "0b6018daea54",
    "is_new": false,
    "freshness": 180,
+   "hours": {
+    "text": "5〜10月 8:00–21:00 / 11〜4月 8:00–19:00",
+    "closed": null,
+    "checked_at": "2026-12-29",
+    "source": "https://matcha-jp.com/jp/27479"
+   }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "カフェ"
+   ],
+   "name": "Toaster! 元町店",
+   "area": "元町・中華街",
+   "address": "神奈川県横浜市中区山下町88番地 パークホームズ横濱山下町1F",
+   "lat": 35.442303,
+   "lng": 139.650162,
+   "period": {
+    "start": "2027-01-09",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.com/main/html/rd/p/000000005.000195359.html"
+   ],
+   "summary": "横浜元町にモーニング・ランチ・ティータイムを提供するカフェ「Toaster!」の新店舗がオープン予定。プレスリリース本文は「2027年1月」オープンとし、店舗概要欄の日付（曜日と整合）から1月9日(土)と判断。",
+   "collected_at": "2026-12-29",
+   "id": "247482912200",
+   "is_new": true,
+   "freshness": 30,
+   "hours": null
+  },
+  {
+   "type": "event",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "PISTA&TOKYO（東武百貨店 池袋本店）",
+   "area": "池袋",
+   "address": "東京都豊島区西池袋1-1-25 東武百貨店 池袋本店 8階催事場",
+   "lat": 35.729939,
+   "lng": 139.71051,
+   "period": {
+    "start": "2027-01-27",
+    "end": "2027-02-14"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.com/main/html/rd/p/000001507.000013125.html"
+   ],
+   "summary": "ピスタチオスイーツ専門店「PISTA&TOKYO」のバレンタイン催事。東武百貨店池袋本店8階催事場にて期間限定出店。",
+   "collected_at": "2026-12-29",
+   "id": "d2bf14d0cba7",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
+  },
+  {
+   "type": "event",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "小樽洋菓子舗ルタオ（有楽町マルイ）",
+   "area": "有楽町",
+   "address": "東京都千代田区有楽町2-7-1 有楽町マルイ 1階 カレンダリウム",
+   "lat": 35.674213,
+   "lng": 139.763657,
+   "period": {
+    "start": "2027-01-27",
+    "end": "2027-02-14"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.com/main/html/rd/p/000001506.000013125.html"
+   ],
+   "summary": "「小樽洋菓子舗ルタオ」の2027年バレンタイン期間限定ショップ。有楽町マルイ1階カレンダリウムにて新作チョコレート等を販売。",
+   "collected_at": "2026-12-29",
+   "id": "40b31424b43e",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
+  },
+  {
+   "type": "event",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "小樽洋菓子舗ルタオ（東京ソラマチ）",
+   "area": "押上",
+   "address": "東京都墨田区押上1-1-2 東京スカイツリータウン 東京ソラマチ 地下3階12番地特設会場",
+   "lat": 35.710083,
+   "lng": 139.808609,
+   "period": {
+    "start": "2027-02-01",
+    "end": "2027-02-14"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.com/main/html/rd/p/000001506.000013125.html"
+   ],
+   "summary": "「小樽洋菓子舗ルタオ」の2027年バレンタイン期間限定ショップ。東京ソラマチ地下3階特設会場にて新作チョコレート等を販売。",
+   "collected_at": "2026-12-29",
+   "id": "3cebc324ab1e",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
+  },
+  {
+   "type": "event",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "小樽洋菓子舗ルタオ（横浜髙島屋）",
+   "area": "横浜",
+   "address": "神奈川県横浜市西区南幸1-6-31 横浜髙島屋 8階催事場",
+   "lat": 35.466022,
+   "lng": 139.620453,
+   "period": {
+    "start": "2027-01-21",
+    "end": "2027-02-14"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.com/main/html/rd/p/000001506.000013125.html"
+   ],
+   "summary": "「小樽洋菓子舗ルタオ」の2027年バレンタイン期間限定ショップ。横浜髙島屋8階催事場にて新作チョコレート等を販売。",
+   "collected_at": "2026-12-29",
+   "id": "f0957f026f2c",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
+  },
+  {
+   "type": "event",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "小樽洋菓子舗ルタオ（グランツリー武蔵小杉）",
+   "area": "武蔵小杉",
+   "address": "神奈川県川崎市中原区新丸子東3-1135-1 グランツリー武蔵小杉 1階 アクアドロップ",
+   "lat": 35.573769,
+   "lng": 139.660156,
+   "period": {
+    "start": "2027-01-29",
+    "end": "2027-02-23"
+   },
+   "confidence": "official",
+   "sources": [
+    "https://prtimes.com/main/html/rd/p/000001506.000013125.html"
+   ],
+   "summary": "「小樽洋菓子舗ルタオ」の2027年バレンタイン期間限定ショップ。グランツリー武蔵小杉1階アクアドロップにて新作チョコレート等を販売。",
+   "collected_at": "2026-12-29",
+   "id": "b4329c07c818",
+   "is_new": false,
+   "freshness": null,
    "hours": null
   },
   {
@@ -6987,6 +7142,56 @@
     "checked_at": "2026-12-25",
     "source": "https://www.yokohama-akarenga.jp/"
    }
+  },
+  {
+   "type": "event",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "ジャヌ パティスリー バレンタイン ショコラコレクション（ジャヌ東京）",
+   "area": "麻布台",
+   "address": "東京都港区麻布台1-2-2 ジャヌ東京",
+   "lat": 35.662197,
+   "lng": 139.741791,
+   "period": {
+    "start": "2027-01-12",
+    "end": "2027-03-14"
+   },
+   "confidence": "media",
+   "sources": [
+    "https://www.enjoytokyo.jp/event/2097882/"
+   ],
+   "summary": "ジャヌ東京内のパティスリーで、ボンボンショコラ詰め合わせとイートインのストロベリーパフェを提供するバレンタイン催事。",
+   "collected_at": "2026-12-29",
+   "id": "a08ce02b3717",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
+  },
+  {
+   "type": "event",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "ストロベリー&ショコラ スイーツブッフェ（カフェ&ダイニング Chef's Palette／サンシャインシティプリンスホテル）",
+   "area": "池袋",
+   "address": "東京都豊島区東池袋3-1-5 サンシャインシティプリンスホテル 1階",
+   "lat": 35.727985,
+   "lng": 139.719727,
+   "period": {
+    "start": "2027-01-05",
+    "end": "2027-05-09"
+   },
+   "confidence": "media",
+   "sources": [
+    "https://aumo.jp/articles/5659961"
+   ],
+   "summary": "サンシャインシティプリンスホテル1階のレストランで、いちごとショコラをテーマにした期間限定スイーツブッフェを開催。",
+   "collected_at": "2026-12-29",
+   "id": "793884a1d535",
+   "is_new": false,
+   "freshness": null,
+   "hours": null
   }
  ]
 }
