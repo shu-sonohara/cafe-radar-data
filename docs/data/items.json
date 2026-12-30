@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30",
+ "updated_at": "2026-12-31",
  "items": [
   {
    "type": "new_cafe",
@@ -1962,7 +1962,7 @@
    "collected_at": "2026-08-24",
    "id": "55a9ac475638",
    "is_new": false,
-   "freshness": 180,
+   "freshness": 365,
    "hours": {
     "text": "9:00–22:00",
     "closed": "年中無休（年末年始を除く）",
@@ -3245,8 +3245,8 @@
    "summary": "台湾発ティーカフェブランド「ゴンチャ」が南砂町ショッピングセンターSUNAMO 1Fに10月1日オープン。12席、営業時間10:00〜21:00。",
    "collected_at": "2026-09-25",
    "id": "f28796973bba",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "10:00–21:00",
     "closed": null,
@@ -3429,8 +3429,8 @@
    "summary": "オーガニック・無添加食材中心のカフェ「Holland Village Private Cafe」が浅草に出店。尾道・福岡・京都に続く展開で、17時〜23時営業。",
    "collected_at": "2026-10-03",
    "id": "1640b8ce3227",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "17:00–23:00",
     "closed": "無休",
@@ -4610,8 +4610,8 @@
    "summary": "自然食レストラン&カフェとして2026年10月1日グランドオープン。玄米中心の自然食を提供。ランチ11:00-15:00、カフェ14:00-17:00(土日祝休)。",
    "collected_at": "2026-11-18",
    "id": "194145317edb",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "ランチ 11:00–15:00（L.O.14:00） / カフェ 14:00–17:00",
     "closed": "土曜・日曜・祝日",
@@ -4901,7 +4901,7 @@
    "collected_at": "2026-11-27",
    "id": "c0281eddd553",
    "is_new": true,
-   "freshness": 30,
+   "freshness": 90,
    "hours": {
     "text": "10:00–17:00（カフェ＆デリ）/ 18:00–22:00（Supper Club・完全予約制）",
     "closed": "日曜・祝日・年末年始（施設に準ずる）",
@@ -5148,7 +5148,8 @@
    "sources": [
     "https://game.watch.impress.co.jp/docs/news/2160556.html",
     "https://animeanime.jp/article/2026/11/30/105224.html",
-    "https://report.iko-yo.net/articles/36059"
+    "https://report.iko-yo.net/articles/36059",
+    "https://animeanime.jp/article/2026/12/10/105503.html"
    ],
    "summary": "劇場版公開記念のコラボカフェが東京・愛知・大阪・福岡で順次開催。東京会場は池袋。「選べる包子とスープのプレート」など猫猫たちの旅路をイメージしたメニューを提供。",
    "collected_at": "2026-12-01",
@@ -5834,37 +5835,6 @@
    }
   },
   {
-   "type": "event",
-   "genre": [
-    "カフェ",
-    "コラボカフェ"
-   ],
-   "name": "薬屋のひとりごとテーマカフェ（BOX cafe&space グランドスケープ池袋店）",
-   "area": "池袋",
-   "address": "東京都豊島区東池袋1-30-3 B1F",
-   "lat": 35.730762,
-   "lng": 139.716202,
-   "period": {
-    "start": "2026-12-11",
-    "end": "2027-01-17"
-   },
-   "confidence": "media",
-   "sources": [
-    "https://animeanime.jp/article/2026/12/10/105503.html"
-   ],
-   "summary": "劇場版『薬屋のひとりごと 亡妃の秘宝』公開記念の期間限定テーマカフェ。包子プレートや杏仁デザートなどオリジナルメニューを提供。",
-   "collected_at": "2026-12-19",
-   "id": "b7e768cc900d",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:00–21:15",
-    "closed": "12/30〜1/3（年末年始休業）",
-    "checked_at": "2026-12-27",
-    "source": "https://hugkum.sho.jp/832580"
-   }
-  },
-  {
    "type": "new_cafe",
    "genre": [
     "コーヒー"
@@ -6419,66 +6389,6 @@
    }
   },
   {
-   "type": "event",
-   "genre": [
-    "スイーツ"
-   ],
-   "name": "小樽洋菓子舗ルタオ（横浜髙島屋）",
-   "area": "横浜",
-   "address": "神奈川県横浜市西区南幸1-6-31 横浜髙島屋 8階催事場",
-   "lat": 35.466022,
-   "lng": 139.620453,
-   "period": {
-    "start": "2027-01-21",
-    "end": "2027-02-14"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.com/main/html/rd/p/000001506.000013125.html"
-   ],
-   "summary": "「小樽洋菓子舗ルタオ」の2027年バレンタイン期間限定ショップ。横浜髙島屋8階催事場にて新作チョコレート等を販売。",
-   "collected_at": "2026-12-29",
-   "id": "f0957f026f2c",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-12-30",
-    "source": null
-   }
-  },
-  {
-   "type": "event",
-   "genre": [
-    "スイーツ"
-   ],
-   "name": "小樽洋菓子舗ルタオ（グランツリー武蔵小杉）",
-   "area": "武蔵小杉",
-   "address": "神奈川県川崎市中原区新丸子東3-1135-1 グランツリー武蔵小杉 1階 アクアドロップ",
-   "lat": 35.573769,
-   "lng": 139.660156,
-   "period": {
-    "start": "2027-01-29",
-    "end": "2027-02-23"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.com/main/html/rd/p/000001506.000013125.html"
-   ],
-   "summary": "「小樽洋菓子舗ルタオ」の2027年バレンタイン期間限定ショップ。グランツリー武蔵小杉1階アクアドロップにて新作チョコレート等を販売。",
-   "collected_at": "2026-12-29",
-   "id": "b4329c07c818",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": null,
-    "closed": null,
-    "checked_at": "2026-12-30",
-    "source": null
-   }
-  },
-  {
    "type": "new_cafe",
    "genre": [
     "ベーカリー",
@@ -6757,8 +6667,8 @@
    "summary": "甲州街道沿い・明神町五差路近くに新しいパン屋「小麦作ベーカリー」が誕生。9月28日〜30日プレオープン、10月1日グランドオープン。営業時間7:30〜18:00（完売次第終了）。",
    "collected_at": "2026-09-26",
    "id": "65d71163335b",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "7:30–18:00（完売次第終了）",
     "closed": "日曜",
@@ -6788,8 +6698,8 @@
    "summary": "NY発祥のベーカリー「THE CITY BAKERY」が品川駅高輪口の新複合施設Ave.Takanawa 1Fにオープン。約100席、奥にはレンタルスペース「THE LOFT at CB」を併設。",
    "collected_at": "2026-10-01",
    "id": "701dd3ceb143",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "平日 7:30–20:00 / 土日祝 8:00–19:00",
     "closed": null,
