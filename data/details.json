@@ -217,10 +217,11 @@
   "source": "https://www.attable.co.jp/cafe/meijiyasuda/"
  },
  "204c467ee4dd": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-31",
   "closed": null,
   "hours": null,
-  "note": "コインランドリー部分は24時間無休だがカフェ単体の営業時間は未公開。公式LINEにも洗足池店の記載なし",
+  "misses": 2,
+  "note": "コインランドリー部分は24時間無休と案内されているが、併設カフェ単体の営業時間は開店後も公式発表が見つからず",
   "source": null
  },
  "216676ba20ae": {
@@ -1449,10 +1450,11 @@
   "source": "https://resemom.jp/release/prtimes/20261008/218475.html"
  },
  "b1f7e926797c": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-31",
   "closed": null,
   "hours": null,
-  "note": "PR TIMES・WebSearchともに営業時間の記載なし。食べログ等の口コミサイトのみで公式情報なし",
+  "misses": 2,
+  "note": "Instagram/SNSも含め再確認したが営業時間の記載なし。食べログ等の口コミサイトのみで公式情報は引き続き見つからず",
   "source": null
  },
  "b25d650a3b11": {
@@ -1463,11 +1465,11 @@
   "source": "https://syougyoushisetsu.com/news/pierre-marcolini-jiyugaoka-muse-square/"
  },
  "b34d545c6bf3": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-31",
   "closed": null,
-  "hours": null,
-  "note": "公式サイトが見つからず（jype.com/jp/flagship は404）、報道記事にも営業時間の記載なし",
-  "source": null
+  "hours": "11:00–20:00",
+  "note": "JYP公式サイト（jyp-flagship.com）はWebFetch不可のため、ソニーミュージック公式告知ページで確認。定休日の記載なし",
+  "source": "https://www.sonymusic.co.jp/artist/NEXZ/info/586875"
  },
  "b3621959d0e3": {
   "checked_at": "2026-11-13",
@@ -1511,6 +1513,13 @@
   "note": "",
   "source": "https://www.watch.impress.co.jp/docs/news/2156663.html"
  },
+ "b7194b671170": {
+  "checked_at": "2026-12-31",
+  "closed": "不定休（1月1日休業）",
+  "hours": "11:00–21:00（1Fショップ）/ 11:00–23:00（6Fカフェ、施設に準ずる）",
+  "note": "施設公式サイト（harakado.tokyu-plaza.com）は403のため東京都公式観光サイトで確認。フロアにより営業時間が異なる旨の記載あり",
+  "source": "https://www.gotokyo.org/jp/spot/1877/index.html"
+ },
  "b7df7c90cba2": {
   "checked_at": "2026-11-08",
   "closed": null,
@@ -1547,10 +1556,11 @@
   "source": "https://www.newotani.co.jp/tokyo/restaurant/gardenlounge/"
  },
  "bab5a79edbdf": {
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-31",
   "closed": null,
   "hours": null,
-  "note": "運営会社の公式サイト（shirucafe.com）がこの環境のネットワーク許可外でWebFetch不可。大学・報道発表にも営業時間の記載なし",
+  "misses": 2,
+  "note": "再度WebSearchしたが営業時間の記載なし。運営会社公式サイト（shirucafe.com）は引き続きWebFetch不可",
   "source": null
  },
  "baed51babb92": {

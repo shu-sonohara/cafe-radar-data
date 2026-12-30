@@ -8463,5 +8463,28 @@
   "summary": "サンシャインシティプリンスホテル1階のレストランで、いちごとショコラをテーマにした期間限定スイーツブッフェを開催。",
   "collected_at": "2026-12-29",
   "id": ""
+ },
+ {
+  "type": "popup",
+  "genre": [
+   "カフェ",
+   "コラボカフェ"
+  ],
+  "name": "ユーリ!!! on ICEカフェ at THE SCENE TABLE GINZA",
+  "area": "銀座",
+  "address": "東京都中央区銀座2-3-6 銀座並木通りビル3F",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2027-01-08",
+   "end": "2027-02-01"
+  },
+  "confidence": "media",
+  "sources": [
+   "https://bestcalendar.jp/press/176688"
+  ],
+  "summary": "アニメ『ユーリ!!! on ICE』をテーマにしたコラボカフェ。作品をモチーフにした料理やパフェを提供。",
+  "collected_at": "2026-12-31",
+  "id": ""
  }
 ]
