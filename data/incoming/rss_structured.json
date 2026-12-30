@@ -11339,50 +11339,6 @@
   "id": ""
  },
  {
-  "type": "event",
-  "genre": [
-   "スイーツ"
-  ],
-  "name": "小樽洋菓子舗ルタオ（横浜髙島屋）",
-  "area": "横浜",
-  "address": "神奈川県横浜市西区南幸1-6-31 横浜髙島屋 8階催事場",
-  "lat": null,
-  "lng": null,
-  "period": {
-   "start": "2027-01-21",
-   "end": "2027-02-14"
-  },
-  "confidence": "official",
-  "sources": [
-   "https://prtimes.com/main/html/rd/p/000001506.000013125.html"
-  ],
-  "summary": "「小樽洋菓子舗ルタオ」の2027年バレンタイン期間限定ショップ。横浜髙島屋8階催事場にて新作チョコレート等を販売。",
-  "collected_at": "2026-12-29",
-  "id": ""
- },
- {
-  "type": "event",
-  "genre": [
-   "スイーツ"
-  ],
-  "name": "小樽洋菓子舗ルタオ（グランツリー武蔵小杉）",
-  "area": "武蔵小杉",
-  "address": "神奈川県川崎市中原区新丸子東3-1135-1 グランツリー武蔵小杉 1階 アクアドロップ",
-  "lat": null,
-  "lng": null,
-  "period": {
-   "start": "2027-01-29",
-   "end": "2027-02-23"
-  },
-  "confidence": "official",
-  "sources": [
-   "https://prtimes.com/main/html/rd/p/000001506.000013125.html"
-  ],
-  "summary": "「小樽洋菓子舗ルタオ」の2027年バレンタイン期間限定ショップ。グランツリー武蔵小杉1階アクアドロップにて新作チョコレート等を販売。",
-  "collected_at": "2026-12-29",
-  "id": ""
- },
- {
   "type": "new_cafe",
   "genre": [
    "ベーカリー",

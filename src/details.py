@@ -7,6 +7,7 @@ details.json の形:
   {"<item id>": {"hours": "11:00–19:00（L.O.18:30）" | null, "closed": "月曜" | null,
                  "source": "https://..." | null, "note": "...", "checked_at": "YYYY-MM-DD"}}
   hours が null = 調べたが公式の記載が見つからなかった（RETRY_DAYS 後に再挑戦）。
+  misses = 続けて見つからなかった回数（hours が null のときだけ付く）。
 """
 from __future__ import annotations
 
@@ -22,6 +23,8 @@ DEFAULT_LIMIT = 15      # 1日に調べる上限（ルーチンの所要時間�
 RECHECK_DAYS = 90       # 確認済みでもこれを過ぎたら再確認（営業時間は変わる）
 RETRY_DAYS = 30         # 見つからなかった店（new_cafe）の再挑戦
 RETRY_DAYS_EVENT = 7    # popup / event は期間が短い（中央値29日）ので早めに再挑戦する
+BACKOFF_MISSES = 2      # 続けてこの回数見つからなければ、再挑戦の間隔を一段延ばす
+                        # （popup/event 7日→30日、new_cafe 30日→90日。同じ空振りを繰り返さない）
 
 
 def _load(path, default):
@@ -42,7 +45,8 @@ def _days(a: str, b: str) -> int:
 def needs_check(detail: dict | None, today: str, item: dict | None = None) -> bool:
     """item を渡すと、不明（hours が null）のときの再挑戦を種別と開店日で調整する:
     - popup / event は RETRY_DAYS_EVENT 日後（new_cafe は RETRY_DAYS 日後）
-    - 開店・開始の前に調べて不明だった店は、開始日の翌日から再確認する"""
+    - 開店・開始の前に調べて不明だった店は、開始日の翌日から再確認する
+    - 不明が BACKOFF_MISSES 回続いた店は間隔を延ばす（popup/event 30日、new_cafe 90日）"""
     if not detail:
         return True
     age = _days(detail["checked_at"], today)
@@ -52,8 +56,10 @@ def needs_check(detail: dict | None, today: str, item: dict | None = None) -> bo
         start = item["period"].get("start")
         if start and detail["checked_at"] <= start < today:
             return True
+        backoff = detail.get("misses", 1) >= BACKOFF_MISSES
         if item["type"] in ("popup", "event"):
-            return age >= RETRY_DAYS_EVENT
+            return age >= (RETRY_DAYS if backoff else RETRY_DAYS_EVENT)
+        return age >= (RECHECK_DAYS if backoff else RETRY_DAYS)
     return age >= RETRY_DAYS
 
 
@@ -133,7 +139,12 @@ def append_entries(details: dict, entries: list[dict], today: str,
             continue
         rec = {"hours": e.get("hours"), "closed": e.get("closed"),
                "source": e.get("source"), "note": e.get("note", ""), "checked_at": today}
-        stats["updated" if e["id"] in details else "added"] += 1
+        prev = details.get(e["id"])
+        if rec["hours"] is None:
+            # 続けて見つからなかった回数。判明したら消える
+            rec["misses"] = (prev.get("misses", 1) + 1
+                             if prev and prev.get("hours") is None else 1)
+        stats["updated" if prev else "added"] += 1
         details[e["id"]] = rec
     return stats
 

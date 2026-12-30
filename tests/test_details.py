@@ -140,3 +140,24 @@ def test_select_todo_previous_includes_note():
                "note": "公式はJS描画で取得不可", "checked_at": "2026-10-20"}}
     todo = select_todo([item("p", type_="popup", end="2026-11-30")], d, TODAY, limit=5)
     assert todo[0]["previous"]["note"] == "公式はJS描画で取得不可"
+
+
+def test_repeated_unknown_backs_off_retry_interval():
+    # 続けて2回見つからなかった店は、再挑戦の間隔が延びる（popup/event 7日→30日、new_cafe 30日→90日）
+    d = {}
+    append_entries(d, [{"id": "p", "hours": None}], "2026-10-01")
+    assert d["p"]["misses"] == 1
+    append_entries(d, [{"id": "p", "hours": None}], "2026-10-08")
+    assert d["p"]["misses"] == 2
+    popup = item("p", type_="popup", start="2026-09-20", end="2026-12-31")
+    assert not needs_check(d["p"], "2026-10-15", popup)      # 7日後には出ない
+    assert needs_check(d["p"], "2026-11-07", popup)          # 30日後に出る
+    cafe = item("p", start="2026-09-20")
+    assert not needs_check(d["p"], "2026-11-07", cafe)       # new_cafe は30日後には出ない
+    assert needs_check(d["p"], "2027-01-06", cafe)           # 90日後に出る
+    # 判明したら回数は消え、再び不明になれば1から数える
+    append_entries(d, [{"id": "p", "hours": "10:00–20:00", "source": "https://o.example.com"}],
+                   "2026-11-07")
+    assert "misses" not in d["p"]
+    append_entries(d, [{"id": "p", "hours": None}], "2027-02-10")
+    assert d["p"]["misses"] == 1

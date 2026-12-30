@@ -26,8 +26,9 @@ def name_similarity(a: str, b: str) -> float:
 def _same_period_event(a: dict, b: dict) -> bool:
     """同じ地点で開始日・終了日が完全に一致する popup/event は、
     媒体ごとに名前が違っても同一イベントとみなす（リラックマ×SASUKE が
-    3つの名前で登録された実例への対策）。常設店（new_cafe）には適用しない。"""
-    if a["type"] != b["type"] or a["type"] not in ("popup", "event"):
+    3つの名前で登録された実例への対策）。popup と event の種別違いも同一とみなす
+    （同じコラボカフェが媒体によって別の種別で登録された実例）。常設店（new_cafe）には適用しない。"""
+    if a["type"] not in ("popup", "event") or b["type"] not in ("popup", "event"):
         return False
     pa, pb = a["period"], b["period"]
     return pa["start"] is not None and pa["end"] is not None and pa == pb
