@@ -19,18 +19,20 @@
  {
   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKQW5VdFRtSWw2bXJsS1NqaFV6Vm1ab0V0dEk5blFleEN5ZllhaHR6UGVtdXJfd001U0FZV1oxWkJtYUJvN3JMaGdMTGxEdGNYLWpMZkhUd09kOXFVekc0Rko0NVd5Y05TSlZNUHdmTQ?oc=5",
   "title": "知るカフェ 電気通信大学店（仮称）",
-  "note": "【保留の再確認・4回目】PR TIMES原文（2026-08-04付）・resemom転載を再確認したが新情報なし。開設予定は引き続き「2026年10月（電気通信大学キャンパスC棟1階、約60席、運営エンリッション）」のままで、既に予定月を過ぎているのに開店・延期の発表が見当たらない。実際の開店日・号室とも確定情報なし（初出 2026-11-23、再確認 11-30・12-07・12-14・12-21・12-28）",
+  "note": "【保留の再確認・4回目】PR TIMES原文（2026-08-04付）・resemom転載を再確認したが新情報なし。開設予定は引き続き「2026年10月（電気通信大学キャンパスC棟1階、約60席、運営エンリッション）」のままで、既に予定月を過ぎているのに開店・延期の発表が見当たらない。実際の開店日・号室とも確定情報なし（初出 2026-11-23、再確認 11-30・12-07・12-14・12-21・12-28） ／ 配信済み（公式発表の開店日で収録済み）のため保留を終了",
   "first_seen": "2026-11-30",
   "hold_until": "2027-01-04",
-  "attempts": 4
+  "attempts": 4,
+  "closed_at": "2026-12-31"
  },
  {
   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wNThVcE5wNWZFa0swQnRUb3FVXzZkN0NRLW5idkJfTkZOTWRWN2NEd2x1M05DcmduaF90Z1NpbFhBU2hBTTBFb1hXRS1DNzZzN3dFakhpYkxfSEFGR2N5NmhkTDBOQ3E0VW1Z?oc=5",
   "title": "GREEN SPRINGS 新規カフェ2店舗（2027年春予定）",
-  "note": "【保留の再確認・2回目】WebSearchで追加確認したが「2027年春」の新規ショップに関するプレスリリースは見つからず、ヒットするのは全て2026年春のリニューアル（WOODY HOUSE立川店・TEGAMISHA BOOKSTORE・THE PACIFIC ROOM等、既に開店済み）の記事。2027年春分の店舗名・住所・飲食要素の有無とも確認できず（初出 2026-12-21）",
+  "note": "【保留の再確認・2回目】WebSearchで追加確認したが「2027年春」の新規ショップに関するプレスリリースは見つからず、ヒットするのは全て2026年春のリニューアル（WOODY HOUSE立川店・TEGAMISHA BOOKSTORE・THE PACIFIC ROOM等、既に開店済み）の記事。2027年春分の店舗名・住所・飲食要素の有無とも確認できず（初出 2026-12-21） ／ 「REC COFFEE 立川 GREEN SPRINGS店」の保留と同じ案件のため統合",
   "first_seen": "2026-12-21",
   "hold_until": "2027-01-04",
-  "attempts": 2
+  "attempts": 2,
+  "closed_at": "2026-12-31"
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yRzdCYkZMNWRfOGlMempTQmFvQm53ODIzOE94Z3pDLTJEbzBSZVNNSWpaOWY3Sk1SRkFJbnJJNUIxLWJ6RXg1QXhuNUtja0I4QjlMWA?oc=5",
@@ -43,10 +45,11 @@
  {
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPZW9IQUVSM3d2ZVVVRVNHNk01MTNPYTc4b2tUOWE0UEZfNkZpbHpmcjhNUXBfVTVfQXJsLWRNbmlfdVJua01NSFE3THZrc1IzOHYyTE9GbjBKZGtfdWxhM2lkdHlaVk1UeFE?oc=5",
   "title": "GREEN SPRINGSカフェ2店舗(REC COFFEE/MLESNA TEA)",
-  "note": "保留の再確認・3回目。公式(koubo.jp転載のprtimes)でも依然3月頃詳細公開予定・開業日未定のまま（新情報なし）。店舗名REC COFFEE立川GREEN SPRINGS店／MLESNA TEA TOKYO TACHIKAWA、施設はJR立川駅北口GREEN SPRINGS（番地未確認）。飲食要素は確認済みのため再保留。",
+  "note": "保留の再確認・3回目。公式(koubo.jp転載のprtimes)でも依然3月頃詳細公開予定・開業日未定のまま（新情報なし）。店舗名REC COFFEE立川GREEN SPRINGS店／MLESNA TEA TOKYO TACHIKAWA、施設はJR立川駅北口GREEN SPRINGS（番地未確認）。飲食要素は確認済みのため再保留。 ／ 「REC COFFEE 立川 GREEN SPRINGS店」の保留と同じ案件のため統合",
   "first_seen": "2026-12-11",
   "hold_until": "2027-01-01",
-  "attempts": 3
+  "attempts": 3,
+  "closed_at": "2026-12-31"
  },
  {
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KTEZWWE1lamg4V055M3BBT05ybWdZWjhVMk4zSkpOcW0teE8yVFQ5RGZSOWFWT0xwbnRjREkxVU1Tb1ppTEJkRmJFUDRDdmtIdUtqNTRGNHFDY0xtN3E5aFpnVWlMWWo5VUdUdGx0NTZpRk9halhoRDBqUVpVOU0?oc=5",
@@ -118,17 +121,19 @@
  {
   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuQjVuaXdJWi01MmZsRFdvWi1VQWw0YmFwVGVDaWhqZWY4eER3enQyT2Z3elhrQXYxMFl1NFVIQl9aOGRORHhaaXZHLUZpVU5KQng1dGtMRQ?oc=5",
   "title": "the coffee.（ザ・コーヒー）新宿御苑前 日本1号店",
-  "note": "ブラジル発コーヒーブランド「the coffee.」が新宿御苑前に日本1号店を出店予定（三喜商事が12/9発表、advertimes・timeout等で確認）。開店時期は2027年2月予定だが具体的な日付・番地はいずれの記事も「後日発表」としており未確定。飲食要素（コーヒースタンド）は確定（初出 2026-12-28）",
+  "note": "ブラジル発コーヒーブランド「the coffee.」が新宿御苑前に日本1号店を出店予定（三喜商事が12/9発表、advertimes・timeout等で確認）。開店時期は2027年2月予定だが具体的な日付・番地はいずれの記事も「後日発表」としており未確定。飲食要素（コーヒースタンド）は確定（初出 2026-12-28） ／ 「ザ・コーヒー 新宿御苑前」の保留と同じ店のため統合",
   "first_seen": "2026-12-28",
   "hold_until": "2027-01-04",
-  "attempts": 1
+  "attempts": 1,
+  "closed_at": "2026-12-31"
  },
  {
   "url": "https://www.timeout.jp/tokyo/ja/news/the-coffee-japan-first-store-shinjuku-gyoemmae-121526",
   "title": "the coffee.（新宿御苑前）",
-  "note": "ブラジル発コーヒーブランド「the coffee.」の日本1号店。2027年2月オープン予定だが、店舗の詳しい所在地は後日発表とのことで、町名・丁目とも未確定（新宿御苑前エリアとのみ判明）。",
+  "note": "ブラジル発コーヒーブランド「the coffee.」の日本1号店。2027年2月オープン予定だが、店舗の詳しい所在地は後日発表とのことで、町名・丁目とも未確定（新宿御苑前エリアとのみ判明）。 ／ 「ザ・コーヒー 新宿御苑前」の保留と同じ店のため統合",
   "first_seen": "2026-12-29",
   "hold_until": "2027-01-05",
-  "attempts": 1
+  "attempts": 1,
+  "closed_at": "2026-12-31"
  }
 ]

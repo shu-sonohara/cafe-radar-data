@@ -134,3 +134,16 @@ def test_same_name_beyond_150m_stays_separate():
     a = _typed("知るカフェ（本郷）", 35.6600, 139.7000)
     b = _typed("知るカフェ", 35.6620, 139.7000)  # 約220m。5文字未満でもあり統合しない
     assert len(dedupe_by_location([a, b])) == 2
+
+
+def test_same_place_same_period_popup_and_event_are_merged():
+    # 同じコラボカフェが popup と event で別々に登録された実例（薬屋のひとりごと・池袋）
+    a = {"type": "popup", "name": "『劇場版 薬屋のひとりごと 亡妃の秘宝』カフェ", "lat": 35.73, "lng": 139.71,
+         "period": {"start": "2026-12-11", "end": "2027-01-17"},
+         "sources": ["https://a.example.com"], "confidence": "media"}
+    b = dict(a, type="event", name="薬屋のひとりごとテーマカフェ（BOX cafe&space グランドスケープ池袋店）",
+             sources=["https://b.example.com"])
+    assert len(dedupe_by_location([a, b])) == 1
+    # 常設店と同じ地点のポップアップは別物のまま
+    c = dict(a, type="new_cafe", name="まったく別の常設カフェ", period={"start": "2026-12-11", "end": None})
+    assert len(dedupe_by_location([a, c])) == 2

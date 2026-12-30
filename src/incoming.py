@@ -35,7 +35,7 @@ def _loose_key(item: dict) -> str:
 
 
 def _same_period_event(a: dict, b: dict) -> bool:
-    if a["type"] != b["type"] or a["type"] not in ("popup", "event"):
+    if a["type"] not in ("popup", "event") or b["type"] not in ("popup", "event"):
         return False
     pa, pb = a["period"], b["period"]
     return pa["start"] is not None and pa["end"] is not None and pa == pb

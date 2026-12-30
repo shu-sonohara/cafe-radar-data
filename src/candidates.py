@@ -25,6 +25,7 @@ REVIEWED_PATH = "data/reviewed_urls.json"
 PENDING_PATH = "data/pending.json"
 INCOMING_DIR = "data/incoming"
 PENDING_MAX_DAYS = 60      # これを過ぎても日付が確定しない保留は諦める
+_PAREN_MARKS = re.compile(r"[（()）【】\[\]]")
 PENDING_MAX_ATTEMPTS = 4   # 保留はこの回数まで。超えたら打ち切る（進展のない候補を持ち回らない）
 KNOWN_MIN_LEN = 5          # 既収録ヒントに使う店名の最小文字数（短い店名の誤ヒット防止）
 KNOWN_MAX = 3
@@ -165,8 +166,21 @@ def _same_pending(e: dict, url: str, title: str) -> bool:
     """同じ候補の保留か。URL一致のほか、別の記事URLで保留し直された同じ店も拾う。"""
     if e["url"] == url:
         return True
-    a, b = normalize_name(e["title"]), normalize_name(title)
-    return SequenceMatcher(None, a, b).ratio() >= DUP_TITLE_SIM or name_contains(e["title"], title)
+    return any(_title_match(a, b) for a in _title_variants(e["title"])
+               for b in _title_variants(title))
+
+
+def _title_variants(title: str) -> set:
+    """保留タイトルの比較用の形: 括弧の記号だけ外したものと、括弧書きごと外したもの。
+    「the coffee.（ザ・コーヒー）新宿御苑前」「ザ・コーヒー 新宿御苑前」「the coffee.（新宿御苑前）」
+    が別々に保留された実例への対策。"""
+    flat = normalize_name(_PAREN_MARKS.sub("", title))
+    return {v for v in (flat, key_name(title)) if len(v) >= KNOWN_MIN_LEN}
+
+
+def _title_match(a: str, b: str) -> bool:
+    short, long_ = sorted((a, b), key=len)
+    return short in long_ or SequenceMatcher(None, a, b).ratio() >= DUP_TITLE_SIM
 
 
 def cmd_hold(today: str, url: str, title: str, note: str, days: int = 7) -> bool:

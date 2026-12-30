@@ -68,3 +68,22 @@ def test_pending_expires_after_max_days(tmp_path, monkeypatch):
     cmd_todo(today="2026-10-21")
     assert _read(tmp_path, "todo") == []           # 60日超は諦めて出さない
     assert _read(tmp_path, "pending") == []        # pending からも消える
+
+
+def test_hold_merges_title_variants_with_parentheses(tmp_path, monkeypatch):
+    # 括弧書きの有無・括弧内の別表記で、同じ店が別々に保留された実例（the coffee. 新宿御苑前）
+    _setup(tmp_path, monkeypatch)
+    cmd_hold("2026-12-10", "https://a.example.com/1", "ザ・コーヒー 新宿御苑前", "n")
+    cmd_hold("2026-12-17", "https://b.example.com/2",
+                        "the coffee.（ザ・コーヒー）新宿御苑前 日本1号店", "n")
+    cmd_hold("2026-12-24", "https://c.example.com/3", "the coffee.（新宿御苑前）", "n")
+    pending = _read(tmp_path, "pending")
+    assert len(pending) == 1
+    assert pending[0]["attempts"] == 3 and pending[0]["first_seen"] == "2026-12-10"
+
+
+def test_hold_keeps_different_shops_apart(tmp_path, monkeypatch):
+    _setup(tmp_path, monkeypatch)
+    cmd_hold("2026-12-10", "https://a.example.com/1", "ペンギンベーカリー高田馬場店", "n")
+    cmd_hold("2026-12-10", "https://a.example.com/2", "カフェ ラ・ボエム 吉祥寺店", "n")
+    assert len(_read(tmp_path, "pending")) == 2
