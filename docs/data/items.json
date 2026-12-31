@@ -6354,7 +6354,12 @@
    "id": "4bc9f44e515e",
    "is_new": true,
    "freshness": 90,
-   "hours": null
+   "hours": {
+    "text": "10:00–17:00 / 18:00–22:00（夜の部は予約制）",
+    "closed": "日曜・祝日・年末年始",
+    "checked_at": "2027-01-01",
+    "source": "https://prtimes.com/main/html/rd/p/000000021.000053817.html"
+   }
   },
   {
    "type": "new_cafe",
@@ -7078,6 +7083,31 @@
     "checked_at": "2026-12-30",
     "source": "https://www.tablecheck.com/ja/princehotels-sunshinecity-palette/reserve"
    }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "スイーツ"
+   ],
+   "name": "アトリエうかい そごう横浜店",
+   "area": "横浜駅",
+   "address": "神奈川県横浜市西区高島2-18-1 そごう横浜店 地下2階",
+   "lat": 35.465515,
+   "lng": 139.625092,
+   "period": {
+    "start": "2026-09-17",
+    "end": null
+   },
+   "confidence": "official",
+   "sources": [
+    "https://www.welcome.city.yokohama.jp/topics/tp_detail.php?tpid=T04757"
+   ],
+   "summary": "洋菓子店「アトリエうかい」がそごう横浜店地下2階食品売場に常設店舗をオープン。神奈川県内の百貨店では初の常設出店。",
+   "collected_at": "2027-01-01",
+   "id": "ef11d8bef079",
+   "is_new": false,
+   "freshness": 180,
+   "hours": null
   }
  ]
 }
