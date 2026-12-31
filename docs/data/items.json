@@ -3281,7 +3281,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-31",
     "source": null
    }
   },
@@ -3373,7 +3373,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-31",
     "source": null
    }
   },
@@ -3527,7 +3527,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-31",
     "source": null
    }
   },
@@ -3588,10 +3588,10 @@
    "is_new": true,
    "freshness": 90,
    "hours": {
-    "text": null,
+    "text": "11:00–20:00",
     "closed": null,
-    "checked_at": "2026-12-01",
-    "source": null
+    "checked_at": "2026-12-31",
+    "source": "https://www.sonymusic.co.jp/artist/NEXZ/info/586875"
    }
   },
   {
@@ -5149,7 +5149,8 @@
     "https://game.watch.impress.co.jp/docs/news/2160556.html",
     "https://animeanime.jp/article/2026/11/30/105224.html",
     "https://report.iko-yo.net/articles/36059",
-    "https://animeanime.jp/article/2026/12/10/105503.html"
+    "https://animeanime.jp/article/2026/12/10/105503.html",
+    "https://hugkum.sho.jp/832580"
    ],
    "summary": "劇場版公開記念のコラボカフェが東京・愛知・大阪・福岡で順次開催。東京会場は池袋。「選べる包子とスープのプレート」など猫猫たちの旅路をイメージしたメニューを提供。",
    "collected_at": "2026-12-01",
@@ -6223,7 +6224,8 @@
    },
    "confidence": "official",
    "sources": [
-    "https://prtimes.com/main/html/rd/p/000000347.000086964.html"
+    "https://prtimes.com/main/html/rd/p/000000347.000086964.html",
+    "https://bestcalendar.jp/press/176688"
    ],
    "summary": "「THE SCENE TABLE GINZA」にて『ユーリ!!! on ICE』テーマカフェ「VICTOR'S TABLE」が2027年1月8日〜2月1日開催。ヴィクトルの軌跡をテーマにしたメニューを提供。",
    "collected_at": "2026-12-26",
@@ -6412,6 +6414,36 @@
    "id": "b7194b671170",
    "is_new": false,
    "freshness": 180,
+   "hours": {
+    "text": "11:00–21:00（1Fショップ）/ 11:00–23:00（6Fカフェ、施設に準ずる）",
+    "closed": "不定休（1月1日休業）",
+    "checked_at": "2026-12-31",
+    "source": "https://www.gotokyo.org/jp/spot/1877/index.html"
+   }
+  },
+  {
+   "type": "new_cafe",
+   "genre": [
+    "カフェ"
+   ],
+   "name": "The Visitor Place内 Littlemakers（大手町ゲートビルディング）",
+   "area": "大手町",
+   "address": "東京都千代田区内神田1-31-11 大手町ゲートビルディング1階",
+   "lat": 35.690578,
+   "lng": 139.76561,
+   "period": {
+    "start": "2026-11-30",
+    "end": null
+   },
+   "confidence": "media",
+   "sources": [
+    "https://koubo.jp/press-release/prtimes/c53817_r21"
+   ],
+   "summary": "観光案内所とカフェ・レストランを一体化した「The Visitor Place」内のカフェ「Littlemakers」が2026年11月30日オープン。昼はファーメントプレート・ファーメントコーヒー等、夜は少人数制ディナーコースを提供。貝印グループ運営。",
+   "collected_at": "2026-12-31",
+   "id": "4bc9f44e515e",
+   "is_new": true,
+   "freshness": 90,
    "hours": null
   },
   {
