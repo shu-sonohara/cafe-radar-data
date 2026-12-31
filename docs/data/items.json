@@ -6331,66 +6331,6 @@
    }
   },
   {
-   "type": "event",
-   "genre": [
-    "スイーツ"
-   ],
-   "name": "小樽洋菓子舗ルタオ（有楽町マルイ）",
-   "area": "有楽町",
-   "address": "東京都千代田区有楽町2-7-1 有楽町マルイ 1階 カレンダリウム",
-   "lat": 35.674213,
-   "lng": 139.763657,
-   "period": {
-    "start": "2027-01-27",
-    "end": "2027-02-14"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.com/main/html/rd/p/000001506.000013125.html"
-   ],
-   "summary": "「小樽洋菓子舗ルタオ」の2027年バレンタイン期間限定ショップ。有楽町マルイ1階カレンダリウムにて新作チョコレート等を販売。",
-   "collected_at": "2026-12-29",
-   "id": "40b31424b43e",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "11:00–20:00（施設に準ずる）",
-    "closed": "不定休",
-    "checked_at": "2026-12-30",
-    "source": "https://visit-chiyoda.tokyo/app/spot/detail/870"
-   }
-  },
-  {
-   "type": "event",
-   "genre": [
-    "スイーツ"
-   ],
-   "name": "小樽洋菓子舗ルタオ（東京ソラマチ）",
-   "area": "押上",
-   "address": "東京都墨田区押上1-1-2 東京スカイツリータウン 東京ソラマチ 地下3階12番地特設会場",
-   "lat": 35.710083,
-   "lng": 139.808609,
-   "period": {
-    "start": "2027-02-01",
-    "end": "2027-02-14"
-   },
-   "confidence": "official",
-   "sources": [
-    "https://prtimes.com/main/html/rd/p/000001506.000013125.html"
-   ],
-   "summary": "「小樽洋菓子舗ルタオ」の2027年バレンタイン期間限定ショップ。東京ソラマチ地下3階特設会場にて新作チョコレート等を販売。",
-   "collected_at": "2026-12-29",
-   "id": "3cebc324ab1e",
-   "is_new": false,
-   "freshness": null,
-   "hours": {
-    "text": "10:00–21:00（施設に準ずる、6・7・30・31階の飲食フロアは11:00–23:00）",
-    "closed": "不定休",
-    "checked_at": "2026-12-30",
-    "source": "https://tokyo-solamachi.jp/shop/"
-   }
-  },
-  {
    "type": "new_cafe",
    "genre": [
     "ベーカリー",
