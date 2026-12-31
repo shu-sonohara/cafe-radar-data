@@ -8486,5 +8486,27 @@
   "summary": "アニメ『ユーリ!!! on ICE』をテーマにしたコラボカフェ。作品をモチーフにした料理やパフェを提供。",
   "collected_at": "2026-12-31",
   "id": ""
+ },
+ {
+  "type": "new_cafe",
+  "genre": [
+   "スイーツ"
+  ],
+  "name": "アトリエうかい そごう横浜店",
+  "area": "横浜駅",
+  "address": "神奈川県横浜市西区高島2-18-1 そごう横浜店 地下2階",
+  "lat": null,
+  "lng": null,
+  "period": {
+   "start": "2026-09-17",
+   "end": null
+  },
+  "confidence": "official",
+  "sources": [
+   "https://www.welcome.city.yokohama.jp/topics/tp_detail.php?tpid=T04757"
+  ],
+  "summary": "洋菓子店「アトリエうかい」がそごう横浜店地下2階食品売場に常設店舗をオープン。神奈川県内の百貨店では初の常設出店。",
+  "collected_at": "2027-01-01",
+  "id": ""
  }
 ]

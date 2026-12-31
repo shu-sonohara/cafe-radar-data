@@ -120,20 +120,18 @@
  },
  {
   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuQjVuaXdJWi01MmZsRFdvWi1VQWw0YmFwVGVDaWhqZWY4eER3enQyT2Z3elhrQXYxMFl1NFVIQl9aOGRORHhaaXZHLUZpVU5KQng1dGtMRQ?oc=5",
-  "title": "the coffee.（ザ・コーヒー）新宿御苑前 日本1号店",
-  "note": "ブラジル発コーヒーブランド「the coffee.」が新宿御苑前に日本1号店を出店予定（三喜商事が12/9発表、advertimes・timeout等で確認）。開店時期は2027年2月予定だが具体的な日付・番地はいずれの記事も「後日発表」としており未確定。飲食要素（コーヒースタンド）は確定（初出 2026-12-28） ／ 「ザ・コーヒー 新宿御苑前」の保留と同じ店のため統合",
+  "title": "the coffee. 新宿御苑前 日本1号店",
+  "note": "ブラジル発スペシャルティコーヒーブランド「the coffee.」の日本1号店。2027年2月に新宿御苑前エリアにオープン予定だが、正確な開店日・番地レベルの住所は未発表（2026年12月時点）。",
   "first_seen": "2026-12-28",
-  "hold_until": "2027-01-04",
-  "attempts": 1,
-  "closed_at": "2026-12-31"
+  "hold_until": "2027-01-11",
+  "attempts": 2
  },
  {
-  "url": "https://www.timeout.jp/tokyo/ja/news/the-coffee-japan-first-store-shinjuku-gyoemmae-121526",
-  "title": "the coffee.（新宿御苑前）",
-  "note": "ブラジル発コーヒーブランド「the coffee.」の日本1号店。2027年2月オープン予定だが、店舗の詳しい所在地は後日発表とのことで、町名・丁目とも未確定（新宿御苑前エリアとのみ判明）。 ／ 「ザ・コーヒー 新宿御苑前」の保留と同じ店のため統合",
-  "first_seen": "2026-12-29",
-  "hold_until": "2027-01-05",
-  "attempts": 1,
-  "closed_at": "2026-12-31"
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBVEJyZXQ1cFotRllpSUtzX1ljY1Rfd3lwSlNmU2RmTHdRZVRtZEZoaTRENGhMUDR2R1ZjckJRa2Mtd1pMVjJxbnBOdGQ3dHNQNkRyLW9yUlRhWDNLenhKbEU5ZmFKYmtPUFA4Y1FxYS1CUQ?oc=5",
+  "title": "TATANANA CAFE STARISE",
+  "note": "2027年3月22日に東京都内で2回目の1日限定カフェ開催決定（飲食可、初回同様コーヒー・スイーツ提供見込み）。会場未発表（本社は港区南青山だが会場ではない）。協賛企業募集中のため近く会場発表の可能性あり。",
+  "first_seen": "2027-01-01",
+  "hold_until": "2027-01-08",
+  "attempts": 1
  }
 ]

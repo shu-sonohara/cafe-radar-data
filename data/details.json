@@ -630,6 +630,13 @@
   "note": "",
   "source": "https://prtimes.jp/main/html/rd/p/000000141.000007029.html"
  },
+ "4bc9f44e515e": {
+  "checked_at": "2027-01-01",
+  "closed": "日曜・祝日・年末年始",
+  "hours": "10:00–17:00 / 18:00–22:00（夜の部は予約制）",
+  "note": "",
+  "source": "https://prtimes.com/main/html/rd/p/000000021.000053817.html"
+ },
  "4d4a94010a28": {
   "checked_at": "2026-10-31",
   "closed": "月曜（祝日の場合は翌火曜）・年末年始(12/28–1/3)",
