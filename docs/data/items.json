@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01",
+ "updated_at": "2027-01-02",
  "items": [
   {
    "type": "new_cafe",
@@ -4875,7 +4875,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-26",
+    "checked_at": "2027-01-02",
     "source": null
    }
   },
@@ -5130,7 +5130,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-26",
+    "checked_at": "2027-01-02",
     "source": null
    }
   },
@@ -6143,7 +6143,7 @@
    "hours": {
     "text": null,
     "closed": null,
-    "checked_at": "2026-12-26",
+    "checked_at": "2027-01-02",
     "source": null
    }
   },
@@ -6676,8 +6676,8 @@
    "summary": "京成本線「京成高砂」駅徒歩1分に「BAKERIES LAB.」の累計32店舗目が10月3日グランドオープン。",
    "collected_at": "2026-10-04",
    "id": "cc07ca0b199f",
-   "is_new": true,
-   "freshness": 90,
+   "is_new": false,
+   "freshness": 180,
    "hours": {
     "text": "9:00–19:30",
     "closed": null,
@@ -7107,7 +7107,12 @@
    "id": "ef11d8bef079",
    "is_new": false,
    "freshness": 180,
-   "hours": null
+   "hours": {
+    "text": "10:00–20:00（施設に準ずる）",
+    "closed": null,
+    "checked_at": "2027-01-02",
+    "source": "https://www.welcome.city.yokohama.jp/topics/tp_detail.php?tpid=T04757"
+   }
   }
  ]
 }
