@@ -281,10 +281,11 @@
   "source": "https://prtimes.jp/main/html/rd/p/000002605.000011305.html"
  },
  "29c46d58c3e0": {
-  "checked_at": "2026-12-26",
+  "checked_at": "2027-01-02",
   "closed": null,
   "hours": null,
-  "note": "4回目の確認。GEMS渋谷公式（gems-shibuya.comはブログ形式で施設情報なし）・BOX cafe&space公式とも店舗別営業時間の記載なし。Time Out Tokyo等の非公式サイトの施設営業時間は出典として不採用",
+  "misses": 2,
+  "note": "5回目の確認。GEMS渋谷公式・BOX cafe&space公式・特設サイト(ltr-online)・enjoytokyoいずれも店舗別営業時間の記載なし。Mapple記載の施設時間(11:00-20:00)は店舗毎に異なる旨の注記があり他媒体とも食い違うため不採用",
   "source": null
  },
  "2aa3d112d5cf": {
@@ -1128,10 +1129,11 @@
   "source": "https://prtimes.jp/main/html/rd/p/000000010.000165013.html"
  },
  "8700fae918d2": {
-  "checked_at": "2026-12-26",
+  "checked_at": "2027-01-02",
   "closed": null,
   "hours": null,
-  "note": "4回目の確認。グランドスケープ池袋の公式サイトが見つからず、施設営業時間は媒体間で食い違う（11-23時 or 店舗毎に21-23時閉店）ため不採用。BOX cafe&space公式にも店舗別記載なし",
+  "misses": 2,
+  "note": "5回目の確認。グランドスケープ池袋の公式サイトが見つからず、施設営業時間は媒体間で食い違う（11-23時 or 店舗毎21-23時閉店）ため不採用。BOX cafe&space公式にも店舗別記載なし",
   "source": null
  },
  "8728b4cd8194": {
@@ -1429,10 +1431,11 @@
   "source": "https://prtimes.jp/main/html/rd/p/000002269.000002734.html"
  },
  "aca08ab183e9": {
-  "checked_at": "2026-12-26",
+  "checked_at": "2027-01-02",
   "closed": null,
   "hours": null,
-  "note": "開店前（2027-01-15開始）で未公表。公式サイト(ohmycafe.jp)・特設サイト(cat2027-ohmycafe.ltr-online.com)はJS描画で詳細取得不可",
+  "misses": 2,
+  "note": "開店前（2027-01-15開始）で未公表。公式サイト(ohmycafe.jp)・特設サイト(cat2027-ohmycafe.ltr-online.com)はJS描画で取得不可、プレスリリース(zaikei.co.jp)にも営業時間記載なし",
   "source": null
  },
  "ae9a3357c619": {
@@ -2024,6 +2027,13 @@
   "hours": "物販 6:00–20:00 / カフェ 7:00–19:00",
   "note": "定休日の記載なし",
   "source": "https://prtimes.jp/main/html/rd/p/000000325.000067976.html"
+ },
+ "ef11d8bef079": {
+  "checked_at": "2027-01-02",
+  "closed": null,
+  "hours": "10:00–20:00（施設に準ずる）",
+  "note": "横浜市観光情報サイトに「そごう横浜店に準じた営業時間」と記載。定休日の記載はなし",
+  "source": "https://www.welcome.city.yokohama.jp/topics/tp_detail.php?tpid=T04757"
  },
  "f0957f026f2c": {
   "checked_at": "2026-12-30",
